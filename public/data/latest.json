@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T18:13:20.237Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T18:40:12.077Z",
   "engine": "rules-v5",
-  "edition": 67,
+  "edition": 68,
   "brief": {
-    "headline": "Banks line up €550m in loans for KKR’s Logoplaste buyout",
+    "headline": "Hines Acquires Schiphol Logistics Park As Dutch Deals Pick Up Pace",
     "bullets": [
-      "M&A & Buyouts: A group of banks has arranged €550m in loans to back KKR’s acquisition of Portuguese packaging manufacturer Logoplaste from Ontario Teachers’ Pension Plan, in a deal that could value the business at more than €1.2bn, according to a report by Bloomberg.",
-      "Hedge Funds: Bridgewater's machine-learning fund, AIA Macro, launched in July 2024 with almost $2bn and now runs over $4.5bn.",
-      "AI & Technology: Regulated enterprises can now buy LigaData's data and governed AI through Google Cloud and run them wherever their data strategy requires, from the cloud to sovereign on-premises environments with LigaData's Barq Citadel.",
-      "Hotels & Hospitality: Hyatt marks 10 years of Me and All Hotels, a lifestyle brand acquired in June 2024, now comprising nine properties and 1,651 rooms across Germany and Switzerland, with plans for further European growth.",
-      "M&A & Buyouts: Ares Management is providing around SEK13bn in unitranche financing to support CVC Capital Partners’ exit from Swedish windscreen repair group Cary Group, according to a report by Bloomberg."
+      "Real Estate: Hines and Garbe drive momentum in Dutch logistics CRE with major Schiphol and Amersfoort deals, boosting airport and national distribution hubs.",
+      "Insurance & Retirement: Doing nothing and maintaining an even temperament is often the work of gods.",
+      "Regulation & Policy: Two regulators and one lending protocol spent the week putting numbers on the same idea.",
+      "Market Moves: MarketWatch reports: The stock-market warning signs just beneath the surface of last week’s rebound.",
+      "Market Moves: MarketWatch reports: Economic calendar: It’s a big week for job-market data."
     ],
     "marketRead": "Bottom line: signals are mixed, with some markets calm and others showing strain, so expect selective risk-taking. The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). High-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading).",
     "themes": [
@@ -20,28 +20,28 @@
         "count": 4
       },
       {
-        "id": "deals",
-        "label": "M&A & Buyouts",
-        "count": 4
-      },
-      {
-        "id": "voices",
-        "label": "Investor Outlook",
+        "id": "ai-tech",
+        "label": "AI & Technology",
         "count": 3
       },
       {
-        "id": "insurance",
-        "label": "Insurance & Retirement",
-        "count": 2
-      },
-      {
-        "id": "ai-tech",
-        "label": "AI & Technology",
-        "count": 2
+        "id": "real-estate",
+        "label": "Real Estate",
+        "count": 3
       },
       {
         "id": "private-markets",
         "label": "Private Markets",
+        "count": 2
+      },
+      {
+        "id": "deals",
+        "label": "M&A & Buyouts",
+        "count": 2
+      },
+      {
+        "id": "voices",
+        "label": "Investor Outlook",
         "count": 2
       }
     ]
@@ -742,44 +742,16 @@
     }
   ],
   "topStoryIds": [
-    "8a91a3bb998b",
-    "138cce0ec6ec",
-    "c4fddf4d3890"
+    "ab6cdd7c4ff3",
+    "6f444221f193",
+    "8807af5aee84"
   ],
   "items": [
-    {
-      "id": "08f5ab4067e0",
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "publishedAt": "2026-11-28T16:00:00.000Z",
-      "source": {
-        "id": "marketwatch-top",
-        "name": "MarketWatch — Top Stories",
-        "homepage": "https://www.marketwatch.com/",
-        "contentType": "news"
-      },
-      "section": "markets",
-      "firms": [],
-      "theme": {
-        "id": "insurance",
-        "label": "Insurance & Retirement"
-      },
-      "importance": 2,
-      "takeaway": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-      "whyItMatters": "Alternative managers increasingly own or partner with insurers, using long-term policyholder capital to fund private credit.",
-      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the effective fed funds rate is 3.88%. Long-lived assets such as infrastructure, insurance portfolios and annuities are priced off these yields. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Annuity",
-        "explanation": "An insurance product that pays a guaranteed income, often for life. Insurers invest the premiums, increasingly in private credit."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
     {
       "id": "6f444221f193",
       "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
       "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "publishedAt": "2026-11-28T13:30:00.000Z",
+      "publishedAt": "2026-11-29T15:00:00.000Z",
       "source": {
         "id": "marketwatch-top",
         "name": "MarketWatch — Top Stories",
@@ -804,10 +776,38 @@
       "aiSummarized": false
     },
     {
-      "id": "e87c74d6445d",
-      "title": "These tech stocks may let you play defense without giving up on AI",
-      "url": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-      "publishedAt": "2026-11-28T12:30:00.000Z",
+      "id": "3778526c5cba",
+      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-29T14:00:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "rates",
+        "label": "Fed & Rates"
+      },
+      "importance": 2,
+      "takeaway": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+      "whyItMatters": "Moves in rates feed straight into borrowing costs for deals, bond prices and property values, so they change the hurdle every investment has to clear.",
+      "marketContext": "The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Basis point",
+        "explanation": "One hundredth of a percentage point (0.01%). A rate rising from 4.00% to 4.25% has risen 25 basis points."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "27a909f02f43",
+      "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+      "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-29T12:36:00.000Z",
       "source": {
         "id": "marketwatch-top",
         "name": "MarketWatch — Top Stories",
@@ -821,8 +821,36 @@
         "label": "AI & Technology"
       },
       "importance": 2,
-      "takeaway": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
+      "takeaway": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
       "whyItMatters": "Capital flowing into AI shapes returns across asset classes, from tech equities to power infrastructure and private credit for data centers.",
+      "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Valuation multiple",
+        "explanation": "How expensive a company is relative to its earnings or sales, for example 12× EBITDA. Higher multiples mean investors are paying more for each dollar of profit."
+      },
+      "storyType": "quote",
+      "aiSummarized": false
+    },
+    {
+      "id": "69209326048c",
+      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-29T12:26:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "ai-tech",
+        "label": "AI & Technology"
+      },
+      "importance": 2,
+      "takeaway": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+      "whyItMatters": "These results reset expectations for AI, and a big surprise either way changes how investors value similar public and private companies.",
       "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 27.)",
       "beginnerNote": {
         "term": "Valuation multiple",
@@ -832,13 +860,13 @@
       "aiSummarized": false
     },
     {
-      "id": "7fe017088cc8",
-      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "publishedAt": "2026-11-27T20:16:00.000Z",
+      "id": "ad82c1432520",
+      "title": "The stock-market warning signs just beneath the surface of last week’s rebound",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=2aabae71-3630-4ebb-8d98-07bfe08321bd&mod=mw_rss_bulletins",
+      "publishedAt": "2026-11-29T16:18:25.000Z",
       "source": {
-        "id": "marketwatch-top",
-        "name": "MarketWatch — Top Stories",
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
         "homepage": "https://www.marketwatch.com/",
         "contentType": "news"
       },
@@ -849,7 +877,91 @@
         "label": "Market Moves"
       },
       "importance": 2,
-      "takeaway": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
+      "takeaway": "MarketWatch reports: The stock-market warning signs just beneath the surface of last week’s rebound.",
+      "whyItMatters": "Big market moves change portfolio weights and can prompt rebalancing across asset classes.",
+      "marketContext": "The VIX is 26.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "070fe1fd1574",
+      "title": "Economic calendar: It’s a big week for job-market data",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins",
+      "publishedAt": "2026-11-29T14:37:47.000Z",
+      "source": {
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 2,
+      "takeaway": "MarketWatch reports: Economic calendar: It’s a big week for job-market data.",
+      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
+      "marketContext": "The VIX is 26.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "4cf90b9fe7f9",
+      "title": "These tech stocks may let you play defense without giving up on AI",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e2c5b1c4-3da2-4a87-923e-a80dd280bd48&mod=mw_rss_bulletins",
+      "publishedAt": "2026-11-28T14:13:16.000Z",
+      "source": {
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "ai-tech",
+        "label": "AI & Technology"
+      },
+      "importance": 1,
+      "takeaway": "MarketWatch reports: These tech stocks may let you play defense without giving up on AI.",
+      "whyItMatters": "AI is the dominant investment theme of the cycle, driving public-market leadership, data-center demand and venture valuations.",
+      "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Valuation multiple",
+        "explanation": "How expensive a company is relative to its earnings or sales, for example 12× EBITDA. Higher multiples mean investors are paying more for each dollar of profit."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "adcafb70a352",
+      "title": "These stocks soared the most during the wild week on Wall Street",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=d9baf9af-37f0-4df3-8934-42c904ceaf6a&mod=mw_rss_bulletins",
+      "publishedAt": "2026-11-27T21:26:25.000Z",
+      "source": {
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 1,
+      "takeaway": "MarketWatch reports: These stocks soared the most during the wild week on Wall Street.",
       "whyItMatters": "Rising stocks lift the value of private companies priced against public peers and help keep the IPO window open for exits.",
       "marketContext": "The VIX is 26.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 27.)",
       "beginnerNote": {
@@ -888,92 +1000,6 @@
       "aiSummarized": false
     },
     {
-      "id": "c4fddf4d3890",
-      "title": "LigaData Brings Data Flare and Barq to Google Cloud Marketplace",
-      "url": "https://www.prnewswire.com/news-releases/ligadata-brings-data-flare-and-barq-to-google-cloud-marketplace-302950709.html",
-      "publishedAt": "2026-11-27T13:37:00.000Z",
-      "source": {
-        "id": "prn-financial",
-        "name": "PR Newswire — Financial Services",
-        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
-        "contentType": "press-release"
-      },
-      "section": "private-markets",
-      "firms": [
-        "Citadel"
-      ],
-      "theme": {
-        "id": "ai-tech",
-        "label": "AI & Technology"
-      },
-      "importance": 3,
-      "takeaway": "Regulated enterprises can now buy LigaData's data and governed AI through Google Cloud and run them wherever their data strategy requires, from the cloud to sovereign on-premises environments with LigaData's Barq Citadel.",
-      "whyItMatters": "Capital flowing into AI shapes returns across asset classes, from tech equities to power infrastructure and private credit for data centers.",
-      "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Valuation multiple",
-        "explanation": "How expensive a company is relative to its earnings or sales, for example 12× EBITDA. Higher multiples mean investors are paying more for each dollar of profit."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "cf013c0e3617",
-      "title": "GEF Capital Partners Raises $615 Million at First Close of South Asia Growth Fund IV, Topping Its Target for India Climate Investing",
-      "url": "https://hedgeco.net/news/11/2026/gef-capital-partners-raises-615-million-at-first-close-of-south-asia-growth-fund-iv-topping-its-target-for-india-climate-investing.html",
-      "publishedAt": "2026-11-27T11:53:38.000Z",
-      "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
-        "contentType": "news"
-      },
-      "section": "private-markets",
-      "firms": [],
-      "theme": {
-        "id": "fundraising",
-        "label": "Fundraising"
-      },
-      "importance": 2,
-      "takeaway": "GEF Capital Partners has raised $615 million at the first close of South Asia Growth Fund IV.",
-      "whyItMatters": "GEF Capital Partners' $615 million raise shows investors are still committing money, and a strong raise makes it easier for other managers in the strategy to raise too.",
-      "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the 10-year Treasury yield is 4.85% (down 6 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Fund close",
-        "explanation": "A milestone in fundraising. The first close lets a fund start investing; the final close means no new investors can join."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "1f23c0ea925a",
-      "title": "Australian super funds tighten direct lending criteria as spreads narrow",
-      "url": "https://privateequitywire.com/news/australian-super-funds-tighten-direct-lending-criteria-as-spreads-narrow",
-      "publishedAt": "2026-11-27T10:14:00.000Z",
-      "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
-        "contentType": "news"
-      },
-      "section": "private-markets",
-      "firms": [],
-      "theme": {
-        "id": "private-credit",
-        "label": "Private Credit"
-      },
-      "importance": 2,
-      "takeaway": "Aware Super has favoured liquid credit over expanding its directly originated loan portfolio, while Cbus has passed on numerous deals over the past year.",
-      "whyItMatters": "Aware Super's deal shows private lenders are still putting money to work in direct lending, and the terms they win set the bar for returns across the strategy.",
-      "marketContext": "The effective fed funds rate is 3.88% and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Most private loans pay a floating rate, so lender income tracks short-term rates while spreads show how much extra investors demand for credit risk. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Direct lending",
-        "explanation": "The largest form of private credit: a fund lends directly to a company, often one owned by private equity, without a bank in the middle."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
       "id": "bd338ff45685",
       "title": "Stalled exits drive growth in GP and LP financing",
       "url": "https://alternativecreditinvestor.com/2026/11/27/stalled-exits-drive-growth-in-gp-and-lp-financing/",
@@ -1002,176 +1028,57 @@
       "aiSummarized": false
     },
     {
-      "id": "4011fcd166fe",
-      "title": "CIFC hires former Ireland rugby international Dan Leavy",
-      "url": "https://alternativecreditinvestor.com/2026/11/26/cifc-hires-former-ireland-rugby-international-dan-leavy/",
-      "publishedAt": "2026-11-26T15:00:55.000Z",
+      "id": "ece8ba49a220",
+      "title": "KuCoin Advances Australian Engagement at CryptoCon Sydney, Spotlighting Global Infrastructure and Local Accountability",
+      "url": "https://www.prnewswire.com/news-releases/kucoin-advances-australian-engagement-at-cryptocon-sydney-spotlighting-global-infrastructure-and-local-accountability-302952014.html",
+      "publishedAt": "2026-11-28T08:12:00.000Z",
       "source": {
-        "id": "alt-credit-investor",
-        "name": "Alternative Credit Investor",
-        "homepage": "https://alternativecreditinvestor.com/",
-        "contentType": "news"
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
       },
       "section": "private-markets",
       "firms": [],
       "theme": {
-        "id": "people",
-        "label": "People & Leadership"
+        "id": "infrastructure",
+        "label": "Infrastructure & Energy"
       },
       "importance": 1,
-      "takeaway": "Leavy will be based in CIFC’s London office, and his appointment forms part of the firm’s European expansion.",
-      "whyItMatters": "Leadership changes at CIFC can reset strategy and priorities, so clients and fund investors will watch what the new team changes.",
-      "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Distributions (DPI)",
-        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "f9ec842ab1c3",
-      "title": "HarbourVest joins Allfunds private markets programme in wealth push",
-      "url": "https://alternativecreditinvestor.com/2026/11/27/harbourvest-joins-allfunds-private-markets-programme-in-wealth-push/",
-      "publishedAt": "2026-11-27T11:28:16.000Z",
-      "source": {
-        "id": "alt-credit-investor",
-        "name": "Alternative Credit Investor",
-        "homepage": "https://alternativecreditinvestor.com/",
-        "contentType": "news"
-      },
-      "section": "family-offices",
-      "firms": [],
-      "theme": {
-        "id": "people",
-        "label": "People & Leadership"
-      },
-      "importance": 1,
-      "takeaway": "HarbourVest Partners has joined Allfunds Private Partners (APP), the fund distribution platform’s private markets programme, as its first multi-manager partner.",
-      "whyItMatters": "Advisors who move usually take most of their clients' assets with them, so moves like this show which firms are winning the competition for advisors and client money.",
-      "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Distributions (DPI)",
-        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "8a91a3bb998b",
-      "title": "Banks line up €550m in loans for KKR’s Logoplaste buyout",
-      "url": "https://privateequitywire.com/news/banks-line-up-550m-in-loans-for-kkrs-logoplaste-buyout",
-      "publishedAt": "2026-11-27T10:27:00.000Z",
-      "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [
-        "KKR",
-        "Goldman Sachs"
-      ],
-      "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
-      },
-      "importance": 4,
-      "takeaway": "A group of banks has arranged €550m in loans to back KKR’s acquisition of Portuguese packaging manufacturer Logoplaste from Ontario Teachers’ Pension Plan, in a deal that could value the business at more than €1.2bn, according to a report by Bloomberg.",
-      "whyItMatters": "KKR's €550m deal shows private lenders are still putting money to work in private equity, and the terms they win set the bar for returns across the strategy.",
-      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Leveraged buyout (LBO)",
-        "explanation": "Buying a company using a large amount of borrowed money, secured against the company's own cash flows, to amplify returns."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "dfc5ae6566e6",
-      "title": "Ares provides $1.3bn unitranche for Cary Group buyout",
-      "url": "https://privateequitywire.com/news/ares-provides-1-3bn-unitranche-for-cary-group-buyout",
-      "publishedAt": "2026-11-27T10:17:00.000Z",
-      "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [
-        "Ares"
-      ],
-      "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
-      },
-      "importance": 3,
-      "takeaway": "Ares Management is providing around SEK13bn in unitranche financing to support CVC Capital Partners’ exit from Swedish windscreen repair group Cary Group, according to a report by Bloomberg.",
-      "whyItMatters": "Large transactions reset valuation benchmarks for comparable companies, public and private.",
-      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Leveraged buyout (LBO)",
-        "explanation": "Buying a company using a large amount of borrowed money, secured against the company's own cash flows, to amplify returns."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "e102726c4567",
-      "title": "Saudi Public Investment Fund seek sale of 25% stake in Newcastle United",
-      "url": "https://www.opalesque.com/fullarticle/717312/Saudi_Public_Investment_Fund_seek_sale_of731.html",
-      "publishedAt": "2026-11-26T23:38:20.000Z",
-      "source": {
-        "id": "opalesque",
-        "name": "Opalesque",
-        "homepage": "https://www.opalesque.com/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [
-        "J.P. Morgan"
-      ],
-      "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
-      },
-      "importance": 3,
-      "takeaway": "Saudi Arabia's PIF, which owns 84% of Newcastle United, is looking to sell a 25% stake and has appointed JP Morgan to run the process.",
-      "whyItMatters": "The sale gives a live read on what private assets are really worth, and every completed sale returns cash that investors can put into new funds.",
-      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Take-private",
-        "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "a975606a6f5a",
-      "title": "I Squared revives talks to acquire Germany’s Ströer",
-      "url": "https://privateequitywire.com/news/i-squared-revives-talks-to-acquire-germanys-ströer",
-      "publishedAt": "2026-11-27T10:00:00.000Z",
-      "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [],
-      "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
-      },
-      "importance": 2,
-      "takeaway": "Ströer had a market capitalisation of €2.08bn at Thursday’s close, and the talks could still fall through.",
-      "whyItMatters": "A possible deal is an early signal of where buyers see value, though talks like this often change or fall apart before anything is signed.",
-      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 27.)",
+      "takeaway": "SYDNEY, Nov. 28, 2026 /PRNewswire/ -- KuCoin highlighted the importance of connecting global exchange capabilities with local responsibilities at CryptoCon Sydney at ICC Sydney.",
+      "whyItMatters": "Demand for power, data centers and energy transition projects is pulling record private capital into infrastructure.",
+      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the effective fed funds rate is 3.88%. Long-lived assets such as infrastructure, insurance portfolios and annuities are priced off these yields. (FRED data as of Nov 27.)",
       "beginnerNote": {
         "term": "Infrastructure fund",
         "explanation": "A fund that owns essential physical assets such as power, pipelines, data centers, airports and fiber, which usually produce steady, long-term cash flows."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "e0373d555c91",
+      "title": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND, INC. REPORTS SECOND QUARTER EARNINGS",
+      "url": "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-reports-second-quarter-earnings-302951846.html",
+      "publishedAt": "2026-11-27T21:06:00.000Z",
+      "source": {
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
+      },
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "earnings",
+        "label": "Earnings & AUM"
+      },
+      "importance": 1,
+      "takeaway": "NEW YORK, Nov. 27, 2026 /PRNewswire/ -- AllianceBernstein Global High Income Fund, Inc. (NYSE: AWF), a registered closed‑end investment company, today announced earnings for the second quarter ended September 30, 2026.",
+      "whyItMatters": "These results show where client money is flowing right now, and gains at the biggest managers often come at the expense of smaller rivals chasing the same clients.",
+      "marketContext": "The S&P 500 stands at 7,182.78 (down 0.3% on the prior reading) and the VIX is 26.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Assets under management (AUM)",
+        "explanation": "The total market value of money a firm invests on behalf of clients. It is the main yardstick of an asset manager's size."
       },
       "storyType": "news",
       "aiSummarized": false
@@ -1205,40 +1112,66 @@
       "aiSummarized": false
     },
     {
-      "id": "35c9c8810ee1",
-      "title": "Hyatt Celebrate 10 Years of me and all hotels, with a Focus on Distinctive Lifestyle Hospitality and European Growth",
-      "url": "https://www.hospitalitynet.org/news/4135723/hyatt-celebrate-10-years-of-me-and-all-hotels-with-a-focus-on-distinctive-lifestyle-hospitality-and-european-growth",
-      "publishedAt": "2026-11-27T10:34:42.000Z",
+      "id": "b083f71e2965",
+      "title": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
+      "url": "https://www.prnewswire.com/news-releases/first-citizens-bank-enters-into-whole-bank-purchase-of-united-fidelity-bank-fsb-302951956.html",
+      "publishedAt": "2026-11-28T00:40:00.000Z",
       "source": {
-        "id": "hospitality-net",
-        "name": "Hospitality Net",
-        "homepage": "https://www.hospitalitynet.org/",
-        "contentType": "news"
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
       },
-      "section": "real-estate",
-      "firms": [
-        "Hyatt"
-      ],
+      "section": "private-equity",
+      "firms": [],
       "theme": {
-        "id": "hotels",
-        "label": "Hotels & Hospitality"
+        "id": "deals",
+        "label": "M&A & Buyouts"
       },
-      "importance": 3,
-      "takeaway": "Hyatt marks 10 years of Me and All Hotels, a lifestyle brand acquired in June 2024, now comprising nine properties and 1,651 rooms across Germany and Switzerland, with plans for further European growth.",
-      "whyItMatters": "Hotel values move with travel demand and room rates, so hotel news is an early read on consumer and business spending.",
-      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Nov 27.)",
+      "importance": 1,
+      "takeaway": "Acquisition strengthens First Citizens' competitive position and supports sustainable value creation for stakeholders RALEIGH, N.C., Nov. 27, 2026 /PRNewswire/ -- First-Citizens Bank & Trust Company (\"First Citizens Bank\").",
+      "whyItMatters": "Each deal reveals where sponsors see value and which sectors they expect to outperform.",
+      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 27.)",
       "beginnerNote": {
-        "term": "RevPAR",
-        "explanation": "Revenue per available room: a hotel's room revenue divided by all its rooms, sold or not. It equals occupancy times average daily rate, so it captures both how full a hotel is and what it charges. It is the industry's headline performance number."
+        "term": "Take-private",
+        "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "9e765ac2f2e9",
-      "title": "Google Buys King's Cross HQ For £500M: The London Deal Sheet",
-      "url": "https://www.bisnow.com/news/london/deal-sheet/google-buys-king-s-cross-hq-for-pound500m-the-london-deal-sheet",
-      "publishedAt": "2026-11-26T19:15:41.000Z",
+      "id": "d5cbefb5de5e",
+      "title": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank",
+      "url": "https://www.prnewswire.com/news-releases/peak-credit-union-announces-agreement-to-acquire-southwest-heritage-bank-302951825.html",
+      "publishedAt": "2026-11-27T22:30:00.000Z",
+      "source": {
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
+      },
+      "section": "private-equity",
+      "firms": [],
+      "theme": {
+        "id": "deals",
+        "label": "M&A & Buyouts"
+      },
+      "importance": 1,
+      "takeaway": "The proposed acquisition would deepen business banking expertise and expand Peak's reach into Arizona and New Mexico EUGENE, Ore. and LACEY, Wash. and SCOTTSDALE, Ariz., Nov. 27.",
+      "whyItMatters": "Peak Credit Union's deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
+      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Take-private",
+        "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "ab6cdd7c4ff3",
+      "title": "Hines Acquires Schiphol Logistics Park As Dutch Deals Pick Up Pace",
+      "url": "https://www.bisnow.com/news/netherlands/infrastructure/hines-acquire-schiphol-logistics-park-as-dutch-logistics-deals-pick-up-pace",
+      "publishedAt": "2026-11-29T17:11:52.000Z",
       "source": {
         "id": "bisnow",
         "name": "Bisnow",
@@ -1252,8 +1185,36 @@
         "label": "Real Estate"
       },
       "importance": 2,
-      "takeaway": "Google buys 6 Pancras Square in King's Cross for £500M, plus major London housing, planning, funding and people moves.",
-      "whyItMatters": "Google's £500m deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
+      "takeaway": "Hines and Garbe drive momentum in Dutch logistics CRE with major Schiphol and Amersfoort deals, boosting airport and national distribution hubs.",
+      "whyItMatters": "Hines' deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
+      "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Distributions (DPI)",
+        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "1b9b7a182c28",
+      "title": "Sunday Summary: Before the Turkey Was Even Carved!",
+      "url": "https://commercialobserver.com/2026/11/sunday-summary-before-the-turkey-was-even-carved/",
+      "publishedAt": "2026-11-29T14:00:41.000Z",
+      "source": {
+        "id": "commercial-observer",
+        "name": "Commercial Observer",
+        "homepage": "https://commercialobserver.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [],
+      "theme": {
+        "id": "real-estate",
+        "label": "Real Estate"
+      },
+      "importance": 2,
+      "takeaway": "The week kicked off — before the markets even opened.",
+      "whyItMatters": "Real estate trends reveal where demand is strong (data centers, logistics, housing) and where it is weak (older offices).",
       "marketContext": "The 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Nov 27.)",
       "beginnerNote": {
         "term": "Cap rate",
@@ -1319,100 +1280,10 @@
       "aiSummarized": false
     },
     {
-      "id": "138cce0ec6ec",
-      "title": "Inside Bridgewater's $4.5 billion AI-powered hedge fund",
-      "url": "https://www.opalesque.com/fullarticle/717309/Inside_billion_hedge_fund730.html",
-      "publishedAt": "2026-11-26T23:43:20.000Z",
-      "source": {
-        "id": "opalesque",
-        "name": "Opalesque",
-        "homepage": "https://www.opalesque.com/",
-        "contentType": "news"
-      },
-      "section": "hedge-funds",
-      "firms": [
-        "Bridgewater"
-      ],
-      "theme": {
-        "id": "hedge-funds",
-        "label": "Hedge Funds"
-      },
-      "importance": 3,
-      "takeaway": "Bridgewater's machine-learning fund, AIA Macro, launched in July 2024 with almost $2bn and now runs over $4.5bn.",
-      "whyItMatters": "Hedge funds are often the first to act on shifts in rates, currencies and volatility, so their behavior is an early signal.",
-      "marketContext": "The VIX is 26.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Alpha",
-        "explanation": "Returns above what the overall market delivered, a measure of a manager's skill rather than just market exposure."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "b5fcb3da0053",
-      "title": "Hedge funds are retreating from stocks, but not everyone is following them",
-      "url": "https://www.opalesque.com/fullarticle/717303/Hedge_funds_are_retreating_from_stocks_but_not730.html",
-      "publishedAt": "2026-11-26T23:53:20.000Z",
-      "source": {
-        "id": "opalesque",
-        "name": "Opalesque",
-        "homepage": "https://www.opalesque.com/",
-        "contentType": "news"
-      },
-      "section": "hedge-funds",
-      "firms": [
-        "Goldman Sachs"
-      ],
-      "theme": {
-        "id": "hedge-funds",
-        "label": "Hedge Funds"
-      },
-      "importance": 2,
-      "takeaway": "Goldman Sachs' hedge fund clients raised their ETF shorts by 19 percentage points in a single week after five weeks of cutting exposure.",
-      "whyItMatters": "Large multi-strategy and macro funds move significant capital; their moves can amplify market trends.",
-      "marketContext": "The VIX is 26.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Multi-strategy fund",
-        "explanation": "A hedge fund that allocates money to many independent trading teams (pods) across strategies, aiming for steady returns with tight risk limits."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "4de4fe2d38e0",
-      "title": "Capital preservation rather than chasing the market higher is how hedge funds are negotiating market volatility",
-      "url": "https://www.opalesque.com/fullarticle/717302/Capital_preservation_rather_than_chasing_the_market_higher730.html",
-      "publishedAt": "2026-11-26T23:55:00.000Z",
-      "source": {
-        "id": "opalesque",
-        "name": "Opalesque",
-        "homepage": "https://www.opalesque.com/",
-        "contentType": "news"
-      },
-      "section": "hedge-funds",
-      "firms": [
-        "Goldman Sachs"
-      ],
-      "theme": {
-        "id": "markets",
-        "label": "Market Moves"
-      },
-      "importance": 2,
-      "takeaway": "Funds are cutting net and gross exposure and adding shorts through single stocks, index futures and ETFs, which casts doubt on a Santa rally.",
-      "whyItMatters": "Rising stocks lift the value of private companies priced against public peers and help keep the IPO window open for exits.",
-      "marketContext": "The VIX is 26.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Volatility (VIX)",
-        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "0168a366b661",
-      "title": "Fidelity Files for a Spot Chainlink ETF That Would Trade on Nasdaq, Extending Its Crypto Fund Lineup Beyond Bitcoin and Ether",
-      "url": "https://hedgeco.net/news/11/2026/fidelity-files-for-a-spot-chainlink-etf-that-would-trade-on-nasdaq-extending-its-crypto-fund-lineup-beyond-bitcoin-and-ether.html",
-      "publishedAt": "2026-11-27T11:53:40.000Z",
+      "id": "8807af5aee84",
+      "title": "Haircuts Are Becoming the Price of Leverage. What Is Your Manager’s Collateral Worth in Stress?",
+      "url": "https://hedgeco.net/news/11/2026/haircuts-are-becoming-the-price-of-leverage-what-is-your-managers-collateral-worth-in-stress.html",
+      "publishedAt": "2026-11-29T12:53:34.000Z",
       "source": {
         "id": "hedgeco",
         "name": "HedgeCo Networks",
@@ -1422,18 +1293,46 @@
       "section": "hedge-funds",
       "firms": [],
       "theme": {
-        "id": "markets",
-        "label": "Market Moves"
+        "id": "regulation",
+        "label": "Regulation & Policy"
       },
       "importance": 2,
-      "takeaway": "Fidelity has filed a preliminary registration statement on Form S-1 with the Securities and Exchange Commission for the Fidelity Chainlink Fund.",
-      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
+      "takeaway": "Two regulators and one lending protocol spent the week putting numbers on the same idea.",
+      "whyItMatters": "Signs of strain are an early warning for its investors: more defaults or deferred interest would cut income and push down the value of the loans.",
       "marketContext": "The VIX is 26.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.77%, near long-run norms (unchanged on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 27.)",
       "beginnerNote": {
-        "term": "Volatility (VIX)",
-        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+        "term": "Accredited investor",
+        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
       },
       "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "4e8f5d5da233",
+      "title": "Managing $300 Billion for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
+      "url": "https://omny.fm/shows/masters-in-business/managing-300-billion-for-ultra-wealthy-families-masters-in-business-with-holly-macdonald",
+      "publishedAt": "2026-11-27T18:14:56.000Z",
+      "source": {
+        "id": "masters-in-business",
+        "name": "Masters in Business (Bloomberg podcast)",
+        "homepage": "https://www.bloomberg.com/podcasts/series/masters-in-business",
+        "contentType": "podcast"
+      },
+      "section": "voices",
+      "firms": [],
+      "theme": {
+        "id": "voices",
+        "label": "Investor Outlook"
+      },
+      "importance": 2,
+      "takeaway": "Barry speaks with Holly MacDonald, CEO of Bessemer Trust.",
+      "whyItMatters": "Holly MacDonald's take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
+      "marketContext": "The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Nov 27.)",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "podcast",
       "aiSummarized": false
     },
     {
@@ -1463,68 +1362,12 @@
       },
       "storyType": "podcast",
       "aiSummarized": false
-    },
-    {
-      "id": "c01bdceaeeae",
-      "title": "Marc Levinson on How UPS Created Modern Logistics",
-      "url": "https://omny.fm/shows/odd-lots/marc-levinson-on-how-ups-created-modern-logistics",
-      "publishedAt": "2026-11-26T09:00:00.000Z",
-      "source": {
-        "id": "odd-lots",
-        "name": "Odd Lots (Bloomberg podcast)",
-        "homepage": "https://www.bloomberg.com/oddlots",
-        "contentType": "podcast"
-      },
-      "section": "voices",
-      "firms": [],
-      "theme": {
-        "id": "voices",
-        "label": "Investor Outlook"
-      },
-      "importance": 2,
-      "takeaway": "UPS was founded nearly a century ago in the basement of a Seattle saloon by James E. Casey and his business partner Claude Ryan.",
-      "whyItMatters": "Marc Levinson's take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
-      "marketContext": "The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Market cycle",
-        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
-      },
-      "storyType": "podcast",
-      "aiSummarized": false
-    },
-    {
-      "id": "f7e442eafb3d",
-      "title": "At The Money Fan Favorite: Who Is Wealthy in America, and How Did They Get Rich?",
-      "url": "https://omny.fm/shows/masters-in-business/at-the-money-fan-favorite-who-is-wealthy-in-america-and-how-did-they-get-rich",
-      "publishedAt": "2026-11-25T22:12:06.000Z",
-      "source": {
-        "id": "masters-in-business",
-        "name": "Masters in Business (Bloomberg podcast)",
-        "homepage": "https://www.bloomberg.com/podcasts/series/masters-in-business",
-        "contentType": "podcast"
-      },
-      "section": "voices",
-      "firms": [],
-      "theme": {
-        "id": "voices",
-        "label": "Investor Outlook"
-      },
-      "importance": 2,
-      "takeaway": "On this special, fan favorite episode of ‘At The Money’, Barry speaks with Owen Zidar, a professor of Economics and Public Affairs at Princeton and Eric Zwick, a professor of Economic and Finance at the University of Chicago Booth School of Business about their latest book.",
-      "whyItMatters": "This take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
-      "marketContext": "The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.85% (down 6 bps on the prior reading) and the 10Y–2Y yield curve is +0.25 pts (positively sloped). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Nov 27.)",
-      "beginnerNote": {
-        "term": "Market cycle",
-        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
-      },
-      "storyType": "podcast",
-      "aiSummarized": false
     }
   ],
   "stats": {
     "sourcesChecked": 52,
     "sourcesOk": 34,
-    "candidates": 89,
-    "selected": 27
+    "candidates": 35,
+    "selected": 22
   }
 }
