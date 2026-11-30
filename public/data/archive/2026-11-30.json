@@ -1,0 +1,1530 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T23:21:22.698Z",
+  "engine": "rules-v5",
+  "edition": 69,
+  "brief": {
+    "headline": "Blackstone Sells 1,500-Unit Portfolio To Cardone Capital For $480M",
+    "bullets": [
+      "Real Estate: Blackstone sold more than 1,500 Tampa and Fort Lauderdale apartments to Grant Cardone’s Cardone Capital in a real estate and bitcoin deal.",
+      "Exits & Secondaries: Bain Capital-backed WHI Holdings and its shareholders are seeking to raise up to ¥105bn in the Japanese human resources software provider’s initial public offering, about 5% below their earlier target, according to a report by Bloomberg.",
+      "Private Markets: NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Ares Management Corporation announced today that its Chief Financial Officer, Jarrod Phillips, is scheduled to present at the 2026 Goldman Sachs Financial Services Conference on Wednesday, December 9, 2026, at am ET.",
+      "Real Estate: After nearly a decade of ownership, Blackstone’s industrial affiliate Link Logistics sold an Amazon warehouse in Broward County, Fla., for $55.9 million, property records show.",
+      "Family Offices & Wealth: The Los Angeles-based registered investment advisor added Snider Financial Group in Washington and Evexia Wealth in Wisconsin, pushing its total assets past $13 billion."
+    ],
+    "marketRead": "Bottom line: signals are mixed, with some markets calm and others showing strain, so expect selective risk-taking. The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the VIX is 23.8, an elevated reading that signals nervous markets. The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). High-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading).",
+    "themes": [
+      {
+        "id": "markets",
+        "label": "Market Moves",
+        "count": 4
+      },
+      {
+        "id": "family-office",
+        "label": "Family Offices & Wealth",
+        "count": 3
+      },
+      {
+        "id": "exits",
+        "label": "Exits & Secondaries",
+        "count": 3
+      },
+      {
+        "id": "voices",
+        "label": "Investor Outlook",
+        "count": 3
+      },
+      {
+        "id": "regulation",
+        "label": "Regulation & Policy",
+        "count": 2
+      },
+      {
+        "id": "deals",
+        "label": "M&A & Buyouts",
+        "count": 2
+      }
+    ]
+  },
+  "market": [
+    {
+      "id": "SP500",
+      "label": "S&P 500",
+      "unit": "index",
+      "value": 7297.49,
+      "previous": 7182.78,
+      "asOf": "2026-11-27",
+      "history": [
+        {
+          "date": "2026-10-28",
+          "value": 7743.98
+        },
+        {
+          "date": "2026-10-29",
+          "value": 7720.39
+        },
+        {
+          "date": "2026-10-30",
+          "value": 7580.07
+        },
+        {
+          "date": "2026-11-02",
+          "value": 7541.4
+        },
+        {
+          "date": "2026-11-03",
+          "value": 7568.92
+        },
+        {
+          "date": "2026-11-04",
+          "value": 7688.62
+        },
+        {
+          "date": "2026-11-05",
+          "value": 7353.73
+        },
+        {
+          "date": "2026-11-06",
+          "value": 7376.86
+        },
+        {
+          "date": "2026-11-09",
+          "value": 7549.94
+        },
+        {
+          "date": "2026-11-10",
+          "value": 7520.93
+        },
+        {
+          "date": "2026-11-11",
+          "value": 7619.38
+        },
+        {
+          "date": "2026-11-12",
+          "value": 7592.4
+        },
+        {
+          "date": "2026-11-13",
+          "value": 7561.67
+        },
+        {
+          "date": "2026-11-16",
+          "value": 7416.59
+        },
+        {
+          "date": "2026-11-17",
+          "value": 7340.53
+        },
+        {
+          "date": "2026-11-18",
+          "value": 7323.63
+        },
+        {
+          "date": "2026-11-19",
+          "value": 7175.83
+        },
+        {
+          "date": "2026-11-20",
+          "value": 6910.39
+        },
+        {
+          "date": "2026-11-23",
+          "value": 7237.17
+        },
+        {
+          "date": "2026-11-24",
+          "value": 7201.09
+        },
+        {
+          "date": "2026-11-25",
+          "value": 7182.78
+        },
+        {
+          "date": "2026-11-27",
+          "value": 7297.49
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "id": "DGS10",
+      "label": "10-Yr Treasury",
+      "unit": "percent",
+      "value": 4.94,
+      "previous": 4.85,
+      "asOf": "2026-11-27",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "value": 4.99
+        },
+        {
+          "date": "2026-10-28",
+          "value": 5.05
+        },
+        {
+          "date": "2026-10-29",
+          "value": 4.98
+        },
+        {
+          "date": "2026-10-30",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-03",
+          "value": 4.95
+        },
+        {
+          "date": "2026-11-04",
+          "value": 4.9
+        },
+        {
+          "date": "2026-11-05",
+          "value": 4.84
+        },
+        {
+          "date": "2026-11-06",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-09",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.98
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5.15
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5.12
+        },
+        {
+          "date": "2026-11-17",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5.07
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.04
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "id": "DGS2",
+      "label": "2-Yr Treasury",
+      "unit": "percent",
+      "value": 4.69,
+      "previous": 4.61,
+      "asOf": "2026-11-27",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "value": 4.7
+        },
+        {
+          "date": "2026-10-28",
+          "value": 4.67
+        },
+        {
+          "date": "2026-10-29",
+          "value": 4.61
+        },
+        {
+          "date": "2026-10-30",
+          "value": 4.56
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.59
+        },
+        {
+          "date": "2026-11-03",
+          "value": 4.61
+        },
+        {
+          "date": "2026-11-04",
+          "value": 4.58
+        },
+        {
+          "date": "2026-11-05",
+          "value": 4.46
+        },
+        {
+          "date": "2026-11-06",
+          "value": 4.51
+        },
+        {
+          "date": "2026-11-09",
+          "value": 4.56
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.73
+        },
+        {
+          "date": "2026-11-12",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-13",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-16",
+          "value": 4.83
+        },
+        {
+          "date": "2026-11-17",
+          "value": 4.8
+        },
+        {
+          "date": "2026-11-18",
+          "value": 4.8
+        },
+        {
+          "date": "2026-11-19",
+          "value": 4.76
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.61
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.69
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+      "id": "T10Y2Y",
+      "label": "10Y–2Y Curve",
+      "unit": "percent",
+      "value": 0.19,
+      "previous": 0.25,
+      "asOf": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-10-28",
+          "value": 0.38
+        },
+        {
+          "date": "2026-10-29",
+          "value": 0.37
+        },
+        {
+          "date": "2026-10-30",
+          "value": 0.38
+        },
+        {
+          "date": "2026-11-02",
+          "value": 0.32
+        },
+        {
+          "date": "2026-11-03",
+          "value": 0.34
+        },
+        {
+          "date": "2026-11-04",
+          "value": 0.32
+        },
+        {
+          "date": "2026-11-05",
+          "value": 0.38
+        },
+        {
+          "date": "2026-11-06",
+          "value": 0.35
+        },
+        {
+          "date": "2026-11-09",
+          "value": 0.32
+        },
+        {
+          "date": "2026-11-10",
+          "value": 0.25
+        },
+        {
+          "date": "2026-11-12",
+          "value": 0.24
+        },
+        {
+          "date": "2026-11-13",
+          "value": 0.27
+        },
+        {
+          "date": "2026-11-16",
+          "value": 0.29
+        },
+        {
+          "date": "2026-11-17",
+          "value": 0.3
+        },
+        {
+          "date": "2026-11-18",
+          "value": 0.27
+        },
+        {
+          "date": "2026-11-19",
+          "value": 0.28
+        },
+        {
+          "date": "2026-11-20",
+          "value": 0.29
+        },
+        {
+          "date": "2026-11-23",
+          "value": 0.29
+        },
+        {
+          "date": "2026-11-24",
+          "value": 0.28
+        },
+        {
+          "date": "2026-11-25",
+          "value": 0.24
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0.25
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.19
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    {
+      "id": "VIXCLS",
+      "label": "VIX",
+      "unit": "index",
+      "value": 23.81,
+      "previous": 26.8,
+      "asOf": "2026-11-27",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "value": 17.2
+        },
+        {
+          "date": "2026-10-30",
+          "value": 19.42
+        },
+        {
+          "date": "2026-11-02",
+          "value": 21.15
+        },
+        {
+          "date": "2026-11-03",
+          "value": 20.83
+        },
+        {
+          "date": "2026-11-04",
+          "value": 16.61
+        },
+        {
+          "date": "2026-11-05",
+          "value": 28.18
+        },
+        {
+          "date": "2026-11-06",
+          "value": 25.64
+        },
+        {
+          "date": "2026-11-09",
+          "value": 19.92
+        },
+        {
+          "date": "2026-11-10",
+          "value": 19.46
+        },
+        {
+          "date": "2026-11-11",
+          "value": 17.49
+        },
+        {
+          "date": "2026-11-12",
+          "value": 18.7
+        },
+        {
+          "date": "2026-11-13",
+          "value": 19.3
+        },
+        {
+          "date": "2026-11-16",
+          "value": 22.91
+        },
+        {
+          "date": "2026-11-17",
+          "value": 25.46
+        },
+        {
+          "date": "2026-11-18",
+          "value": 24.56
+        },
+        {
+          "date": "2026-11-19",
+          "value": 28.44
+        },
+        {
+          "date": "2026-11-20",
+          "value": 35.89
+        },
+        {
+          "date": "2026-11-23",
+          "value": 26.62
+        },
+        {
+          "date": "2026-11-24",
+          "value": 26.36
+        },
+        {
+          "date": "2026-11-25",
+          "value": 28.29
+        },
+        {
+          "date": "2026-11-26",
+          "value": 26.8
+        },
+        {
+          "date": "2026-11-27",
+          "value": 23.81
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
+    },
+    {
+      "id": "BAMLH0A0HYM2",
+      "label": "High-Yield Spread",
+      "unit": "percent",
+      "value": 3.68,
+      "previous": 3.77,
+      "asOf": "2026-11-27",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "value": 3.26
+        },
+        {
+          "date": "2026-10-30",
+          "value": 3.44
+        },
+        {
+          "date": "2026-11-02",
+          "value": 3.43
+        },
+        {
+          "date": "2026-11-03",
+          "value": 3.4
+        },
+        {
+          "date": "2026-11-04",
+          "value": 3.32
+        },
+        {
+          "date": "2026-11-05",
+          "value": 3.48
+        },
+        {
+          "date": "2026-11-06",
+          "value": 3.42
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.34
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.3
+        },
+        {
+          "date": "2026-11-11",
+          "value": 3.3
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.2
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.23
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.34
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.43
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.47
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.52
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.76
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.63
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.72
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.77
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.77
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.68
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    },
+    {
+      "id": "DFF",
+      "label": "Fed Funds Rate",
+      "unit": "percent",
+      "value": 3.88,
+      "previous": 3.88,
+      "asOf": "2026-11-27",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-07",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-08",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-11",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-14",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-15",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-21",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-22",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.88
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
+    }
+  ],
+  "topStoryIds": [
+    "7159ecaf0096",
+    "73710b2ddb8f",
+    "46fa47bd5930"
+  ],
+  "items": [
+    {
+      "id": "ccd6c2277254",
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-30T22:29:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 2,
+      "takeaway": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "bb697313f27e",
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-30T21:56:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 2,
+      "takeaway": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
+      "whyItMatters": "Big market moves change portfolio weights and can prompt rebalancing across asset classes.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "5b22fe3ed648",
+      "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+      "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+      "publishedAt": "2026-11-30T21:36:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 2,
+      "takeaway": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "10bf2135e22f",
+      "title": "Regulators Close United Fidelity Bank",
+      "url": "https://www.marketsmedia.com/regulators-close-united-fidelity-bank/",
+      "publishedAt": "2026-11-30T08:48:03.000Z",
+      "source": {
+        "id": "markets-media",
+        "name": "Markets Media",
+        "homepage": "https://www.marketsmedia.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "regulation",
+        "label": "Regulation & Policy"
+      },
+      "importance": 2,
+      "takeaway": "First Citizens will assume substantially all deposits & buy substantially all assets of United Fidelity.",
+      "whyItMatters": "If regulators act on it, the change would affect how these products are offered and taxed, so the industry is pushing for clarity before rules are set.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Accredited investor",
+        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "2aed5d43c482",
+      "title": "Sweden to Join T2",
+      "url": "https://www.marketsmedia.com/sweden-to-join-t2/",
+      "publishedAt": "2026-11-30T08:32:54.000Z",
+      "source": {
+        "id": "markets-media",
+        "name": "Markets Media",
+        "homepage": "https://www.marketsmedia.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "people",
+        "label": "People & Leadership"
+      },
+      "importance": 1,
+      "takeaway": "Agreement paves way for settlement of large-value payments in Swedish kronor using T2.",
+      "whyItMatters": "Leadership changes at Agreement can reset strategy and priorities, so clients and fund investors will watch what the new team changes.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the VIX is 23.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "General partner (GP)",
+        "explanation": "The firm that runs a private fund, picks the investments and earns fees plus a share of profits."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "46fa47bd5930",
+      "title": "Ares Management Corporation to Present at the 2026 Goldman Sachs Financial Services Conference",
+      "url": "https://www.prnewswire.com/news-releases/ares-management-corporation-to-present-at-the-2026-goldman-sachs-financial-services-conference-302953001.html",
+      "publishedAt": "2026-11-30T21:30:00.000Z",
+      "source": {
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
+      },
+      "section": "private-markets",
+      "firms": [
+        "Ares",
+        "Goldman Sachs"
+      ],
+      "theme": {
+        "id": "private-markets",
+        "label": "Private Markets"
+      },
+      "importance": 3,
+      "takeaway": "NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Ares Management Corporation announced today that its Chief Financial Officer, Jarrod Phillips, is scheduled to present at the 2026 Goldman Sachs Financial Services Conference on Wednesday, December 9, 2026, at am ET.",
+      "whyItMatters": "Developments in private markets show how capital is being raised, deployed and returned outside public exchanges.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Limited partner (LP)",
+        "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "646f1d09a70f",
+      "title": "Bridgepoint and UK Ministry of Defence agree £500m investment partnership",
+      "url": "https://privateequitywire.com/news/bridgepoint-and-uk-ministry-of-defence-agree-500m-investment-partnership",
+      "publishedAt": "2026-11-30T10:44:00.000Z",
+      "source": {
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
+        "contentType": "news"
+      },
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "fundraising",
+        "label": "Fundraising"
+      },
+      "importance": 2,
+      "takeaway": "Bridgepoint has signed an agreement with the UK Ministry of Defence (MoD) to mobilise £500m in private capital for British defence, security and dual-use companies, according to a report by the Financial Times.",
+      "whyItMatters": "Bridgepoint's tie-up is a sign of where the business is heading, but its value to investors depends on how many customers actually use it.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Dry powder",
+        "explanation": "Money investors have committed to private funds that has not yet been invested. It is a measure of how much buying power is waiting on the sidelines."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "d2b2730a0be3",
+      "title": "DC Advisors Evolving Into Specialists, Hybrids, Wealth Camps",
+      "url": "https://www.wealthmanagement.com/rpa-news/dc-advisors-split-into-specialists-hybrids-wealth-camps",
+      "publishedAt": "2026-11-30T19:56:46.000Z",
+      "source": {
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
+        "contentType": "news"
+      },
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "insurance",
+        "label": "Insurance & Retirement"
+      },
+      "importance": 2,
+      "takeaway": "Advisors are adapting to convergence, plan growth and AI as specialists limit record keepers while hybrids and wealth advisors chase retirement and insurance opportunities.",
+      "whyItMatters": "Opening 401(k)s and retirement accounts to private markets could unlock a huge new pool of capital, with implications for fees and investor protection.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the effective fed funds rate is 3.88%. Long-lived assets such as infrastructure, insurance portfolios and annuities are priced off these yields. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Annuity",
+        "explanation": "An insurance product that pays a guaranteed income, often for life. Insurers invest the premiums, increasingly in private credit."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "c182c1faa8cf",
+      "title": "Canadian CMI secures $100m to launch mortgage platform for self-employed",
+      "url": "https://alternativecreditinvestor.com/2026/11/30/canadian-cmi-secures-100m-to-launch-mortgage-platform-for-self-employed/",
+      "publishedAt": "2026-11-30T15:38:01.000Z",
+      "source": {
+        "id": "alt-credit-investor",
+        "name": "Alternative Credit Investor",
+        "homepage": "https://alternativecreditinvestor.com/",
+        "contentType": "news"
+      },
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "regulation",
+        "label": "Regulation & Policy"
+      },
+      "importance": 2,
+      "takeaway": "Canadian non-bank mortgage lender CMI Financial Group has received $100m (£77m) of institutional capital to launch its FlexPath mortgage programme.",
+      "whyItMatters": "Canadian CMI's launch adds a new way to invest in real estate, and how quickly it attracts money will show how deep demand really is.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Accredited investor",
+        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "4d8c7b9fc737",
+      "title": "Composition Wealth Adds $1B in Double Deal",
+      "url": "https://www.wealthmanagement.com/ria-news/composition-wealth-acquires-two-rias-with-1-billion",
+      "publishedAt": "2026-11-30T20:46:24.000Z",
+      "source": {
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 3,
+      "takeaway": "The Los Angeles-based registered investment advisor added Snider Financial Group in Washington and Evexia Wealth in Wisconsin, pushing its total assets past $13 billion.",
+      "whyItMatters": "Private-market firms are racing to reach wealthy families and individuals, their biggest new source of growth after pensions and endowments.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "RIA",
+        "explanation": "Registered investment adviser, an independent firm legally obliged to act in its clients' best interests when giving investment advice."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "f7e992f932fd",
+      "title": "DOJ Alleges Montana Advisor Defrauded Clients of $25M",
+      "url": "https://www.wealthmanagement.com/ria-news/montana-advisor-charged-in-25-million-fraud-scheme",
+      "publishedAt": "2026-11-30T19:19:41.000Z",
+      "source": {
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 3,
+      "takeaway": "Investigators claim Missoula-based advisor Richard Blosser diverted millions from investors, allegedly including funds from a deceased client’s trust.",
+      "whyItMatters": "The outcome could mean fines or new limits, and cases like this often set the rules the rest of the industry has to follow.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "03a5e9154a23",
+      "title": "Your Family Office Just Became a Bank. Nobody Told It.",
+      "url": "https://www.wealthmanagement.com/high-net-worth/your-family-office-just-became-a-bank-nobody-told-it-",
+      "publishedAt": "2026-11-30T16:08:20.000Z",
+      "source": {
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 3,
+      "takeaway": "Family capital is filling the gaps left by banks and direct lenders in middle-market deals.",
+      "whyItMatters": "Family offices are becoming more institutional, direct and influential investors, often competing alongside PE firms for deals.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Direct lending",
+        "explanation": "The largest form of private credit: a fund lends directly to a company, often one owned by private equity, without a bank in the middle."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "19050e95652f",
+      "title": "Investcorp and Arab Bank expand alternatives offering",
+      "url": "https://alternativecreditinvestor.com/2026/11/30/investcorp-and-arab-bank-expand-alternatives-offering/",
+      "publishedAt": "2026-11-30T11:01:34.000Z",
+      "source": {
+        "id": "alt-credit-investor",
+        "name": "Alternative Credit Investor",
+        "homepage": "https://alternativecreditinvestor.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "exits",
+        "label": "Exits & Secondaries"
+      },
+      "importance": 2,
+      "takeaway": "Alternative investment firm Investcorp and Arab Bank have announced a distribution agreement to broaden access to alternative investment opportunities for Arab Bank’s clients across the Middle East and North Africa.",
+      "whyItMatters": "Exits return cash to investors. A slow exit market has left many LPs waiting on distributions, so every sale or IPO is closely watched.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the VIX is 23.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Distributions (DPI)",
+        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "73710b2ddb8f",
+      "title": "Bain-backed WHI cuts Japan IPO target to ¥105bn",
+      "url": "https://privateequitywire.com/news/bain-backed-whi-cuts-japan-ipo-target-to-105bn",
+      "publishedAt": "2026-11-30T10:31:00.000Z",
+      "source": {
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
+        "contentType": "news"
+      },
+      "section": "private-equity",
+      "firms": [
+        "Bain Capital"
+      ],
+      "theme": {
+        "id": "exits",
+        "label": "Exits & Secondaries"
+      },
+      "importance": 3,
+      "takeaway": "Bain Capital-backed WHI Holdings and its shareholders are seeking to raise up to ¥105bn in the Japanese human resources software provider’s initial public offering, about 5% below their earlier target, according to a report by Bloomberg.",
+      "whyItMatters": "Bain-backed WHI's ¥105bn sale gives a live read on what private assets are really worth, and every completed sale returns cash that investors can put into new funds.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the VIX is 23.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "IPO",
+        "explanation": "Initial public offering, when a private company first sells shares on a stock exchange. It is a key exit route for private-equity and venture investors."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "c4549f9674f0",
+      "title": "CD&R to take 30% stake in Clariant as part of $4.7bn Ashland deal",
+      "url": "https://privateequitywire.com/news/cd-r-to-take-30-stake-in-clariant-as-part-of-4-7bn-ashland-deal",
+      "publishedAt": "2026-11-30T10:38:00.000Z",
+      "source": {
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
+        "contentType": "news"
+      },
+      "section": "private-equity",
+      "firms": [],
+      "theme": {
+        "id": "deals",
+        "label": "M&A & Buyouts"
+      },
+      "importance": 2,
+      "takeaway": "Clariant will reportedly pay $74 per share in cash.",
+      "whyItMatters": "Clariant's $4.7bn deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Take-private",
+        "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "f2b47df2a22b",
+      "title": "GTCR sees buyout opportunities improve as valuations fall",
+      "url": "https://privateequitywire.com/news/gtcr-sees-buyout-opportunities-improve-as-valuations-fall",
+      "publishedAt": "2026-11-30T10:34:00.000Z",
+      "source": {
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
+        "contentType": "news"
+      },
+      "section": "private-equity",
+      "firms": [],
+      "theme": {
+        "id": "deals",
+        "label": "M&A & Buyouts"
+      },
+      "importance": 2,
+      "takeaway": "Roche reportedly said some managers are beginning to sell companies at lower multiples than they paid as the industry works through a $4tn backlog of ageing unsold assets.",
+      "whyItMatters": "GTCR's view on private equity is a useful benchmark from someone close to the market, but it is a forecast to weigh against your own, not a guarantee.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Leveraged buyout (LBO)",
+        "explanation": "Buying a company using a large amount of borrowed money, secured against the company's own cash flows, to amplify returns."
+      },
+      "storyType": "quote",
+      "aiSummarized": false
+    },
+    {
+      "id": "b7811001c724",
+      "title": "NEUBERGER HIGH YIELD STRATEGIES FUND ANNOUNCES MONTHLY DISTRIBUTION",
+      "url": "https://www.prnewswire.com/news-releases/neuberger-high-yield-strategies-fund-announces-monthly-distribution-302953125.html",
+      "publishedAt": "2026-11-30T23:10:00.000Z",
+      "source": {
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
+      },
+      "section": "private-equity",
+      "firms": [],
+      "theme": {
+        "id": "exits",
+        "label": "Exits & Secondaries"
+      },
+      "importance": 2,
+      "takeaway": "NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Neuberger High Yield Strategies Fund Inc. (NYSE American: NHS) (the \"Fund\") has announced a distribution declaration of $0.0905 per share of common stock.",
+      "whyItMatters": "Moves in rates feed straight into borrowing costs for deals, bond prices and property values, so they change the hurdle every investment has to clear.",
+      "marketContext": "The S&P 500 stands at 7,297.49 (up 1.6% on the prior reading) and the VIX is 23.8, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Distributions (DPI)",
+        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "7159ecaf0096",
+      "title": "Blackstone Sells 1,500-Unit Portfolio To Cardone Capital For $480M",
+      "url": "https://www.bisnow.com/news/national/multifamily/blackstone-sells-1-500-unit-portfolio-to-cardone-capital-for-record-480m",
+      "publishedAt": "2026-11-30T18:57:16.000Z",
+      "source": {
+        "id": "bisnow",
+        "name": "Bisnow",
+        "homepage": "https://www.bisnow.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "Blackstone"
+      ],
+      "theme": {
+        "id": "real-estate",
+        "label": "Real Estate"
+      },
+      "importance": 5,
+      "takeaway": "Blackstone sold more than 1,500 Tampa and Fort Lauderdale apartments to Grant Cardone’s Cardone Capital in a real estate and bitcoin deal.",
+      "whyItMatters": "The $480m deal for this apartment property is a fresh price point for apartment values, which owners, lenders and appraisers use to value similar buildings.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Cap rate",
+        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "1323ac5a69fe",
+      "title": "Blackstone Sells Amazon Warehouse in South Florida",
+      "url": "https://commercialobserver.com/2026/11/blackstone-amazon-south-florida-wilton-manors-link-logistics-ip-capital-partners/",
+      "publishedAt": "2026-11-30T20:01:46.000Z",
+      "source": {
+        "id": "commercial-observer",
+        "name": "Commercial Observer",
+        "homepage": "https://commercialobserver.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "Blackstone"
+      ],
+      "theme": {
+        "id": "real-estate",
+        "label": "Real Estate"
+      },
+      "importance": 4,
+      "takeaway": "After nearly a decade of ownership, Blackstone’s industrial affiliate Link Logistics sold an Amazon warehouse in Broward County, Fla., for $55.9 million, property records show.",
+      "whyItMatters": "The $55.9 million deal for this industrial property is a fresh price point for industrial property values, which owners, lenders and appraisers use to value similar buildings.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Cap rate",
+        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "4f47acee3af3",
+      "title": "IHG Hotels & Resorts Achieves 1,000-Hotel Milestone in Greater China",
+      "url": "https://www.hospitalitynet.org/news/4135743/ihg-hotels-resorts-achieves-1000-hotel-milestone-in-greater-china",
+      "publishedAt": "2026-11-30T10:18:09.000Z",
+      "source": {
+        "id": "hospitality-net",
+        "name": "Hospitality Net",
+        "homepage": "https://www.hospitalitynet.org/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "IHG"
+      ],
+      "theme": {
+        "id": "hotels",
+        "label": "Hotels & Hospitality"
+      },
+      "importance": 3,
+      "takeaway": "IHG's 1,000th hotel in Greater China is InterContinental Shenzhen ICSZ, with a pipeline of 600+ more; the region now accounts for ~20% of IHG's global open rooms.",
+      "whyItMatters": "Hotels are an operating business as much as property, so their profits swing with travel demand, labor costs and room rates.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "RevPAR",
+        "explanation": "Revenue per available room: a hotel's room revenue divided by all its rooms, sold or not. It equals occupancy times average daily rate, so it captures both how full a hotel is and what it charges. It is the industry's headline performance number."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "ace73fe57968",
+      "title": "Marriott Tests Outdoor Collection With Eight Rare India Hotels",
+      "url": "https://skift.com/2026/11/30/marriott-tests-outdoor-collection-with-eight-rare-india-hotels/",
+      "publishedAt": "2026-11-30T06:30:00.000Z",
+      "source": {
+        "id": "skift",
+        "name": "Skift",
+        "homepage": "https://skift.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "Marriott"
+      ],
+      "theme": {
+        "id": "hotels",
+        "label": "Hotels & Hospitality"
+      },
+      "importance": 3,
+      "takeaway": "But the Rare India deal gives Bonvoy a foothold in experiential travel and Marriott a new way to grow through independent hotel partnerships.",
+      "whyItMatters": "Hotel values move with travel demand and room rates, so hotel news is an early read on consumer and business spending.",
+      "marketContext": "The 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "RevPAR",
+        "explanation": "Revenue per available room: a hotel's room revenue divided by all its rooms, sold or not. It equals occupancy times average daily rate, so it captures both how full a hotel is and what it charges. It is the industry's headline performance number."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "b66be00b04b5",
+      "title": "Goldman Sachs Desk Sees About $100 Billion More Systematic Equity Selling This Week Before CTAs and Vol-Control Funds Turn Buyers in December",
+      "url": "https://hedgeco.net/news/11/2026/goldman-sachs-desk-sees-about-100-billion-more-systematic-equity-selling-this-week-before-ctas-and-vol-control-funds-turn-buyers-in-december.html",
+      "publishedAt": "2026-11-30T11:48:17.000Z",
+      "source": {
+        "id": "hedgeco",
+        "name": "HedgeCo Networks",
+        "homepage": "https://www.hedgeco.net/news/",
+        "contentType": "news"
+      },
+      "section": "hedge-funds",
+      "firms": [
+        "Goldman Sachs"
+      ],
+      "theme": {
+        "id": "voices",
+        "label": "Investor Outlook"
+      },
+      "importance": 3,
+      "takeaway": "Systematic macro funds enter the first week of December still in sell mode, according to a Goldman Sachs trading desk note reported by MarketWatch.",
+      "whyItMatters": "Goldman Sachs Desk's view is a useful benchmark from someone close to the market, but it is a forecast to weigh against your own, not a guarantee.",
+      "marketContext": "The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Market cycle",
+        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
+      },
+      "storyType": "quote",
+      "aiSummarized": false
+    },
+    {
+      "id": "b4f1f529f8a8",
+      "title": "Hedge funds prioritise capital preservation over year-end stock rally, says Goldman Sachs",
+      "url": "https://www.opalesque.com/fullarticle/717323/Hedge_funds_prioritise_capital_preservation_over_stock732.html",
+      "publishedAt": "2026-11-29T23:48:20.000Z",
+      "source": {
+        "id": "opalesque",
+        "name": "Opalesque",
+        "homepage": "https://www.opalesque.com/",
+        "contentType": "news"
+      },
+      "section": "hedge-funds",
+      "firms": [
+        "Goldman Sachs"
+      ],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 3,
+      "takeaway": "Goldman Sachs says hedge funds are protecting their 2026 gains rather than chasing a year-end rally, cutting stock exposure to multi-year lows after October's sell-off and November's volatility.",
+      "whyItMatters": "Goldman Sachs' view on hedge funds is a useful benchmark from someone close to the market, but it is a forecast to weigh against your own, not a guarantee.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "quote",
+      "aiSummarized": false
+    },
+    {
+      "id": "3ec30ed04e13",
+      "title": "U.S. Spot Bitcoin ETFs Shed $1.64 Billion in Thanksgiving Week as November Becomes the Worst Month on Record for the Funds",
+      "url": "https://hedgeco.net/news/11/2026/u-s-spot-bitcoin-etfs-shed-1-64-billion-in-thanksgiving-week-as-november-becomes-the-worst-month-on-record-for-the-funds.html",
+      "publishedAt": "2026-11-30T11:48:22.000Z",
+      "source": {
+        "id": "hedgeco",
+        "name": "HedgeCo Networks",
+        "homepage": "https://www.hedgeco.net/news/",
+        "contentType": "news"
+      },
+      "section": "hedge-funds",
+      "firms": [],
+      "theme": {
+        "id": "hedge-funds",
+        "label": "Hedge Funds"
+      },
+      "importance": 2,
+      "takeaway": "U.S. spot bitcoin exchange-traded funds lost about $1.64 billion in net outflows over the holiday-shortened week of November 23 to 27.",
+      "whyItMatters": "$1.64 billion of withdrawals show investors cooling on crypto, and if outflows continue they weigh on prices and on the managers' fee income.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Multi-strategy fund",
+        "explanation": "A hedge fund that allocates money to many independent trading teams (pods) across strategies, aiming for steady returns with tight risk limits."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "705c657a7dbe",
+      "title": "Aschenbrenners hedge fund spends $49,315 a day on Claude",
+      "url": "https://www.opalesque.com/fullarticle/717320/hedge_fund_spends_a_day_on732.html",
+      "publishedAt": "2026-11-29T23:53:20.000Z",
+      "source": {
+        "id": "opalesque",
+        "name": "Opalesque",
+        "homepage": "https://www.opalesque.com/",
+        "contentType": "news"
+      },
+      "section": "hedge-funds",
+      "firms": [],
+      "theme": {
+        "id": "hedge-funds",
+        "label": "Hedge Funds"
+      },
+      "importance": 2,
+      "takeaway": "Situational Awareness reportedly pays Anthropic about $18m a year to use Claude for stock picking, down from $23m a year at the end of October, even after losing 65% of its value last quarter.",
+      "whyItMatters": "Hedge-fund performance and positioning show how sophisticated money is navigating current markets.",
+      "marketContext": "The VIX is 23.8, an elevated reading that signals nervous markets and high-yield credit spreads are 3.68%, near long-run norms (down 9 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Multi-strategy fund",
+        "explanation": "A hedge fund that allocates money to many independent trading teams (pods) across strategies, aiming for steady returns with tight risk limits."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "c4865e47ef98",
+      "title": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)",
+      "url": "https://tedseides.libsyn.com/calpers-250-billion-private-equity-turnaround-anton-orlich-ep530-0",
+      "publishedAt": "2026-11-30T09:00:00.000Z",
+      "source": {
+        "id": "capital-allocators",
+        "name": "Capital Allocators with Ted Seides",
+        "homepage": "https://www.capitalallocators.com/",
+        "contentType": "podcast"
+      },
+      "section": "voices",
+      "firms": [],
+      "theme": {
+        "id": "voices",
+        "label": "Investor Outlook"
+      },
+      "importance": 3,
+      "takeaway": "Over the last four years, Anton led a transformation of CalPERS $250 billion private markets investing program from a lower quartile to top-decile performer.",
+      "whyItMatters": "Anton Orlich's take on private equity comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
+      "marketContext": "The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Market cycle",
+        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
+      },
+      "storyType": "podcast",
+      "aiSummarized": false
+    },
+    {
+      "id": "430ee7067867",
+      "title": "Louis-Vincent Gave on the New State of US-China Relations",
+      "url": "https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations",
+      "publishedAt": "2026-11-30T09:00:00.000Z",
+      "source": {
+        "id": "odd-lots",
+        "name": "Odd Lots (Bloomberg podcast)",
+        "homepage": "https://www.bloomberg.com/oddlots",
+        "contentType": "podcast"
+      },
+      "section": "voices",
+      "firms": [],
+      "theme": {
+        "id": "voices",
+        "label": "Investor Outlook"
+      },
+      "importance": 3,
+      "takeaway": "But that no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement poses no national security risk” and President Trump has repeatedly downplayed Huang's affair with an alleged Chinese intelligence asset.",
+      "whyItMatters": "Louis-Vincent Gave's take on AI comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
+      "marketContext": "The effective fed funds rate is 3.88%, the 10-year Treasury yield is 4.94% (up 9 bps on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Nov 30.)",
+      "beginnerNote": {
+        "term": "Market cycle",
+        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
+      },
+      "storyType": "podcast",
+      "aiSummarized": false
+    }
+  ],
+  "stats": {
+    "sourcesChecked": 52,
+    "sourcesOk": 34,
+    "candidates": 124,
+    "selected": 27
+  }
+}

@@ -1,71 +1,78 @@
 {
-  "generatedAt": "2026-11-29T18:40:12.077Z",
+  "generatedAt": "2026-11-30T23:21:22.698Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "2d8917853529",
-          "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
-          "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
-          "publishedAt": "2026-11-29T10:30:00.000Z",
-          "teaser": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable.",
+          "id": "1fb609e2cbcf",
+          "title": "Opinion | An Affordable Housing Credit Warning",
+          "url": "https://www.wsj.com/opinion/an-affordable-housing-debt-warning-united-fidelity-bank-failure-b762ed0a?mod=rss_markets_main",
+          "publishedAt": "2026-11-30T22:57:00.000Z",
+          "teaser": "United Fidelity failed amid defaults on multifamily home loans.",
+          "firms": [],
+          "section": "real-estate"
+        },
+        {
+          "id": "944b9515c61a",
+          "title": "SpaceX and Tesla Get Closer to a Merger",
+          "url": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
+          "publishedAt": "2026-11-30T21:28:00.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "11cff17f9c89",
+          "title": "Opinion | Who’s an ‘Accredited Investor’?",
+          "url": "https://www.wsj.com/opinion/whos-an-accredited-investor-0a1124ac?mod=rss_markets_main",
+          "publishedAt": "2026-11-30T18:23:00.000Z",
+          "teaser": "A proposed SEC rule would qualify people by gauging their investment knowledge and not net worth.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "cda1c2ef5ce5",
-          "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
-          "url": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
-          "publishedAt": "2026-11-29T10:30:00.000Z",
-          "teaser": "The artificial-intelligence trade has infected other markets through how it influences the economy and how it affects what investors do.",
+          "id": "43b4956674c2",
+          "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main",
+          "publishedAt": "2026-11-30T12:45:00.000Z",
+          "teaser": "Plus: SpaceX and Tesla close in on merger and importers prepare for new requirements coming next year.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "c1e36db9fbd3",
+          "title": "Condé Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad",
+          "url": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-11-30T12:33:00.000Z",
+          "teaser": "Advance, which houses the Newhouse family’s media empire, has been investing in live experiences for years.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "9ed0b5884a4c",
-          "title": "A Young Professional’s Guide to Getting on the Credit-Card Points Ladder",
-          "url": "https://www.wsj.com/business/a-young-professionals-guide-to-getting-on-the-credit-card-points-ladder-95161d57?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-11-28T19:00:00.000Z",
-          "teaser": "Beware of high fees, opaque redemption math and cash-and-points traps that can wipe out the perks of a new credit card before your first flight.",
+          "id": "92f0483a890d",
+          "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
+          "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-11-30T11:37:00.000Z",
+          "teaser": "Targa Resources plans to acquire Kinetik Holdings in a cash-and-stock deal valued at $13.3 billion, including about $4.1 billion in debt.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "a7b1200a8d6e",
+          "title": "Companies With Wide Moats Are the Holy Grail of Investing",
+          "url": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
+          "publishedAt": "2026-11-30T11:29:00.000Z",
+          "teaser": "Plus, Mr. Huang goes to Washington.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "1f6cf97b03f8",
-          "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
-          "url": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main",
-          "publishedAt": "2026-11-28T02:00:00.000Z",
-          "teaser": "A wave of investment in U.S. stock funds has continued even during a dizzying market downturn.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "33924f5dc9b5",
-          "title": "JPMorgan Plans a Private Club for Well-Heeled Clients in a 1930s Branch",
-          "url": "https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=rss_markets_main",
-          "publishedAt": "2026-11-28T00:00:00.000Z",
-          "teaser": "The mansion-like historic structure is being renovated for lounges and a dining room, kitchen and bar, city documents show.",
-          "firms": [
-            "J.P. Morgan"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "0736a6da9519",
-          "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
-          "url": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
-          "publishedAt": "2026-11-27T21:16:00.000Z",
-          "teaser": "The Nasdaq composite finished its best week since April, while the Dow and S&P 500 also ended the week strong.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "2d9e7db6a90f",
-          "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
-          "url": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?mod=rss_markets_main",
-          "publishedAt": "2026-11-27T20:20:00.000Z",
-          "teaser": "Precious-metal prices surged as investors returned to the artificial-intelligence trade and global stocks rebounded, boosting risk appetite and easing pressure on assets that had been sold to meet liquidity needs.",
+          "id": "971e6d08cd36",
+          "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
+          "url": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-11-30T10:54:00.000Z",
+          "teaser": "Plus, conservatives win in Spain’s elections, and we look at the board ties complicating a potential SpaceX-Tesla merger.",
           "firms": [],
           "section": "markets"
         }
@@ -75,19 +82,64 @@
       "id": "ft",
       "items": [
         {
-          "id": "58ebb5fe7807",
-          "title": "AI disruption prompts US law firms to delay private equity deals",
-          "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-          "publishedAt": "2026-11-29T05:01:08.000Z",
+          "id": "27876bbcf1c8",
+          "title": "US tech stocks rise at end of bruising month",
+          "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-30T21:51:01.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "685c5c8a6e6e",
+          "title": "Scottish Mortgage warns of ‘fraudulent’ liquidation notice",
+          "url": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-30T16:57:21.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "971f338826df",
+          "title": "Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche",
+          "url": "https://www.ft.com/content/eda79566-017a-479b-aef5-e9c60104d05e?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-30T05:00:26.000Z",
           "teaser": "",
           "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "f6fa5fc5ef41",
-          "title": "The Russian billionaire with a secret stake in Tether",
-          "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-          "publishedAt": "2026-11-28T17:00:05.000Z",
+          "id": "e2e73c3f70cc",
+          "title": "UK’s Ministry of Defence agrees £500mn private capital deal with Bridgepoint",
+          "url": "https://www.ft.com/content/3c3a81b9-26a7-4e47-9ada-6cf9ef40fae3?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-30T05:00:26.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "cbdb3d49884c",
+          "title": "Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption",
+          "url": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-30T05:00:08.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "57154473ac70",
+          "title": "‘We drilled all the easy wells’: Is America’s fracking boom over?",
+          "url": "https://www.ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-30T05:00:08.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "58ebb5fe7807",
+          "title": "AI disruption prompts US law firms to delay private equity deals",
+          "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+          "publishedAt": "2026-11-29T05:01:08.000Z",
           "teaser": "",
           "firms": [],
           "section": "private-equity"
@@ -98,20 +150,49 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "4ac79fe63233",
-          "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
-          "publishedAt": "2026-11-29T06:41:13.000Z",
-          "teaser": "South Korean President Lee Jae Myung said there is a need to respond to abnormal market volatility as financial firms are reported to consider nearly doubling the country’s stock rescue fund to 20 trillion won ($15 billion).",
+          "id": "bee8ff76464d",
+          "title": "Fed’s Bowman to Finalize Basel Plan Soon in Win for Wall Street",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/fed-s-bowman-to-finalize-basel-plan-soon-in-win-for-wall-street",
+          "publishedAt": "2026-11-30T22:18:35.000Z",
+          "teaser": "The Federal Reserve’s top bank cop expects to soon finalize major capital plans for Wall Street lending giants, in a move that could potentially unleash billions of dollars for lending, share buybacks and dividends.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "2360829e29d6",
-          "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
-          "publishedAt": "2026-11-29T04:10:17.000Z",
-          "teaser": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+          "id": "982cdb3880e3",
+          "title": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/google-tied-prepaid-energy-deal-cut-by-1-billion-after-delay",
+          "publishedAt": "2026-11-30T22:10:22.000Z",
+          "teaser": "A prepaid energy municipal bond deal for Google parent Alphabet Inc. was cut by $1 billion, less than two weeks after lackluster investor demand and market volatility forced a delay in deals totaling $3 billion.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "b1b0800364b7",
+          "title": "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+          "publishedAt": "2026-11-30T13:10:50.000Z",
+          "teaser": "US stocks advanced on Monday as technology shares extended Friday’s gains and strong spending over the Thanksgiving holiday weekend boosted investor sentiment.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "6e56ecc81a88",
+          "title": "Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik",
+          "publishedAt": "2026-11-30T11:10:23.000Z",
+          "teaser": "Targa Resources Corp. is acquiring Kinetik Holdings Inc., a listed pipeline company part-owned by Blackstone Inc., for $13.3 billion to expand in the Permian Basin.",
+          "firms": [
+            "Blackstone"
+          ],
+          "section": "private-markets"
+        },
+        {
+          "id": "5c4ce0fc48b1",
+          "title": "Stocks Get Tech Lift as AI Rally Picks Up Steam: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+          "publishedAt": "2026-11-29T22:03:00.000Z",
+          "teaser": "A rally in technology stocks gathered momentum at the start of a busy week that will test investors’ confidence in the artificial-intelligence trade and the economy.",
           "firms": [],
           "section": "markets"
         }
@@ -128,15 +209,6 @@
           "teaser": "",
           "firms": [],
           "section": "family-offices"
-        },
-        {
-          "id": "32b6197416ef",
-          "title": "Jensen Huang returns. But Nvidia will never be the same",
-          "url": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
-          "publishedAt": "2026-11-23T16:30:30.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     }
