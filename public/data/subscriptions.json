@@ -1,89 +1,83 @@
 {
-  "generatedAt": "2026-12-02T07:54:32.050Z",
+  "generatedAt": "2026-12-03T12:32:31.758Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "2e5cec745633",
-          "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
-          "url": "https://www.wsj.com/finance/investing/warren-buffetts-advice-for-living-a-financially-savvy-life-637ec488?mod=rss_markets_main",
-          "publishedAt": "2026-12-02T04:59:00.000Z",
-          "teaser": "The legendary financial guru spoke so prolifically for so many years that if you had a finance question, there is a good chance he has answered it.",
+          "id": "3549a4525a6e",
+          "title": "The Importance of Buffett’s Philosophy",
+          "url": "https://www.wsj.com/finance/investing/the-importance-of-buffetts-philosophy-a41dd44d?mod=rss_markets_main",
+          "publishedAt": "2026-12-03T11:30:00.000Z",
+          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
           "firms": [
             "Berkshire"
           ],
           "section": "markets"
         },
         {
-          "id": "2188cffbbce7",
-          "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
-          "url": "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-02T04:21:00.000Z",
-          "teaser": "Air India is issuing new shares to raise up to 300 billion rupees.",
+          "id": "41cdb37d0887",
+          "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
+          "url": "https://www.wsj.com/business/retail/hershey-strikes-2-8-billion-deal-for-protein-bar-maker-built-154f5705?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-03T11:30:00.000Z",
+          "teaser": "The brand, founded in 2018, helps expand Hershey’s portfolio beyond candy and salty snacks.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "38a88aec99d0",
-          "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
-          "url": "https://www.wsj.com/finance/stocks/nyse-and-nasdaq-rivalry-shifts-to-a-new-battleground-tokenized-stocks-7a7911e7?mod=rss_markets_main",
-          "publishedAt": "2026-12-02T03:00:00.000Z",
-          "teaser": "Both exchanges are launching their own plans to offer investors digital tokens that represent traditional shares.",
+          "id": "997d9b377cb9",
+          "title": "Greenspan and Buffett Embodied Peak Human",
+          "url": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
+          "publishedAt": "2026-12-03T11:13:00.000Z",
+          "teaser": "Plus, AI’s revenue effects, productivity and interest rates, and an economics retraction.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "11547d67d663",
+          "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
+          "url": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
+          "publishedAt": "2026-12-03T10:30:00.000Z",
+          "teaser": "The bigger risk for investors is a steady, bipartisan push to squeeze insurers.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "c08a4d413266",
+          "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+          "publishedAt": "2026-12-03T10:03:25.000Z",
+          "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "a243a62fcf7a",
-          "title": "The Singular Life of Warren Buffett, Told Through the WSJ Archives",
-          "url": "https://www.wsj.com/articles/the-singular-life-of-warren-buffett-told-through-the-wsj-archives-a116d648?mod=rss_markets_main",
-          "publishedAt": "2026-12-02T02:03:00.000Z",
-          "teaser": "The investor from Omaha became an American business icon.",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "ad882488d4c6",
-          "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
-          "url": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413?mod=rss_markets_main",
-          "publishedAt": "2026-12-02T02:00:00.000Z",
-          "teaser": "The AI rich skew younger, making them more likely to be single and without the traditional markers of adulthood.",
+          "id": "dc5e3706d02f",
+          "title": "Stock Futures Mixed as Investors Await Huang Testimony",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
+          "publishedAt": "2026-12-03T09:59:00.000Z",
+          "teaser": "Tech traders largely sat on their hands ahead of Huang’s hotly anticipated public testimony, as Nasdaq futures traded flat and other major indexes weakened.",
           "firms": [],
-          "section": "family-offices"
-        },
-        {
-          "id": "3ff6fb6990d0",
-          "title": "Why Buffett’s Philosophy Is More Relevant Than Ever",
-          "url": "https://www.wsj.com/finance/investing/why-buffetts-philosophy-is-more-relevant-than-ever-895dba62?mod=rss_markets_main",
-          "publishedAt": "2026-12-02T01:07:00.000Z",
-          "teaser": "The legend’s deliberate approach seems out of sync with the times, but many investors say it remains a recipe for success.",
-          "firms": [
-            "Berkshire"
-          ],
           "section": "markets"
         },
         {
-          "id": "14eee67112f0",
-          "title": "I Read All 59 of Warren Buffett’s Annual Letters. These Are the Best Parts.",
-          "url": "https://www.wsj.com/finance/i-read-all-59-of-warren-buffetts-annual-letters-these-are-the-best-parts-068f834a?mod=rss_markets_main",
-          "publishedAt": "2026-12-01T23:59:00.000Z",
-          "teaser": "The Berkshire Hathaway notes, stretching back to 1965, trace the company’s evolution with humor and personality.",
-          "firms": [
-            "Berkshire"
-          ],
+          "id": "0c06bade4787",
+          "title": "Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades",
+          "url": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0?mod=rss_markets_main",
+          "publishedAt": "2026-12-03T09:53:00.000Z",
+          "teaser": "Treasury yields turned lower, pulling down eurozone government bond yields as investors awaited Friday’s key November jobs report ahead of next week’s Federal Reserve interest-rate decision.",
+          "firms": [],
           "section": "markets"
         },
         {
-          "id": "3b6923ea7e35",
-          "title": "The Signature Warren Buffett Bets That Made Him the ‘Oracle of Omaha’",
-          "url": "https://www.wsj.com/finance/the-signature-warren-buffett-bets-that-made-him-the-oracle-of-omaha-6456bb46?mod=rss_markets_main",
-          "publishedAt": "2026-12-01T23:59:00.000Z",
-          "teaser": "Berkshire’s longtime steward mobilized during crises, turned around flailing businesses and was a star stock picker.",
-          "firms": [
-            "Berkshire"
-          ],
+          "id": "3d21c0fd77a9",
+          "title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
+          "url": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-03T09:22:00.000Z",
+          "teaser": "The European chip maker said that the agreement would expand its semiconductor production capabilities to meet surging demand for artificial-intelligence infrastructure.",
+          "firms": [],
           "section": "markets"
         }
       ]
@@ -92,10 +86,37 @@
       "id": "ft",
       "items": [
         {
-          "id": "65657de9747a",
-          "title": "Warren Buffett dies at 96",
-          "url": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "id": "dae08d8767d6",
+          "title": "Russia hits Kyiv shopping centre",
+          "url": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
+          "publishedAt": "2026-12-03T12:13:03.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "2962174ad248",
+          "title": "All-night stock trading is here, but it won’t make investors richer",
+          "url": "https://www.ft.com/content/e31ee12f-d5b0-4152-9021-460a759ff8c4?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-03T10:17:35.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "ba1b7923a5c3",
+          "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
+          "url": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-03T07:30:37.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "hedge-funds"
+        },
+        {
+          "id": "37a63e5ca0f7",
+          "title": "The Buffett exception",
+          "url": "https://www.ft.com/content/bb43ecc2-1db4-41f0-a693-283858236889?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-03T06:30:04.000Z",
           "teaser": "",
           "firms": [
             "Berkshire"
@@ -103,80 +124,42 @@
           "section": "markets"
         },
         {
-          "id": "312fa42e1e0c",
-          "title": "How Buffett called Japan’s rally and BYD’s rise",
-          "url": "https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-02T03:18:55.000Z",
-          "teaser": "",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "9aab36e81e79",
-          "title": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes to Buffett",
-          "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-02T02:17:14.000Z",
-          "teaser": "",
-          "firms": [
-            "J.P. Morgan",
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "5e51b72b5d04",
-          "title": "Buffett in his own words",
-          "url": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-02T01:58:41.000Z",
-          "teaser": "",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "d68748db41a3",
-          "title": "Warren Buffett, investor and philanthropist, 1930-2026",
-          "url": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-02T00:13:22.000Z",
-          "teaser": "",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "b3dd507e0d03",
-          "title": "Warren Buffett, America’s legendary investor, dies at 96",
-          "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-02T00:05:58.000Z",
-          "teaser": "",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "01a6e6910ece",
-          "title": "US approves sweeping overhaul of energy infrastructure development",
-          "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-01T23:15:17.000Z",
+          "id": "31d6590e450f",
+          "title": "UK pension funds’ exposure to British stocks falls to record low",
+          "url": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2",
+          "publishedAt": "2026-12-03T05:00:15.000Z",
           "teaser": "",
           "firms": [],
           "section": "private-markets"
         },
         {
-          "id": "b5c9a7addccd",
-          "title": "BlackRock turns bullish on US stocks following tech sell-off",
-          "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-01T22:06:28.000Z",
+          "id": "0eb7b0262636",
+          "title": "Buffett family foundations face $8bn annual giveaway",
+          "url": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-03T05:00:14.000Z",
           "teaser": "",
           "firms": [
-            "BlackRock"
+            "Berkshire"
           ],
+          "section": "family-offices"
+        },
+        {
+          "id": "c67468bc8df6",
+          "title": "Your stodgy bond fund may be turning into a bet on AI",
+          "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-03T05:00:05.000Z",
+          "teaser": "",
+          "firms": [],
           "section": "markets"
+        },
+        {
+          "id": "b5ea10c4e042",
+          "title": "The unlikely policemen of Wall Street’s new money machine",
+          "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-03T05:00:05.000Z",
+          "teaser": "Private capital has come for insurers.",
+          "firms": [],
+          "section": "private-markets"
         }
       ]
     },
@@ -184,42 +167,76 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "ee4f434176a4",
-          "title": "Stock Bulls Look Wary of Betting 2026 Gains on Year-End Rally",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/bulls-look-wary-of-betting-gains-on-year-end-rally-taking-stock",
-          "publishedAt": "2026-12-02T07:17:16.000Z",
-          "teaser": "One of the sharpest de-risking episodes of the year has left equity investors with a seemingly attractive setup for a rebound, but little time or incentive to chase it before year-end.",
+          "id": "4d7993d25911",
+          "title": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/new-natural-gas-pipelines-will-become-the-key-test-for-us-permitting-bill",
+          "publishedAt": "2026-12-03T12:23:28.000Z",
+          "teaser": "Energy executives hope the legislation will ease the slowness and friction involved in building new infrastructure.",
           "firms": [],
-          "section": "markets"
+          "section": "private-markets"
         },
         {
-          "id": "1b8b43a32a2d",
-          "title": "Hedge Funds Emerge as ‘Shadow Dealers’ in Government Bond Market",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-funds-emerge-as-shadow-dealers-in-government-bond-market",
-          "publishedAt": "2026-12-02T06:30:00.000Z",
-          "teaser": "Governments with record borrowing needs are confronting a tricky new reality: hedge funds are buying more of their bonds, but there’s no guarantee that demand will endure when markets turn.",
+          "id": "7d2084a08758",
+          "title": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/hedge-funds-are-quietly-fueling-wild-swings-in-emerging-markets",
+          "publishedAt": "2026-12-03T12:00:00.000Z",
+          "teaser": "Emerging-market economies have hosted some of the year’s most dramatic asset swings, and hedge funds have been a powerful force behind them.",
           "firms": [],
           "section": "hedge-funds"
         },
         {
-          "id": "d9b05fcdd828",
-          "title": "Japanese Investors Mourn Buffett, See Stock Bets Enduring",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/japanese-investors-mourn-buffett-see-stock-bets-enduring",
-          "publishedAt": "2026-12-02T06:16:34.000Z",
-          "teaser": "Warren Buffett’s death has left Japanese investors mourning one of the market’s most influential foreign backers, but they expect his legacy of boosting confidence in the nation’s stocks to endure.",
-          "firms": [
-            "Berkshire"
-          ],
+          "id": "1f36c255cfc8",
+          "title": "Danish Stocks Hit Record as Investors Look Beyond Novo’s Woes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/danish-stocks-hit-record-as-investors-look-beyond-novo-s-woes",
+          "publishedAt": "2026-12-03T11:14:09.000Z",
+          "teaser": "Danish stocks climbed to a record for the first time in more than two years on Thursday, as gains across a broad range of companies helped the local market shake off a prolonged slump in the shares of its biggest company, Novo Nordisk A/S.",
+          "firms": [],
           "section": "markets"
         },
         {
-          "id": "aa3568a00519",
-          "title": "Tata Steel’s APL Deal Overhaul Calms Investors, Steadies Stocks",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/tata-steel-s-apl-deal-overhaul-calms-investors-steadies-stocks",
-          "publishedAt": "2026-12-02T05:44:46.000Z",
-          "teaser": "Tata Steel Ltd.’s overhaul of its deal with APL Apollo Tubes Ltd. appeared to have calmed investors with shares of both companies stabilizing Wednesday after a turbulent week.",
+          "id": "67abbcffdaf4",
+          "title": "Hungary’s Euro Push Shrinks Bond Gap With Higher-Rated Czech",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path",
+          "publishedAt": "2026-12-03T08:55:03.000Z",
+          "teaser": "Hungary is on the cusp of a milestone few investors could have imagined a year ago — its domestic borrowing costs look set to fall below those of the Czech Republic, long seen as Eastern Europe’s most stable investment destination.",
           "firms": [],
           "section": "markets"
+        },
+        {
+          "id": "42e0790c7cdb",
+          "title": "South Africa Pension Giant Bets $823 Million on Retail Assets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/south-africa-pension-giant-bets-823-million-on-retail-assets",
+          "publishedAt": "2026-12-03T06:15:20.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "7a794281ca3d",
+          "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish",
+          "publishedAt": "2026-12-03T05:15:00.000Z",
+          "teaser": "Turkish equities are the cheapest in the emerging market world after a stock manipulation scandal, yet they’re still no bargain for most international investors.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "f75122997ab4",
+          "title": "Gold Gains While Yields Slide as Investors Rush to Haven Assets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
+          "publishedAt": "2026-12-03T00:13:25.000Z",
+          "teaser": "Gold gained while US government bond yields fell, as investors rushed to havens in a broad risk-off move.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "358a6c39c875",
+          "title": "Amazon Adds to Big Tech’s $486 Billion Fundraising Spree",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree",
+          "publishedAt": "2026-12-02T20:59:22.000Z",
+          "teaser": "Amazon.com Inc.’s $13 billion convertible bond sale joins a rush of tech firms knocking down long-held records in equity and equity-linked fundraising, adding to an already-historic campaign to fund a wave of artificial intelligence spending plans.",
+          "firms": [],
+          "section": "private-markets"
         }
       ]
     },
@@ -227,13 +244,15 @@
       "id": "economist",
       "items": [
         {
-          "id": "915275fcbb81",
-          "title": "The fall of China’s most trusted wealth manager",
-          "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
-          "publishedAt": "2026-11-26T09:47:52.000Z",
+          "id": "a5cfb241d033",
+          "title": "Unpacking Warren Buffett’s remarkable record",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+          "publishedAt": "2026-12-02T22:49:25.000Z",
           "teaser": "",
-          "firms": [],
-          "section": "family-offices"
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
         }
       ]
     }
