@@ -1,84 +1,88 @@
 {
-  "generatedAt": "2026-12-04T18:59:38.373Z",
+  "generatedAt": "2026-12-05T18:44:54.696Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
+          "id": "997b839dc402",
+          "title": "What I Saw Inside Warren Buffett’s World in Omaha",
+          "url": "https://www.wsj.com/business/what-i-saw-inside-warren-buffetts-world-in-omaha-b6b28f33?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-05T17:02:00.000Z",
+          "teaser": "Watch the WSJ’s Krystal Hur visit Omaha to explore the city that shaped Buffett.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "7db4878f175d",
+          "title": "The Toll of Caring for Both Your Parents and Children",
+          "url": "https://www.wsj.com/health/wellness/the-toll-of-caring-for-both-your-parents-and-children-ed67397d?mod=rss_markets_main",
+          "publishedAt": "2026-12-05T13:05:00.000Z",
+          "teaser": "Plus, smartglasses in the office, the modern dinner party and lessons from conversations with Warren Buffett.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "8e793bbcb981",
+          "title": "Bank of America Investors Privately Question CEO’s Future",
+          "url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
+          "publishedAt": "2026-12-05T11:56:00.000Z",
+          "teaser": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "6c341d422836",
+          "title": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
+          "url": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-05T10:30:00.000Z",
+          "teaser": "Four lawyers have stopped working with the accuser, Chirayu Rana, and two witnesses admitted they lied under oath.",
+          "firms": [
+            "J.P. Morgan"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "fb104e901992",
+          "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
+          "url": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
+          "publishedAt": "2026-12-05T02:00:00.000Z",
+          "teaser": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "a636f516e5b3",
+          "title": "Lessons From My Years of Conversation With Warren Buffett",
+          "url": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
+          "publishedAt": "2026-12-05T02:00:00.000Z",
+          "teaser": "The investing legend seemed even more curious and eager to learn in person.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "ec28337d0dd9",
+          "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+          "url": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+          "publishedAt": "2026-12-04T18:58:00.000Z",
+          "teaser": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
           "id": "f52b96d7893d",
           "title": "How One Walmart Executive Changed Card Fees Everywhere",
           "url": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
           "publishedAt": "2026-12-04T17:01:00.000Z",
-          "teaser": "Mike Cook wanted lower fees and more options for debit-cards and credit-cards.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "edfa1d7d2123",
-          "title": "Hollywood Tapped Warren Buffett Whenever It Needed an Approachable Money Man",
-          "url": "https://www.wsj.com/arts-culture/television/hollywood-tapped-warren-buffett-whenever-it-needed-an-approachable-money-man-952f7990?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-04T17:00:00.000Z",
-          "teaser": "Over the years he played numerous roles, most based on himself.",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "f04e3d249899",
-          "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
-          "url": "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e?mod=rss_markets_main",
-          "publishedAt": "2026-12-04T16:38:00.000Z",
-          "teaser": "The SEC said the financial services company was misleading about its overseas brokerage business and financial condition, and now owes customers almost $4 billion.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "cbc381b83088",
-          "title": "Seven Favorite Leadership Quotes From Warren Buffett",
-          "url": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-04T12:00:00.000Z",
-          "teaser": "Plus, key takeaways from Jensen Huang’s Capitol Hill grilling.",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "132f622b4f73",
-          "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
-          "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
-          "publishedAt": "2026-12-04T06:30:00.000Z",
-          "teaser": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "eb36c4b56715",
-          "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
-          "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
-          "publishedAt": "2026-12-04T02:04:00.000Z",
-          "teaser": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms.",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "62454a0c85d0",
-          "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
-          "url": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-03T22:18:00.000Z",
-          "teaser": "The company said second-quarter profit rose to $3.67 million and raised its full-year sales outlook to account for a sharp increase in orders in recent weeks and its acquisition of gunmaker Savage Arms.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "af08d3754611",
-          "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
-          "url": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
-          "publishedAt": "2026-12-03T21:00:00.000Z",
-          "teaser": "",
+          "teaser": "Mike Cook wanted lower fees and more options for debit cards and credit cards.",
           "firms": [],
           "section": "markets"
         }
@@ -88,10 +92,59 @@
       "id": "ft",
       "items": [
         {
-          "id": "b220fdc88d9b",
-          "title": "The meaning of Warren Buffett",
-          "url": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-04T17:45:10.000Z",
+          "id": "1ed7aad26c3c",
+          "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+          "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-05T15:37:42.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "hedge-funds"
+        },
+        {
+          "id": "88ad2177f3b1",
+          "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+          "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-05T12:00:09.000Z",
+          "teaser": "",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "6638b2065b3e",
+          "title": "How Buffett’s outperformance peaked and faded",
+          "url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-05T10:30:08.000Z",
+          "teaser": "",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "94cadcae234b",
+          "title": "How long can investors continue to buy the dip?",
+          "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-05T05:01:15.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "65f731d8b350",
+          "title": "Global pension plans shift away from US assets",
+          "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-05T05:01:06.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "b7a0cbb58b4e",
+          "title": "Warren Buffett and the triumph of the casino",
+          "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+          "publishedAt": "2026-12-05T05:00:56.000Z",
           "teaser": "",
           "firms": [
             "Berkshire"
@@ -100,68 +153,21 @@
         },
         {
           "id": "f80a28ec7453",
-          "title": "Wall Street stocks fall after new AI fears spook investors",
+          "title": "Nvidia stock tumbles as new AI concerns spook investors",
           "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-04T17:33:08.000Z",
+          "publishedAt": "2026-12-04T21:51:25.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "dcd2e5c73f0a",
-          "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
-          "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-04T04:00:32.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "059e1ea13f34",
-          "title": "Warren Buffett: Great guy or PR genius?",
-          "url": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-03T21:00:00.000Z",
-          "teaser": "How important was integrity, or the appearance of it, to Berkshire Hathaway’s success?",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "41e6ef47fc44",
-          "title": "French government bonds rally on Lisnard polling surge",
-          "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-03T17:48:27.000Z",
+          "id": "251fa26c8988",
+          "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+          "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-04T19:22:10.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "96551b876b48",
-          "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-          "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-03T17:08:20.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "e42f32939cc6",
-          "title": "Nick Train’s trust delivers worst performance in 26 years",
-          "url": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-03T15:42:45.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "9a336eb8d7e2",
-          "title": "How much of US power demand is actually real?",
-          "url": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-03T12:00:07.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
         }
       ]
     },
@@ -169,56 +175,20 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "f7735f1e8ef5",
-          "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-          "publishedAt": "2026-12-04T18:03:45.000Z",
-          "teaser": "Bitcoin fell below a key $50,000 support threshold, deepening a selloff that has wiped out most of the gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
+          "id": "1f798bff7c7c",
+          "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+          "publishedAt": "2026-12-05T14:14:24.000Z",
+          "teaser": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
           "firms": [],
-          "section": "markets"
+          "section": "hedge-funds"
         },
         {
-          "id": "b20ec7aef08f",
-          "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
-          "publishedAt": "2026-12-04T16:34:01.000Z",
-          "teaser": "Robust demand for CoreWeave Inc.’s $4.4 billion chip-backed loan provides further proof of concept for a financing structure that can entice investors even if they remain circumspect about the underlying borrower’s speculative credit rating.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "4ebbb75815d0",
-          "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
-          "publishedAt": "2026-12-04T14:07:06.000Z",
-          "teaser": "The Kazakhstan-based brokerage Freedom Holding Corp. and its billionaire founder ran an “extensive and ongoing” fraud over the company’s business and hid $4 billion in liabilities from investors, the Securities and Exchange Commission said in a lawsuit Friday.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "e44b9454c3c3",
-          "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
-          "publishedAt": "2026-12-04T13:40:11.000Z",
-          "teaser": "Short covering and mechanical position shuffling have contributed to the stock market’s quick rebound.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "36a2c50a9349",
-          "title": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
-          "publishedAt": "2026-12-04T03:38:41.000Z",
-          "teaser": "Copper fell for the first time in four days as a selloff in technology stocks and unexpectedly weak US employment data weighed on investor sentiment, overshadowing signs of tight physical supplies in China.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "471f9b319ba4",
-          "title": "Latest Oil Market News and Analysis for Dec. 4",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-          "publishedAt": "2026-12-03T23:02:34.000Z",
-          "teaser": "Oil fell as scant trading volume and a broader market slump prompted investors to peel back risk ahead of the weekend.",
+          "id": "1af2997c4bdd",
+          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+          "publishedAt": "2026-12-05T09:00:00.000Z",
+          "teaser": "Coming into 2026, global money managers were primed for a big rally in European stocks.",
           "firms": [],
           "section": "markets"
         }
