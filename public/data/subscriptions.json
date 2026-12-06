@@ -1,9 +1,67 @@
 {
-  "generatedAt": "2026-12-05T18:44:54.696Z",
+  "generatedAt": "2026-12-06T18:42:13.880Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
+        {
+          "id": "dbc42e486739",
+          "title": "Opinion | Sweat Equity and Innovation Create Wealth",
+          "url": "https://www.wsj.com/opinion/sweat-equity-and-innovation-create-wealth-9e397915?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-06T16:26:00.000Z",
+          "teaser": "American capitalism enables people to become successful through ideas and hard work, even without much starting capital.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "b0680997cbb1",
+          "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
+          "url": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main",
+          "publishedAt": "2026-12-06T16:00:00.000Z",
+          "teaser": "As the ultrarich keep getting richer, their fortunes come under growing public scrutiny.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "55be4fd899b6",
+          "title": "Stock Funds Are Up 7% as the Year Nears End",
+          "url": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
+          "publishedAt": "2026-12-06T15:00:00.000Z",
+          "teaser": "Hopes for a fourth-straight double-digit annual gain are iffy.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "5af33108ce02",
+          "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+          "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
+          "publishedAt": "2026-12-06T10:30:00.000Z",
+          "teaser": "Investors are looking for assurances that the chip maker’s historical numbers are still solid, and that its auditor stands behind them.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "ba1f5bf80eaf",
+          "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
+          "url": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main",
+          "publishedAt": "2026-12-06T01:00:00.000Z",
+          "teaser": "Two retirees weigh the high cost of maintaining their beloved home against the emotional toll of letting go.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "65e218bd6b16",
+          "title": "Did Warren Buffett Say It? Take Our Quiz",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
+          "publishedAt": "2026-12-06T00:00:00.000Z",
+          "teaser": "Legendary investor Warren Buffett, who died Tuesday at age 96, left behind a vast fortune and countless Buffett-isms.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
         {
           "id": "997b839dc402",
           "title": "What I Saw Inside Warren Buffett’s World in Omaha",
@@ -25,66 +83,6 @@
             "Berkshire"
           ],
           "section": "markets"
-        },
-        {
-          "id": "8e793bbcb981",
-          "title": "Bank of America Investors Privately Question CEO’s Future",
-          "url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
-          "publishedAt": "2026-12-05T11:56:00.000Z",
-          "teaser": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett.",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "6c341d422836",
-          "title": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
-          "url": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-05T10:30:00.000Z",
-          "teaser": "Four lawyers have stopped working with the accuser, Chirayu Rana, and two witnesses admitted they lied under oath.",
-          "firms": [
-            "J.P. Morgan"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "fb104e901992",
-          "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
-          "url": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
-          "publishedAt": "2026-12-05T02:00:00.000Z",
-          "teaser": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "a636f516e5b3",
-          "title": "Lessons From My Years of Conversation With Warren Buffett",
-          "url": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
-          "publishedAt": "2026-12-05T02:00:00.000Z",
-          "teaser": "The investing legend seemed even more curious and eager to learn in person.",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "ec28337d0dd9",
-          "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
-          "url": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
-          "publishedAt": "2026-12-04T18:58:00.000Z",
-          "teaser": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "f52b96d7893d",
-          "title": "How One Walmart Executive Changed Card Fees Everywhere",
-          "url": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
-          "publishedAt": "2026-12-04T17:01:00.000Z",
-          "teaser": "Mike Cook wanted lower fees and more options for debit cards and credit cards.",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
@@ -92,24 +90,51 @@
       "id": "ft",
       "items": [
         {
-          "id": "1ed7aad26c3c",
-          "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-          "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-05T15:37:42.000Z",
+          "id": "57c35f8cde83",
+          "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+          "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-06T11:12:24.000Z",
           "teaser": "",
           "firms": [],
-          "section": "hedge-funds"
+          "section": "markets"
         },
         {
-          "id": "88ad2177f3b1",
-          "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-          "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-05T12:00:09.000Z",
+          "id": "f7ba2edefaa0",
+          "title": "Could Buffett have thrived in a post-American world?",
+          "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-06T05:01:47.000Z",
           "teaser": "",
           "firms": [
             "Berkshire"
           ],
           "section": "markets"
+        },
+        {
+          "id": "1231bac298d9",
+          "title": "Wall Street prepares to pull an all-nighter on stock trading",
+          "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-06T05:00:15.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "e7df293e0c15",
+          "title": "Can France’s biggest private equity firm preserve its independence?",
+          "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-06T05:00:07.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "67a02f4dd165",
+          "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+          "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-05T21:31:08.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
         },
         {
           "id": "6638b2065b3e",
@@ -139,35 +164,6 @@
           "teaser": "",
           "firms": [],
           "section": "private-markets"
-        },
-        {
-          "id": "b7a0cbb58b4e",
-          "title": "Warren Buffett and the triumph of the casino",
-          "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-          "publishedAt": "2026-12-05T05:00:56.000Z",
-          "teaser": "",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "f80a28ec7453",
-          "title": "Nvidia stock tumbles as new AI concerns spook investors",
-          "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-04T21:51:25.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "251fa26c8988",
-          "title": "Kazakh billionaire charged with $4bn fraud by SEC",
-          "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-04T19:22:10.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
@@ -175,20 +171,47 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "1f798bff7c7c",
-          "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
-          "publishedAt": "2026-12-05T14:14:24.000Z",
-          "teaser": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
+          "id": "188c98cfcf5f",
+          "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
+          "publishedAt": "2026-12-06T15:00:00.000Z",
+          "teaser": "While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond.",
           "firms": [],
           "section": "hedge-funds"
         },
         {
-          "id": "1af2997c4bdd",
-          "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-          "publishedAt": "2026-12-05T09:00:00.000Z",
-          "teaser": "Coming into 2026, global money managers were primed for a big rally in European stocks.",
+          "id": "cac8b53c05a3",
+          "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+          "publishedAt": "2026-12-06T14:30:00.000Z",
+          "teaser": "For decades, finance professors, personal-finance gurus and the likes of Vanguard have preached the same advice to individual investors: put your money in cheap index funds.",
+          "firms": [],
+          "section": "family-offices"
+        },
+        {
+          "id": "6e08dc32eefc",
+          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
+          "publishedAt": "2026-12-06T13:30:00.000Z",
+          "teaser": "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "9cea3ef3bd05",
+          "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+          "publishedAt": "2026-12-06T10:47:17.000Z",
+          "teaser": "China’s securities regulator said it pushed major shareholders of 37 listed companies to return more than 19.6 billion yuan ($2.9 billion) in improperly used corporate funds this year, as authorities tightened oversight of corporate governance.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "cf773dc274e3",
+          "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+          "publishedAt": "2026-12-06T01:00:00.000Z",
+          "teaser": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares.",
           "firms": [],
           "section": "markets"
         }
