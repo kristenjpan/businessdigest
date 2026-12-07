@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T18:42:13.880Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T23:46:54.108Z",
   "engine": "rules-v5",
-  "edition": 74,
+  "edition": 75,
   "brief": {
-    "headline": "NorthPoint Buys Industrial Portfolio From Blackstone in SoCal’s Inland Empire",
+    "headline": "Blackstone expands pharmaceutical financing with $2.7bn in deals",
     "bullets": [
-      "M&A & Buyouts: NorthPoint Development has acquired a fully leased, four-building industrial portfolio spanning 627,000 square feet in Southern California’s Inland Empire from Blackstone’s Link Logistics.",
-      "Fundraising: Superstate has launched APRIME, a new open-ended fund that gives qualified purchasers access to Apollo Multi-Asset Prime Securities, Apollo's rated.",
-      "Market Moves: The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "Private Markets: The fund is being created in partnership with Blackstone and Wellington Management, following the establishment of its tie-up with the firms in spring 2025.",
-      "Investor Outlook: Staying invested and the preeminence of US markets are powerful investment themes, says Sharmin Mossavar-Rahmani, head of the Investment Strategy Group and CIO of Wealth Management."
+      "M&A & Buyouts: Blackstone is accelerating its investment in pharmaceutical development financing, having agreed a record number of healthcare financing transactions in November worth up to $2.7bn, according to a report by the Financial Times.",
+      "Private Credit: Blackstone’s flagship $74.5bn private credit fund has recorded a decline in redemption requests in the fourth quarter, although new investor subscriptions remain well below historical levels, according to a report by Reuters.",
+      "Infrastructure & Energy: Avaio Digital is leaving Ireland after planning refusal ended its €1.5B Mayo data centre project amid concerns over grid capacity and renewable energy.",
+      "M&A & Buyouts: The Boston Planning Department approved the developer's plan to convert the property into 478 housing units in November.",
+      "Regulation & Policy: The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors."
     ],
-    "marketRead": "Bottom line: calm volatility and open credit markets are a supportive backdrop for dealmaking, fundraising and exits. The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 18.5, a normal-volatility reading. The effective fed funds rate is 3.89%, the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). High-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading).",
+    "marketRead": "Bottom line: signals are mixed, with some markets calm and others showing strain, so expect selective risk-taking. The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 21.7, an elevated reading that signals nervous markets. The effective fed funds rate is 3.89%, the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). High-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading).",
     "themes": [
       {
-        "id": "private-markets",
-        "label": "Private Markets",
+        "id": "hedge-funds",
+        "label": "Hedge Funds",
         "count": 4
       },
       {
-        "id": "markets",
-        "label": "Market Moves",
+        "id": "family-office",
+        "label": "Family Offices & Wealth",
         "count": 3
       },
       {
@@ -30,18 +30,18 @@
         "count": 3
       },
       {
-        "id": "real-estate",
-        "label": "Real Estate",
-        "count": 3
-      },
-      {
-        "id": "voices",
-        "label": "Investor Outlook",
-        "count": 3
+        "id": "markets",
+        "label": "Market Moves",
+        "count": 2
       },
       {
         "id": "ai-tech",
         "label": "AI & Technology",
+        "count": 2
+      },
+      {
+        "id": "fundraising",
+        "label": "Fundraising",
         "count": 2
       }
     ]
@@ -150,14 +150,10 @@
       "id": "DGS10",
       "label": "10-Yr Treasury",
       "unit": "percent",
-      "value": 5.08,
-      "previous": 5.07,
-      "asOf": "2026-12-03",
+      "value": 5.01,
+      "previous": 5.08,
+      "asOf": "2026-12-04",
       "history": [
-        {
-          "date": "2026-11-02",
-          "value": 4.91
-        },
         {
           "date": "2026-11-03",
           "value": 4.95
@@ -241,6 +237,10 @@
         {
           "date": "2026-12-03",
           "value": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.01
         }
       ],
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
@@ -249,14 +249,10 @@
       "id": "DGS2",
       "label": "2-Yr Treasury",
       "unit": "percent",
-      "value": 4.86,
+      "value": 4.79,
       "previous": 4.86,
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "history": [
-        {
-          "date": "2026-11-02",
-          "value": 4.59
-        },
         {
           "date": "2026-11-03",
           "value": 4.61
@@ -340,6 +336,10 @@
         {
           "date": "2026-12-03",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4.79
         }
       ],
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS2"
@@ -350,12 +350,8 @@
       "unit": "percent",
       "value": 0.22,
       "previous": 0.22,
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "history": [
-        {
-          "date": "2026-11-03",
-          "value": 0.34
-        },
         {
           "date": "2026-11-04",
           "value": 0.32
@@ -439,6 +435,10 @@
         {
           "date": "2026-12-04",
           "value": 0.22
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.22
         }
       ],
       "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
@@ -447,14 +447,10 @@
       "id": "VIXCLS",
       "label": "VIX",
       "unit": "index",
-      "value": 18.46,
-      "previous": 18.38,
-      "asOf": "2026-12-03",
+      "value": 21.67,
+      "previous": 18.46,
+      "asOf": "2026-12-04",
       "history": [
-        {
-          "date": "2026-11-04",
-          "value": 16.61
-        },
         {
           "date": "2026-11-05",
           "value": 28.18
@@ -538,6 +534,10 @@
         {
           "date": "2026-12-03",
           "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.67
         }
       ],
       "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
@@ -546,14 +546,10 @@
       "id": "BAMLH0A0HYM2",
       "label": "High-Yield Spread",
       "unit": "percent",
-      "value": 3.48,
+      "value": 3.55,
       "previous": 3.48,
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "history": [
-        {
-          "date": "2026-11-04",
-          "value": 3.32
-        },
         {
           "date": "2026-11-05",
           "value": 3.48
@@ -637,6 +633,10 @@
         {
           "date": "2026-12-03",
           "value": 3.48
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.55
         }
       ],
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -647,12 +647,8 @@
       "unit": "percent",
       "value": 3.89,
       "previous": 3.89,
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "history": [
-        {
-          "date": "2026-11-12",
-          "value": 3.88
-        },
         {
           "date": "2026-11-13",
           "value": 3.88
@@ -736,22 +732,54 @@
         {
           "date": "2026-12-03",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.89
         }
       ],
       "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
     }
   ],
   "topStoryIds": [
-    "92e0407962bb",
-    "744836c8766c",
-    "ccca34b7a5cb"
+    "bf60fd7a4922",
+    "1f9fa4d27b2d",
+    "aea8c0488bf6"
   ],
   "items": [
     {
-      "id": "ccca34b7a5cb",
-      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-06T17:30:00.000Z",
+      "id": "0d9496c758b2",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "publishedAt": "2026-12-07T17:09:00.000Z",
+      "source": {
+        "id": "sec-press",
+        "name": "SEC — Press Releases",
+        "homepage": "https://www.sec.gov/newsroom/press-releases",
+        "contentType": "regulator"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "regulation",
+        "label": "Regulation & Policy"
+      },
+      "importance": 3,
+      "takeaway": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors.",
+      "whyItMatters": "If regulators act on it, the change would affect how these products are offered and taxed, so the industry is pushing for clarity before rules are set.",
+      "marketContext": "The VIX is 21.7, an elevated reading that signals nervous markets and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Accredited investor",
+        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "1be6af188006",
+      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-07T21:18:00.000Z",
       "source": {
         "id": "marketwatch-top",
         "name": "MarketWatch — Top Stories",
@@ -759,33 +787,31 @@
         "contentType": "news"
       },
       "section": "markets",
-      "firms": [
-        "Berkshire"
-      ],
+      "firms": [],
       "theme": {
         "id": "markets",
         "label": "Market Moves"
       },
-      "importance": 3,
-      "takeaway": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "whyItMatters": "Big market moves change portfolio weights and can prompt rebalancing across asset classes.",
-      "marketContext": "The VIX is 18.5, a normal-volatility reading and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 4.)",
+      "importance": 2,
+      "takeaway": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
+      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
+      "marketContext": "The VIX is 21.7, an elevated reading that signals nervous markets and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 7.)",
       "beginnerNote": {
         "term": "Volatility (VIX)",
         "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
       },
-      "storyType": "quote",
+      "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "ec4de16551f4",
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "id": "33aa8ab9459e",
+      "title": "Recently-Launched Aligned Wealth Adds $2.5B Team From Capital Group",
+      "url": "https://www.wealthmanagement.com/ria-news/newly-launched-aligned-wealth-adds-2-5b-team-from-capital-group",
+      "publishedAt": "2026-12-07T21:43:40.000Z",
       "source": {
-        "id": "marketwatch-top",
-        "name": "MarketWatch — Top Stories",
-        "homepage": "https://www.marketwatch.com/",
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
         "contentType": "news"
       },
       "section": "markets",
@@ -795,9 +821,9 @@
         "label": "AI & Technology"
       },
       "importance": 2,
-      "takeaway": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-      "whyItMatters": "Capital flowing into AI shapes returns across asset classes, from tech equities to power infrastructure and private credit for data centers.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 18.5, a normal-volatility reading. Steady public markets keep the IPO window open and support private-company valuations. (FRED data as of Dec 4.)",
+      "takeaway": "$5.5B Aligned Wealth, which is leaning into AI-driven wealth platforms, has added a San Francisco office a few months after launch with a duo from Capital Group Private Client Services.",
+      "whyItMatters": "Recently-Launched Aligned Wealth's new offering gives wealth clients and advisors a new way into the market; compare its fees and how easily you can get your money out with existing options.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 21.7, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Dec 7.)",
       "beginnerNote": {
         "term": "Valuation multiple",
         "explanation": "How expensive a company is relative to its earnings or sales, for example 12× EBITDA. Higher multiples mean investors are paying more for each dollar of profit."
@@ -806,66 +832,10 @@
       "aiSummarized": false
     },
     {
-      "id": "2c6e333790d1",
-      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-      "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-06T18:39:00.000Z",
-      "source": {
-        "id": "marketwatch-top",
-        "name": "MarketWatch — Top Stories",
-        "homepage": "https://www.marketwatch.com/",
-        "contentType": "news"
-      },
-      "section": "markets",
-      "firms": [],
-      "theme": {
-        "id": "markets",
-        "label": "Market Moves"
-      },
-      "importance": 2,
-      "takeaway": "Knowing what foods are highly processed could help Americans make healthier choices.",
-      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
-      "marketContext": "The VIX is 18.5, a normal-volatility reading and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Volatility (VIX)",
-        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "95651104535e",
-      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-      "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-06T17:32:00.000Z",
-      "source": {
-        "id": "marketwatch-top",
-        "name": "MarketWatch — Top Stories",
-        "homepage": "https://www.marketwatch.com/",
-        "contentType": "news"
-      },
-      "section": "markets",
-      "firms": [],
-      "theme": {
-        "id": "markets",
-        "label": "Market Moves"
-      },
-      "importance": 2,
-      "takeaway": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
-      "whyItMatters": "Big market moves change portfolio weights and can prompt rebalancing across asset classes.",
-      "marketContext": "The VIX is 18.5, a normal-volatility reading and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Volatility (VIX)",
-        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "9a5a80d12f1a",
-      "title": "U.S. Leisure Jobs Set For First Non-Recession Drop Since 1940s",
-      "url": "https://www.fa-mag.com/news/u-s--leisure-jobs-set-for-first-non-recession-drop-since-1940s-89463.html",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "id": "2b70520e06e3",
+      "title": "Public Pensions Have $578B Riding On AI Stocks. Nvidia Is Their Biggest Bet",
+      "url": "https://www.fa-mag.com/news/public-pensions-have--578b-riding-on-ai-stocks--nvidia-is-their-biggest-bet-89474.html",
+      "publishedAt": "2026-12-07T11:45:00.000Z",
       "source": {
         "id": "fa-mag",
         "name": "Financial Advisor Magazine",
@@ -875,25 +845,25 @@
       "section": "markets",
       "firms": [],
       "theme": {
-        "id": "macro",
-        "label": "Macro & Geopolitics"
+        "id": "ai-tech",
+        "label": "AI & Technology"
       },
-      "importance": 1,
-      "takeaway": "It's unclear why the category would shed workers at a time when consumer spending remains robust.",
-      "whyItMatters": "Investors price the economy's direction long before it shows up in data; big macro headlines often move every asset class.",
-      "marketContext": "The VIX is 18.5, a normal-volatility reading and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 4.)",
+      "importance": 2,
+      "takeaway": "State and local pensions have devoted roughly 10% of their allocations to AI-related companies, a new report says.",
+      "whyItMatters": "Capital flowing into AI shapes returns across asset classes, from tech equities to power infrastructure and private credit for data centers.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 21.7, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Recession",
-        "explanation": "A broad, sustained decline in economic activity, commonly (though not officially) defined as two quarters of shrinking GDP."
+        "term": "Valuation multiple",
+        "explanation": "How expensive a company is relative to its earnings or sales, for example 12× EBITDA. Higher multiples mean investors are paying more for each dollar of profit."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "736ae96a5da2",
-      "title": "Cboe’s Heidi Fischer Navigates U.S Market Structure Changes",
-      "url": "https://www.marketsmedia.com/cboes-fischer-prepares-to-navigate-u-s-market-structure-changes/",
-      "publishedAt": "2026-12-04T17:19:29.000Z",
+      "id": "4f137d8903ec",
+      "title": "Superstate Meets Original Aim of Tokenizing Registered Fund",
+      "url": "https://www.marketsmedia.com/superstate-meets-original-aim-of-tokenizing-registered-fund/",
+      "publishedAt": "2026-12-07T21:53:57.000Z",
       "source": {
         "id": "markets-media",
         "name": "Markets Media",
@@ -903,59 +873,29 @@
       "section": "markets",
       "firms": [],
       "theme": {
-        "id": "people",
-        "label": "People & Leadership"
+        "id": "markets",
+        "label": "Market Moves"
       },
-      "importance": 1,
-      "takeaway": "She was persuaded to join as global head of equities and spot markets by a phone call from CEO Craig Donohue.",
-      "whyItMatters": "Leadership changes at major firms can signal strategic shifts, succession planning or a new push into a growth area.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 18.5, a normal-volatility reading. Steady public markets keep the IPO window open and support private-company valuations. (FRED data as of Dec 4.)",
+      "importance": 2,
+      "takeaway": "Invesco launched its Stablecoin Reserves Onchain Fund (IROXX) on Superstate's FundOS platform.",
+      "whyItMatters": "Big market moves change portfolio weights and can prompt rebalancing across asset classes.",
+      "marketContext": "The VIX is 21.7, an elevated reading that signals nervous markets and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "General partner (GP)",
-        "explanation": "The firm that runs a private fund, picks the investments and earns fees plus a share of profits."
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "744836c8766c",
-      "title": "Superstate Launches APRIME, a Tokenized Fund Dedicated to Apollo’s $35 Billion AMAPS Credit Program",
-      "url": "https://hedgeco.net/news/12/2026/superstate-launches-aprime-a-tokenized-fund-dedicated-to-apollos-35-billion-amaps-credit-program.html",
-      "publishedAt": "2026-12-04T19:45:50.000Z",
+      "id": "1f9fa4d27b2d",
+      "title": "Blackstone private credit fund sees redemption pressure ease as sales lag",
+      "url": "https://privateequitywire.com/news/blackstone-private-credit-fund-sees-redemption-pressure-ease-as-sales-lag",
+      "publishedAt": "2026-12-07T10:44:00.000Z",
       "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
-        "contentType": "news"
-      },
-      "section": "private-markets",
-      "firms": [
-        "Apollo"
-      ],
-      "theme": {
-        "id": "fundraising",
-        "label": "Fundraising"
-      },
-      "importance": 3,
-      "takeaway": "Superstate has launched APRIME, a new open-ended fund that gives qualified purchasers access to Apollo Multi-Asset Prime Securities, Apollo's rated.",
-      "whyItMatters": "Superstate's launch adds a new way to invest in crypto, and how quickly it attracts money will show how deep demand really is.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Accredited investor",
-        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "80fdcbc57527",
-      "title": "Vanguard to build private markets target-date fund with Blackstone and Wellington",
-      "url": "https://alternativecreditinvestor.com/2026/12/04/vanguard-to-build-private-markets-target-date-fund-with-blackstone-and-wellington/",
-      "publishedAt": "2026-12-04T16:36:23.000Z",
-      "source": {
-        "id": "alt-credit-investor",
-        "name": "Alternative Credit Investor",
-        "homepage": "https://alternativecreditinvestor.com/",
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
         "contentType": "news"
       },
       "section": "private-markets",
@@ -963,53 +903,25 @@
         "Blackstone"
       ],
       "theme": {
-        "id": "private-markets",
-        "label": "Private Markets"
+        "id": "private-credit",
+        "label": "Private Credit"
       },
-      "importance": 3,
-      "takeaway": "The fund is being created in partnership with Blackstone and Wellington Management, following the establishment of its tie-up with the firms in spring 2025.",
-      "whyItMatters": "Private markets now hold a large and growing share of global investment capital; shifts here affect pensions, endowments and family offices alike.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 4.)",
+      "importance": 4,
+      "takeaway": "Blackstone’s flagship $74.5bn private credit fund has recorded a decline in redemption requests in the fourth quarter, although new investor subscriptions remain well below historical levels, according to a report by Reuters.",
+      "whyItMatters": "Fewer withdrawal requests suggest investors are growing more comfortable with private credit, which eases pressure on managers to sell assets to pay them out.",
+      "marketContext": "The effective fed funds rate is 3.89% and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Most private loans pay a floating rate, so lender income tracks short-term rates while spreads show how much extra investors demand for credit risk. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Limited partner (LP)",
-        "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
+        "term": "Private credit",
+        "explanation": "Loans made by investment funds rather than banks, usually to mid-sized companies. They often pay higher, floating interest rates."
       },
-      "storyType": "news",
+      "storyType": "quote",
       "aiSummarized": false
     },
     {
-      "id": "bfc3777083a2",
-      "title": "Eric Trump Launches New Investment Fund as Family Web Expands",
-      "url": "https://www.wealthmanagement.com/investment-news/eric-trump-launches-new-investment-fund-as-family-web-expands",
-      "publishedAt": "2026-12-04T21:16:36.000Z",
-      "source": {
-        "id": "wealthmanagement",
-        "name": "WealthManagement.com",
-        "homepage": "https://www.wealthmanagement.com/",
-        "contentType": "news"
-      },
-      "section": "private-markets",
-      "firms": [],
-      "theme": {
-        "id": "fundraising",
-        "label": "Fundraising"
-      },
-      "importance": 2,
-      "takeaway": "Perigon Capital Partners is seeking to raise almost $200 million for investments in technology, energy and military companies.",
-      "whyItMatters": "Eric Trump's launch adds a new way to invest in tech, and how quickly it attracts money will show how deep demand really is.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Dry powder",
-        "explanation": "Money investors have committed to private funds that has not yet been invested. It is a measure of how much buying power is waiting on the sidelines."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "da1e9a78cbe7",
-      "title": "Infinity Asset Management names two new equity partners",
-      "url": "https://alternativecreditinvestor.com/2026/12/04/infinity-asset-management-names-two-new-equity-partners/",
-      "publishedAt": "2026-12-04T16:56:03.000Z",
+      "id": "6f5d5c32c604",
+      "title": "Ares raises $8.1bn for infra debt fund",
+      "url": "https://alternativecreditinvestor.com/2026/12/07/ares-raises-8-1bn-for-infra-debt-fund/",
+      "publishedAt": "2026-12-07T12:26:52.000Z",
       "source": {
         "id": "alt-credit-investor",
         "name": "Alternative Credit Investor",
@@ -1017,183 +929,17 @@
         "contentType": "news"
       },
       "section": "private-markets",
-      "firms": [],
+      "firms": [
+        "Ares"
+      ],
       "theme": {
-        "id": "people",
-        "label": "People & Leadership"
+        "id": "fundraising",
+        "label": "Fundraising"
       },
-      "importance": 1,
-      "takeaway": "Infinity Asset Management has named Elizabeth Dumbill and Paul Wogan as equity partners.",
-      "whyItMatters": "Leadership changes at Infinity Asset Management can reset strategy and priorities, so clients and fund investors will watch what the new team changes.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 18.5, a normal-volatility reading. Steady public markets keep the IPO window open and support private-company valuations. (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "General partner (GP)",
-        "explanation": "The firm that runs a private fund, picks the investments and earns fees plus a share of profits."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "22fe9382242d",
-      "title": "Pyramid Federal Credit Union Launches New Website to Expand Community Impact Across Pima County",
-      "url": "https://www.prnewswire.com/news-releases/pyramid-federal-credit-union-launches-new-website-to-expand-community-impact-across-pima-county-302958418.html",
-      "publishedAt": "2026-12-05T03:21:00.000Z",
-      "source": {
-        "id": "prn-financial",
-        "name": "PR Newswire — Financial Services",
-        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
-        "contentType": "press-release"
-      },
-      "section": "private-markets",
-      "firms": [],
-      "theme": {
-        "id": "private-markets",
-        "label": "Private Markets"
-      },
-      "importance": 1,
-      "takeaway": "Redesigned site makes it easier for members and neighbors to access financial tools, resources, and local support TUCSON, Ariz., Dec. 4, 2026 /PRNewswire/ -- Pyramid Federal Credit Union, Tucson's credit union since 1929, today announced the launch of its new website at pyramidfcu.com….",
-      "whyItMatters": "Pyramid Federal Credit Union's launch adds a new way to invest, and how quickly it attracts money will show how deep demand really is.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Limited partner (LP)",
-        "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "d62c1e64f44f",
-      "title": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
-      "url": "https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html",
-      "publishedAt": "2026-12-04T19:31:00.000Z",
-      "source": {
-        "id": "prn-financial",
-        "name": "PR Newswire — Financial Services",
-        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
-        "contentType": "press-release"
-      },
-      "section": "private-markets",
-      "firms": [],
-      "theme": {
-        "id": "private-markets",
-        "label": "Private Markets"
-      },
-      "importance": 1,
-      "takeaway": "Veridian is among 169 of nearly 2,000 mortgage lenders nationwide to earn Bankrate's highest rating WATERLOO, Iowa, Dec. 4, 2026 /PRNewswire/ -- Veridian Credit Union has earned a 5-Star rating in the new Bankrate Star Rating for mortgage lenders.",
-      "whyItMatters": "Developments in private markets show how capital is being raised, deployed and returned outside public exchanges.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Limited partner (LP)",
-        "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "dba8a27adf47",
-      "title": "Evergreen Funds Need a Higher Standard of Care",
-      "url": "https://www.wealthmanagement.com/alternative-investments/evergreen-funds-need-a-higher-standard-of-care",
-      "publishedAt": "2026-12-04T17:36:14.000Z",
-      "source": {
-        "id": "wealthmanagement",
-        "name": "WealthManagement.com",
-        "homepage": "https://www.wealthmanagement.com/",
-        "contentType": "news"
-      },
-      "section": "family-offices",
-      "firms": [],
-      "theme": {
-        "id": "family-office",
-        "label": "Family Offices & Wealth"
-      },
-      "importance": 2,
-      "takeaway": "The industry lacks a consistent standard to ensure that practitioners uphold their responsibilities throughout the distribution process.",
-      "whyItMatters": "New products aimed at private wealth are changing how individuals access private equity, credit and real estate, including liquidity terms and fees.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Distributions (DPI)",
-        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "942037b177f5",
-      "title": "Pro Bono Financial Planning Has Come of Age",
-      "url": "https://www.wealthmanagement.com/client-relations/pro-bono-financial-planning-has-come-of-age",
-      "publishedAt": "2026-12-04T17:29:28.000Z",
-      "source": {
-        "id": "wealthmanagement",
-        "name": "WealthManagement.com",
-        "homepage": "https://www.wealthmanagement.com/",
-        "contentType": "news"
-      },
-      "section": "family-offices",
-      "firms": [],
-      "theme": {
-        "id": "family-office",
-        "label": "Family Offices & Wealth"
-      },
-      "importance": 2,
-      "takeaway": "It's time to make pro bono financial planning an enduring part of who we are.",
-      "whyItMatters": "Family offices are becoming more institutional, direct and influential investors, often competing alongside PE firms for deals.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Family office",
-        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "40af4c3a7b8c",
-      "title": "Vanguard’s Altruist Acquisition Could Bring a Big Four Custodian Back to the Forefront",
-      "url": "https://www.wealthmanagement.com/advisor-support-platforms/vanguard-closes-altruist-deal-eyes-ai-driven-growth",
-      "publishedAt": "2026-12-04T14:43:52.000Z",
-      "source": {
-        "id": "wealthmanagement",
-        "name": "WealthManagement.com",
-        "homepage": "https://www.wealthmanagement.com/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [],
-      "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
-      },
-      "importance": 2,
-      "takeaway": "With the deal closed, Altruist CEO Jason Wenk plans to accelerate platform development and embed Hazel AI more deeply, while analysts see opportunities for Vanguard to expand its advisor reach and low-cost fund distribution.",
-      "whyItMatters": "The deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Distributions (DPI)",
-        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "c15c1500ebab",
-      "title": "Cubera Closes CIPE 26 at EUR 335 Million, Its Largest International Private Equity Fund to Date",
-      "url": "https://hedgeco.net/news/12/2026/cubera-closes-cipe-26-at-eur-335-million-its-largest-international-private-equity-fund-to-date.html",
-      "publishedAt": "2026-12-04T19:45:52.000Z",
-      "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [],
-      "theme": {
-        "id": "private-markets",
-        "label": "Private Markets"
-      },
-      "importance": 2,
-      "takeaway": "Nordic private equity investor Cubera has held the final close of Cubera International Private Equity 26 at EUR 335 million.",
-      "whyItMatters": "Private markets now hold a large and growing share of global investment capital; shifts here affect pensions, endowments and family offices alike.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 4.)",
+      "importance": 3,
+      "takeaway": "Ares Management has raised $8.1bn (£6.2bn) for its sixth infrastructure debt fund at final close, taking total capital raised for the global strategy to $13.4bn.",
+      "whyItMatters": "Ares' $8.1bn raise shows investors are still committing money to infrastructure, and a strong raise makes it easier for other managers in the strategy to raise too.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 7.)",
       "beginnerNote": {
         "term": "Fund close",
         "explanation": "A milestone in fundraising. The first close lets a fund start investing; the final close means no new investors can join."
@@ -1202,45 +948,187 @@
       "aiSummarized": false
     },
     {
-      "id": "3eb3e5ad307f",
-      "title": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
-      "url": "https://www.prnewswire.com/news-releases/bank-first-corporation-announces-completion-of-acquisition-of-psb-holdings-inc-302958283.html",
-      "publishedAt": "2026-12-04T21:10:00.000Z",
+      "id": "262323f004f5",
+      "title": "Nuveen Private Capital strengthens wealth drive",
+      "url": "https://alternativecreditinvestor.com/2026/12/07/nuveen-private-capital-strengthens-wealth-drive/",
+      "publishedAt": "2026-12-07T10:45:28.000Z",
       "source": {
-        "id": "prn-financial",
-        "name": "PR Newswire — Financial Services",
-        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
-        "contentType": "press-release"
+        "id": "alt-credit-investor",
+        "name": "Alternative Credit Investor",
+        "homepage": "https://alternativecreditinvestor.com/",
+        "contentType": "news"
       },
-      "section": "private-equity",
-      "firms": [],
+      "section": "private-markets",
+      "firms": [
+        "Ares"
+      ],
       "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
+        "id": "private-markets",
+        "label": "Private Markets"
       },
-      "importance": 1,
-      "takeaway": "MANITOWOC, Wis., Dec. 4, 2026 /PRNewswire/ -- Bank First Corporation (NASDAQ: BFC) (\"Bank First\"), the holding company of Bank First, N.A., announced today the closing of its acquisition of PSB Holdings, Inc. (\"Peoples\"), parent company of Peoples State Bank.",
-      "whyItMatters": "Bank First Corporation's deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 4.)",
+      "importance": 3,
+      "takeaway": "Nuveen Private Capital (NPC) has appointed former Ares Management executive Nick Votier as head of wealth, covering Europe, the Middle East and Africa (EMEA) and Asia-Pacific (APAC).",
+      "whyItMatters": "Developments in private markets show how capital is being raised, deployed and returned outside public exchanges.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Take-private",
-        "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
+        "term": "Limited partner (LP)",
+        "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "92e0407962bb",
-      "title": "NorthPoint Buys Industrial Portfolio From Blackstone in SoCal’s Inland Empire",
-      "url": "https://commercialobserver.com/2026/12/california-northpoint-industrial-blackstone-link-logistics-inland-empire/",
-      "publishedAt": "2026-12-04T20:10:06.000Z",
+      "id": "777dc9f9ca22",
+      "title": "Janus Henderson raises $245m at first close of mortgage fund",
+      "url": "https://alternativecreditinvestor.com/2026/12/07/janus-henderson-raises-245m-at-first-close-of-mortgage-fund/",
+      "publishedAt": "2026-12-07T16:48:37.000Z",
       "source": {
-        "id": "commercial-observer",
-        "name": "Commercial Observer",
-        "homepage": "https://commercialobserver.com/",
+        "id": "alt-credit-investor",
+        "name": "Alternative Credit Investor",
+        "homepage": "https://alternativecreditinvestor.com/",
         "contentType": "news"
       },
-      "section": "real-estate",
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "fundraising",
+        "label": "Fundraising"
+      },
+      "importance": 3,
+      "takeaway": "Janus Henderson Investors has raised $245m (£187.7m) in commitments at the first close of its private mortgage opportunities fund and has launched a new residential whole loan platform.",
+      "whyItMatters": "Janus Henderson's $245m raise shows investors are still committing money to real estate, and a strong raise makes it easier for other managers in the strategy to raise too.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Fund close",
+        "explanation": "A milestone in fundraising. The first close lets a fund start investing; the final close means no new investors can join."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "c314d5c66a22",
+      "title": "Locked In: Advisors Plan Around Clients' Trapped Home Equity",
+      "url": "https://www.fa-mag.com/news/locked-in--advisors-plan-around-clients--trapped-home-equity-89481.html",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "source": {
+        "id": "fa-mag",
+        "name": "Financial Advisor Magazine",
+        "homepage": "https://www.fa-mag.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 3,
+      "takeaway": "Rate lock, record equity and soaring upkeep are pulling the primary residence into the planning conversation.",
+      "whyItMatters": "Private-market firms are racing to reach wealthy families and individuals, their biggest new source of growth after pensions and endowments.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "e9b46ba0d8ab",
+      "title": "Having the Right Conversations with Clients Now that Philanthropy Is Cool",
+      "url": "https://www.wealthmanagement.com/philanthropy/having-the-right-conversations-with-clients-now-that-philanthropy-is-cool",
+      "publishedAt": "2026-12-07T15:49:19.000Z",
+      "source": {
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 3,
+      "takeaway": "There are more charitable giving options than ever before.",
+      "whyItMatters": "Family offices are becoming more institutional, direct and influential investors, often competing alongside PE firms for deals.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "cd76bffa0d14",
+      "title": "Macquarie and Emirates NBD join forces to open private markets to Gulf wealth",
+      "url": "https://alternativecreditinvestor.com/2026/12/07/macquarie-and-emirates-nbd-join-forces-to-open-private-markets-to-gulf-wealth/",
+      "publishedAt": "2026-12-07T11:58:01.000Z",
+      "source": {
+        "id": "alt-credit-investor",
+        "name": "Alternative Credit Investor",
+        "homepage": "https://alternativecreditinvestor.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "people",
+        "label": "People & Leadership"
+      },
+      "importance": 2,
+      "takeaway": "Macquarie Asset Management has signed a memorandum of understanding (MoU) with Dubai banking group Emirates NBD to give wealthy investors greater access to private markets.",
+      "whyItMatters": "Advisors who move usually take most of their clients' assets with them, so moves like this show which firms are winning the competition for advisors and client money.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 21.7, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "General partner (GP)",
+        "explanation": "The firm that runs a private fund, picks the investments and earns fees plus a share of profits."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "b71d9656cdad",
+      "title": "Carl Icahn Loses Billionaire Status as Debt Woes Deepen",
+      "url": "https://www.wealthmanagement.com/high-net-worth/carl-icahn-loses-billionaire-status-as-debt-woes-deepen",
+      "publishedAt": "2026-12-04T20:50:53.000Z",
+      "source": {
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 2,
+      "takeaway": "Carl Icahn’s net worth dropped $330 million to about $940 million.",
+      "whyItMatters": "This deal shows private lenders are still putting money to work, and the terms they win set the bar for returns across the strategy.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "bf60fd7a4922",
+      "title": "Blackstone expands pharmaceutical financing with $2.7bn in deals",
+      "url": "https://privateequitywire.com/news/blackstone-expands-pharmaceutical-financing-with-2-7bn-in-deals",
+      "publishedAt": "2026-12-07T10:45:00.000Z",
+      "source": {
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
+        "contentType": "news"
+      },
+      "section": "private-equity",
       "firms": [
         "Blackstone"
       ],
@@ -1248,10 +1136,10 @@
         "id": "deals",
         "label": "M&A & Buyouts"
       },
-      "importance": 3,
-      "takeaway": "NorthPoint Development has acquired a fully leased, four-building industrial portfolio spanning 627,000 square feet in Southern California’s Inland Empire from Blackstone’s Link Logistics.",
-      "whyItMatters": "This deal for an industrial property is a fresh price point for industrial property values, which owners, lenders and appraisers use to value similar buildings.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 4.)",
+      "importance": 4,
+      "takeaway": "Blackstone is accelerating its investment in pharmaceutical development financing, having agreed a record number of healthcare financing transactions in November worth up to $2.7bn, according to a report by the Financial Times.",
+      "whyItMatters": "Blackstone's $2.7bn deal shows private lenders are still putting money to work, and the terms they win set the bar for returns across the strategy.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 7.)",
       "beginnerNote": {
         "term": "Take-private",
         "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
@@ -1260,66 +1148,70 @@
       "aiSummarized": false
     },
     {
-      "id": "77145b8e673f",
-      "title": "Wells Fargo, Deutsche Bank Originate $450M CMBS Loan for Hudson Commons",
-      "url": "https://commercialobserver.com/2026/12/wells-fargo-deutsche-bank-450m-cmbs-loan-hudson-commons/",
-      "publishedAt": "2026-12-04T19:26:50.000Z",
+      "id": "3d0e23585ac3",
+      "title": "HPS extends maturities on $2.2bn of ION Group loans",
+      "url": "https://privateequitywire.com/news/hps-extends-maturities-on-2-2bn-of-ion-group-loans",
+      "publishedAt": "2026-12-07T14:59:00.000Z",
       "source": {
-        "id": "commercial-observer",
-        "name": "Commercial Observer",
-        "homepage": "https://commercialobserver.com/",
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
         "contentType": "news"
       },
-      "section": "real-estate",
-      "firms": [],
+      "section": "private-equity",
+      "firms": [
+        "BlackRock"
+      ],
       "theme": {
-        "id": "real-estate",
-        "label": "Real Estate"
+        "id": "deals",
+        "label": "M&A & Buyouts"
       },
-      "importance": 2,
-      "takeaway": "A joint venture between CommonWealth Partners and California Public Employees’ Retirement System (CalPERS) has sealed a $450 million loan to refinance Hudson Commons, a 25-story, nearly 700,000-square-foot Class A office tower in Midtown Manhattan, Commercial Observer can first report.",
-      "whyItMatters": "A $450m loan on this office property shows lenders will still back the right buildings, a read on how far the office lending market has recovered.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 4.)",
+      "importance": 3,
+      "takeaway": "BlackRock-owned private credit manager HPS Investment Partners has extended maturities on $2.2bn of loans to financial technology group ION, giving the company an additional one to two years to repay the debt, according to a report by Bloomberg.",
+      "whyItMatters": "This $2.2bn deal shows private lenders are still putting money to work in private credit, and the terms they win set the bar for returns across the strategy.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Cap rate",
-        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+        "term": "Private credit",
+        "explanation": "Loans made by investment funds rather than banks, usually to mid-sized companies. They often pay higher, floating interest rates."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "5f600819985f",
-      "title": "Nuveen Buys San Francisco Office Tower 221 Main Street for $244 Million",
-      "url": "https://commercialobserver.com/2026/12/nuveen-buys-221-main-street-san-francisco-office-244-million/",
-      "publishedAt": "2026-12-04T16:08:49.000Z",
+      "id": "3d96bba55733",
+      "title": "Warburg Pincus-backed MoMo explores Vietnam IPO",
+      "url": "https://privateequitywire.com/news/warburg-pincus-backed-momo-explores-vietnam-ipo",
+      "publishedAt": "2026-12-07T10:55:00.000Z",
       "source": {
-        "id": "commercial-observer",
-        "name": "Commercial Observer",
-        "homepage": "https://commercialobserver.com/",
+        "id": "pe-wire",
+        "name": "Private Equity Wire",
+        "homepage": "https://www.privateequitywire.co.uk/",
         "contentType": "news"
       },
-      "section": "real-estate",
-      "firms": [],
+      "section": "private-equity",
+      "firms": [
+        "Warburg Pincus"
+      ],
       "theme": {
-        "id": "real-estate",
-        "label": "Real Estate"
+        "id": "exits",
+        "label": "Exits & Secondaries"
       },
-      "importance": 2,
-      "takeaway": "Commercial Observer can first report that Nuveen Real Estate has acquired 221 Main Street, a 16-story, 387,631-square-foot, Class A office tower in Downtown San Francisco from PIMCO Prime Real Estate for $244 million.",
-      "whyItMatters": "The $244 million deal for this office property is a fresh price point for office values, which owners, lenders and appraisers use to value similar buildings.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 4.)",
+      "importance": 3,
+      "takeaway": "The company, which is valued at more than $2bn, could launch an IPO in Vietnam as early as 2027, although discussions remain ongoing and other strategic options have been considered.",
+      "whyItMatters": "Warburg Pincus' sale gives a live read on what private assets are really worth, and every completed sale returns cash that investors can put into new funds.",
+      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 21.7, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Cap rate",
-        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+        "term": "IPO",
+        "explanation": "Initial public offering, when a private company first sells shares on a stock exchange. It is a key exit route for private-equity and venture investors."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "cf2fd3be2ffb",
-      "title": "Sheraton Raleigh To Rebrand As Westin After 12-Month Renovation",
-      "url": "https://www.bisnow.com/news/raleigh-durham/hospitality-entertainment/sheraton-raleigh-to-undergo-significant-renovation-rebranding",
-      "publishedAt": "2026-12-04T23:05:06.000Z",
+      "id": "aea8c0488bf6",
+      "title": "Baupost-Backed Developer Exits Ireland After €1.5B Data Centre Project Falls Through",
+      "url": "https://www.bisnow.com/news/dublin/data-center-development/avaio-digital-exits-ireland-after-euro1-5b-data-centre-project-falls-through",
+      "publishedAt": "2026-12-07T18:57:40.000Z",
       "source": {
         "id": "bisnow",
         "name": "Bisnow",
@@ -1329,69 +1221,131 @@
       "section": "real-estate",
       "firms": [],
       "theme": {
-        "id": "real-estate",
-        "label": "Real Estate"
+        "id": "infrastructure",
+        "label": "Infrastructure & Energy"
       },
-      "importance": 2,
-      "takeaway": "Sheraton Raleigh will close for a yearlong renovation and reopen as Westin Raleigh Downtown in 2028.",
-      "whyItMatters": "Upgrades like this help an older property compete for tenants and lift its value, which is why owners keep investing even when sales are slow.",
-      "marketContext": "The 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 4.)",
+      "importance": 4,
+      "takeaway": "Avaio Digital is leaving Ireland after planning refusal ended its €1.5B Mayo data centre project amid concerns over grid capacity and renewable energy.",
+      "whyItMatters": "Plans like this show where data center capacity is heading in Europe, and access to power and land decides which developers and investors capture AI-driven demand.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and the effective fed funds rate is 3.89%. Long-lived assets such as infrastructure, insurance portfolios and annuities are priced off these yields. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Cap rate",
-        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+        "term": "Infrastructure fund",
+        "explanation": "A fund that owns essential physical assets such as power, pipelines, data centers, airports and fiber, which usually produce steady, long-term cash flows."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "7469d1e85870",
-      "title": "Mudita Venture Partners Triples Its Debut Fund With a $120 Million Fund II for AI-First B2B Startups",
-      "url": "https://hedgeco.net/news/12/2026/mudita-venture-partners-triples-its-debut-fund-with-a-120-million-fund-ii-for-ai-first-b2b-startups.html",
-      "publishedAt": "2026-12-04T19:45:53.000Z",
+      "id": "2f96991f1bb4",
+      "title": "Vanbarton Closes On $132M Acquisition, Loan For Back Bay Conversion",
+      "url": "https://www.bisnow.com/news/boston/multifamily/vanbarton-closes-on-132m-acquisition-of-back-bay-building-for-conversion",
+      "publishedAt": "2026-12-07T22:47:27.000Z",
       "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
+        "id": "bisnow",
+        "name": "Bisnow",
+        "homepage": "https://www.bisnow.com/",
         "contentType": "news"
       },
-      "section": "hedge-funds",
+      "section": "real-estate",
       "firms": [],
       "theme": {
-        "id": "ai-tech",
-        "label": "AI & Technology"
+        "id": "deals",
+        "label": "M&A & Buyouts"
       },
-      "importance": 2,
-      "takeaway": "Detroit-based Mudita Venture Partners has held the final close of its $120 million Fund II, three times the size of its debut fund, the firm announced on December 3.",
-      "whyItMatters": "Detroit-based Mudita Venture Partners' launch adds a new way to invest in AI, and how quickly it attracts money will show how deep demand really is.",
-      "marketContext": "The S&P 500 stands at 7,405.98 (up 0.1% on the prior reading) and the VIX is 18.5, a normal-volatility reading. Steady public markets keep the IPO window open and support private-company valuations. (FRED data as of Dec 4.)",
+      "importance": 3,
+      "takeaway": "The Boston Planning Department approved the developer's plan to convert the property into 478 housing units in November.",
+      "whyItMatters": "Office-to-residential conversions take empty offices off the market and add housing, which supports nearby office values and adds competition for apartment owners.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Fund close",
-        "explanation": "A milestone in fundraising. The first close lets a fund start investing; the final close means no new investors can join."
+        "term": "Take-private",
+        "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "7b44cdd4a535",
-      "title": "Global Investors Pour Into Chinese Hedge Funds as Industry Assets Hit a Record 9.1 Trillion Yuan",
-      "url": "https://hedgeco.net/news/12/2026/global-investors-pour-into-chinese-hedge-funds-as-industry-assets-hit-a-record-9-1-trillion-yuan.html",
-      "publishedAt": "2026-12-04T19:45:43.000Z",
+      "id": "b11ab8a993f8",
+      "title": "Home2 Suites by Hilton Jacksonville Mayo Clinic Area Beaches Opens",
+      "url": "https://lodgingmagazine.com/home2-suites-by-hilton-jacksonville-mayo-clinic-area-beaches-opens/",
+      "publishedAt": "2026-12-07T16:12:58.000Z",
       "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
+        "id": "lodging-magazine",
+        "name": "Lodging Magazine",
+        "homepage": "https://lodgingmagazine.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "Hilton"
+      ],
+      "theme": {
+        "id": "hotels",
+        "label": "Hotels & Hospitality"
+      },
+      "importance": 3,
+      "takeaway": "JACKSONVILLE, Florida—Home2 Suites by Hilton Jacksonville Mayo Clinic Area Beaches, a five-story hotel, officially opened its doors on Dec. 3, in the Intracoastal Southside of Jacksonville, Florida.",
+      "whyItMatters": "New hotel openings and management deals grow fee income without owning the buildings, which is why investors watch hotel companies' pipelines as closely as their profits.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "RevPAR",
+        "explanation": "Revenue per available room: a hotel's room revenue divided by all its rooms, sold or not. It equals occupancy times average daily rate, so it captures both how full a hotel is and what it charges. It is the industry's headline performance number."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "3bc2ef2efa15",
+      "title": "Olympia Hospitality Acquires Two Hotels in College Markets",
+      "url": "https://lodgingmagazine.com/olympia-hospitality-acquires-two-hotels-in-college-markets/",
+      "publishedAt": "2026-12-07T15:10:49.000Z",
+      "source": {
+        "id": "lodging-magazine",
+        "name": "Lodging Magazine",
+        "homepage": "https://lodgingmagazine.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "Hyatt"
+      ],
+      "theme": {
+        "id": "hotels",
+        "label": "Hotels & Hospitality"
+      },
+      "importance": 3,
+      "takeaway": "PORTLAND, Maine—Olympia Hospitality announced two acquisitions that complement its portfolio of premier select-service hotels in college markets: Hyatt Place Harrisonburg in Harrisonburg, Virginia, home to James Madison University, and Hampton Inn & Suites Morgantown in Morgantown, West Virginia.",
+      "whyItMatters": "The sale of this hotel shows what buyers will pay for hotels today, a price benchmark for hotel owners, lenders and the REITs that own them.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "RevPAR",
+        "explanation": "Revenue per available room: a hotel's room revenue divided by all its rooms, sold or not. It equals occupancy times average daily rate, so it captures both how full a hotel is and what it charges. It is the industry's headline performance number."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "ca9e8df8da11",
+      "title": "Millennium-backed hedge fund raising $1.5 billion external cash",
+      "url": "https://www.opalesque.com/fullarticle/717407/hedge_fund_raising_billion_external_cash740.html",
+      "publishedAt": "2026-12-06T23:51:40.000Z",
+      "source": {
+        "id": "opalesque",
+        "name": "Opalesque",
+        "homepage": "https://www.opalesque.com/",
         "contentType": "news"
       },
       "section": "hedge-funds",
-      "firms": [],
+      "firms": [
+        "Millennium"
+      ],
       "theme": {
         "id": "hedge-funds",
         "label": "Hedge Funds"
       },
-      "importance": 2,
-      "takeaway": "Chinese hedge funds are drawing fresh capital from global allocators seeking shelter from volatility in mainstream markets, Reuters reported on December 2.",
-      "whyItMatters": "New money flowing in shows demand for hedge funds is still growing, and money keeps flowing to the biggest managers, which gives them more say over fees and terms.",
-      "marketContext": "The VIX is 18.5, a normal-volatility reading and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 4.)",
+      "importance": 3,
+      "takeaway": "Delta Global Management, the New York equity market-neutral firm founded in 2023 by former D.E. Shaw money manager Andrew Komery, is in talks to raise up to $1.5bn from outside investors, with about $1bn already committed.",
+      "whyItMatters": "Hedge funds are often the first to act on shifts in rates, currencies and volatility, so their behavior is an early signal.",
+      "marketContext": "The VIX is 21.7, an elevated reading that signals nervous markets and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 7.)",
       "beginnerNote": {
         "term": "Multi-strategy fund",
         "explanation": "A hedge fund that allocates money to many independent trading teams (pods) across strategies, aiming for steady returns with tight risk limits."
@@ -1400,14 +1354,44 @@
       "aiSummarized": false
     },
     {
-      "id": "f8b3e94fe364",
-      "title": "Carl Icahn Loses Billionaire Status As Debt Woes Deepen",
-      "url": "https://www.fa-mag.com/news/carl-icahn-loses-billionaire-status-as-debt-woes-deepen-89462.html",
-      "publishedAt": "2026-12-04T15:45:00.000Z",
+      "id": "733371f2844e",
+      "title": "Danilo Simonelli to head Ontario Teachers' hedge fund program",
+      "url": "https://www.opalesque.com/fullarticle/717414/Danilo_Simonelli_to_head_Ontario_hedge_fund741.html",
+      "publishedAt": "2026-12-06T23:40:00.000Z",
       "source": {
-        "id": "fa-mag",
-        "name": "Financial Advisor Magazine",
-        "homepage": "https://www.fa-mag.com/",
+        "id": "opalesque",
+        "name": "Opalesque",
+        "homepage": "https://www.opalesque.com/",
+        "contentType": "news"
+      },
+      "section": "hedge-funds",
+      "firms": [
+        "J.P. Morgan"
+      ],
+      "theme": {
+        "id": "hedge-funds",
+        "label": "Hedge Funds"
+      },
+      "importance": 3,
+      "takeaway": "Simonelli joined Ontario Teachers' in 2005 from JPMorgan's debt capital markets origination group….",
+      "whyItMatters": "Hedge-fund performance and positioning show how sophisticated money is navigating current markets.",
+      "marketContext": "The VIX is 21.7, an elevated reading that signals nervous markets and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Multi-strategy fund",
+        "explanation": "A hedge fund that allocates money to many independent trading teams (pods) across strategies, aiming for steady returns with tight risk limits."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "3da2d3a79528",
+      "title": "Macro hedge funds just couldn't resist the AI stock boom",
+      "url": "https://www.opalesque.com/fullarticle/717406/Macro_hedge_funds_just_resist_the_AI740.html",
+      "publishedAt": "2026-12-06T23:53:20.000Z",
+      "source": {
+        "id": "opalesque",
+        "name": "Opalesque",
+        "homepage": "https://www.opalesque.com/",
         "contentType": "news"
       },
       "section": "hedge-funds",
@@ -1417,39 +1401,93 @@
         "label": "Hedge Funds"
       },
       "importance": 2,
-      "takeaway": "The longtime corporate raider and activist investor's fortune plunged on Friday.",
-      "whyItMatters": "This deal shows private lenders are still putting money to work, and the terms they win set the bar for returns across the strategy.",
-      "marketContext": "The VIX is 18.5, a normal-volatility reading and high-yield credit spreads are 3.48%, near long-run norms (unchanged on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 4.)",
+      "takeaway": "US-listed equity holdings across macro managers Brevan Howard, Rokos, Caxton and Tudor rose to more than $35bn in the third quarter, up from just over $6bn four years earlier, according to a Bloomberg analysis of regulatory filings.",
+      "whyItMatters": "Hedge-fund performance and positioning show how sophisticated money is navigating current markets.",
+      "marketContext": "The VIX is 21.7, an elevated reading that signals nervous markets and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 7.)",
       "beginnerNote": {
-        "term": "Activist investor",
-        "explanation": "An investor who buys a stake in a company and pushes management for changes such as new strategy, board seats or a sale, to unlock value."
+        "term": "Multi-strategy fund",
+        "explanation": "A hedge fund that allocates money to many independent trading teams (pods) across strategies, aiming for steady returns with tight risk limits."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "cd7b36869470",
-      "title": "The Importance of Staying Invested Through Market Cycles",
-      "url": "https://www.goldmansachs.com/insights/series/exchanges-at-goldman-sachs/index.html",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "id": "5c0c799ad10d",
+      "title": "Haidar posted its worst month ever in November with 33% loss",
+      "url": "https://www.opalesque.com/fullarticle/717408/Haidar_posted_its_worst_month_ever_in_November740.html",
+      "publishedAt": "2026-12-06T23:50:00.000Z",
       "source": {
-        "id": "gs-exchanges",
-        "name": "Goldman Sachs Exchanges",
-        "homepage": "https://www.goldmansachs.com/insights/podcasts/",
+        "id": "opalesque",
+        "name": "Opalesque",
+        "homepage": "https://www.opalesque.com/",
+        "contentType": "news"
+      },
+      "section": "hedge-funds",
+      "firms": [],
+      "theme": {
+        "id": "hedge-funds",
+        "label": "Hedge Funds"
+      },
+      "importance": 2,
+      "takeaway": "Said Haidar's Haidar Jupiter fund lost an estimated 33.3% in November, its worst month since its 1999 debut, leaving it down about 29.1% for the year.",
+      "whyItMatters": "Large multi-strategy and macro funds move significant capital; their moves can amplify market trends.",
+      "marketContext": "The VIX is 21.7, an elevated reading that signals nervous markets and high-yield credit spreads are 3.55%, near long-run norms (up 7 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Global macro",
+        "explanation": "A hedge-fund strategy that bets on big economic trends through interest rates, currencies, commodities and stock indices."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "fd98359a5483",
+      "title": "Powering the Future at LS Power - Darpan Kapadia (EP.531)",
+      "url": "https://tedseides.libsyn.com/powering-the-future-at-ls-power-darpan-kapadia-ep531",
+      "publishedAt": "2026-12-07T09:00:00.000Z",
+      "source": {
+        "id": "capital-allocators",
+        "name": "Capital Allocators with Ted Seides",
+        "homepage": "https://www.capitalallocators.com/",
         "contentType": "podcast"
       },
       "section": "voices",
-      "firms": [
-        "Goldman Sachs"
-      ],
+      "firms": [],
+      "theme": {
+        "id": "infrastructure",
+        "label": "Infrastructure & Energy"
+      },
+      "importance": 3,
+      "takeaway": "LS has raised $20 billion in private equity assets, currently operates 14GW of power generation across 132 gas-fired and renewable projects, and has built 780 miles of high-voltage transmission lines with another 400 miles in construction or development.",
+      "whyItMatters": "Darpan Kapadia's take on private equity comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
+      "marketContext": "The 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and the effective fed funds rate is 3.89%. Long-lived assets such as infrastructure, insurance portfolios and annuities are priced off these yields. (FRED data as of Dec 7.)",
+      "beginnerNote": {
+        "term": "Infrastructure fund",
+        "explanation": "A fund that owns essential physical assets such as power, pipelines, data centers, airports and fiber, which usually produce steady, long-term cash flows."
+      },
+      "storyType": "podcast",
+      "aiSummarized": false
+    },
+    {
+      "id": "e5154eecb9b8",
+      "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+      "url": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography",
+      "publishedAt": "2026-12-07T09:00:00.000Z",
+      "source": {
+        "id": "odd-lots",
+        "name": "Odd Lots (Bloomberg podcast)",
+        "homepage": "https://www.bloomberg.com/oddlots",
+        "contentType": "podcast"
+      },
+      "section": "voices",
+      "firms": [],
       "theme": {
         "id": "voices",
         "label": "Investor Outlook"
       },
       "importance": 3,
-      "takeaway": "Staying invested and the preeminence of US markets are powerful investment themes, says Sharmin Mossavar-Rahmani, head of the Investment Strategy Group and CIO of Wealth Management.",
-      "whyItMatters": "This take on wealth management comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
-      "marketContext": "The effective fed funds rate is 3.89%, the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 4.)",
+      "takeaway": "Then, last week, the NSA released a report that said AI labs had warned them that “recent discoveries” could “impact the security of some cryptographic systems” that government agencies use.",
+      "whyItMatters": "This take on AI comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
+      "marketContext": "The effective fed funds rate is 3.89%, the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 7.)",
       "beginnerNote": {
         "term": "Market cycle",
         "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
@@ -1477,35 +1515,7 @@
       "importance": 2,
       "takeaway": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood.",
       "whyItMatters": "Vlad Tenev's take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
-      "marketContext": "The effective fed funds rate is 3.89%, the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 4.)",
-      "beginnerNote": {
-        "term": "Market cycle",
-        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
-      },
-      "storyType": "podcast",
-      "aiSummarized": false
-    },
-    {
-      "id": "a87ac4260a8b",
-      "title": "Bing Gordon on the Gamification of Everything",
-      "url": "https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything",
-      "publishedAt": "2026-12-04T09:00:00.000Z",
-      "source": {
-        "id": "odd-lots",
-        "name": "Odd Lots (Bloomberg podcast)",
-        "homepage": "https://www.bloomberg.com/oddlots",
-        "contentType": "podcast"
-      },
-      "section": "voices",
-      "firms": [],
-      "theme": {
-        "id": "voices",
-        "label": "Investor Outlook"
-      },
-      "importance": 2,
-      "takeaway": "Gordon believes video games have a lot to teach us about life and business.",
-      "whyItMatters": "Bing Gordon's take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
-      "marketContext": "The effective fed funds rate is 3.89%, the 10-year Treasury yield is 5.08% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 4.)",
+      "marketContext": "The effective fed funds rate is 3.89%, the 10-year Treasury yield is 5.01% (down 7 bps on the prior reading) and the 10Y–2Y yield curve is +0.22 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 7.)",
       "beginnerNote": {
         "term": "Market cycle",
         "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
@@ -1517,7 +1527,7 @@
   "stats": {
     "sourcesChecked": 52,
     "sourcesOk": 34,
-    "candidates": 81,
+    "candidates": 143,
     "selected": 27
   }
 }
