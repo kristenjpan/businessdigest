@@ -1,83 +1,83 @@
 {
-  "generatedAt": "2026-12-08T21:55:31.610Z",
+  "generatedAt": "2026-12-10T00:50:55.838Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "8b227061931a",
-          "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
-          "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
-          "publishedAt": "2026-12-08T21:53:00.000Z",
-          "teaser": "Treasury yields turned higher as investors were pondering the Federal Reserve’s monetary policy outlook beyond a widely anticipated 25-basis-point interest-rate increase this week.",
+          "id": "180f3f889b3d",
+          "title": "Fed Hikes Rates",
+          "url": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
+          "publishedAt": "2026-12-09T21:20:00.000Z",
+          "teaser": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "1367ba3d9b3a",
-          "title": "Sterling Likely to Hold Steady Ahead of Fed Rate Decision",
-          "url": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
-          "publishedAt": "2026-12-08T20:09:00.000Z",
-          "teaser": "The dollar treaded water as investors awaited the Federal Reserve’s next interest-rate decision.",
+          "id": "2246ed47ab2e",
+          "title": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+          "publishedAt": "2026-12-09T20:26:00.000Z",
+          "teaser": "Stocks slipped as investors turned their attention to what the Federal Reserve will do after today’s rate hike as the central bank continues its fight against persistent inflation.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "33e56ee2237b",
-          "title": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities",
-          "url": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-08T19:27:00.000Z",
-          "teaser": "Amazon continues to invest in its grocery business, expanding its same-day delivery capabilities to more than 3,000 cities and towns across the U.S. to better compete with rival Walmart.",
+          "id": "5aa19940533e",
+          "title": "Apollo Elevates John Zito in CEO Succession Plan",
+          "url": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
+          "publishedAt": "2026-12-09T16:54:00.000Z",
+          "teaser": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "16acb93b287e",
-          "title": "Opinion | Buffett and Huang: The Best and Worst of American Business",
-          "url": "https://www.wsj.com/opinion/the-best-and-worst-of-american-business-6d545b71?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-08T16:58:00.000Z",
-          "teaser": "Contrast the Berkshire Hathaway CEO’s humility with the Nvidia chief’s reckless arrogance.",
+          "id": "42387734d489",
+          "title": "Opinion | Closing the Racial Gap in Accredited Investing",
+          "url": "https://www.wsj.com/opinion/closing-the-racial-gap-in-accredited-investing-37a159b3?mod=rss_markets_main",
+          "publishedAt": "2026-12-09T15:40:00.000Z",
+          "teaser": "Replacing wealth thresholds with a knowledge exam makes sense, but only if it doesn’t erect another barrier.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "5579db43a5d5",
+          "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+          "url": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-09T14:49:00.000Z",
+          "teaser": "Clearlake has agreed to buy Troon Golf from fellow private-equity firms TPG and Leonard Green.",
           "firms": [
-            "Berkshire"
+            "TPG"
           ],
-          "section": "markets"
+          "section": "private-equity"
         },
         {
-          "id": "c3cdbd57fb0f",
-          "title": "Nvidia Shares Rise as Investors Embrace Extended Trading",
-          "url": "https://www.wsj.com/finance/stocks/nvidia-shares-rise-as-investors-embrace-extended-trading-0f1b14fc?mod=rss_markets_main",
-          "publishedAt": "2026-12-08T13:39:00.000Z",
-          "teaser": "The stock climbed, retracing some of the last session’s losses amid heightened volumes as investors took advantage of new extended trading hours.",
+          "id": "a54ae119c5ab",
+          "title": "AI Has Put Tech on the Defensive",
+          "url": "https://www.wsj.com/cmo-today/ai-has-put-tech-on-the-defensive-dec1b766?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-09T14:45:00.000Z",
+          "teaser": "Plus, Campbell’s brand investments and social push are starting to pay off.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "84760be57a6e",
-          "title": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
-          "url": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4?mod=rss_markets_main",
-          "publishedAt": "2026-12-08T13:00:00.000Z",
-          "teaser": "Information about an offshore tax-dodging scheme used by a wealthy individual aided an investigation that yielded more than $1 billion in federal revenue.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "27499e9c657d",
-          "title": "Fed Chairman Warsh’s Strategy of Saying Less",
-          "url": "https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2?mod=rss_markets_main",
-          "publishedAt": "2026-12-08T11:26:00.000Z",
-          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "39c58be69fd3",
-          "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
-          "url": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
-          "publishedAt": "2026-12-08T10:30:00.000Z",
-          "teaser": "The investor loved brands, but today’s American consumer loves them less.",
+          "id": "e39d2e137eda",
+          "title": "Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay",
+          "url": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-09T14:17:00.000Z",
+          "teaser": "Apollo Global Management announced leadership appointments, five-year executive contract extensions and a compensation overhaul as the alternative asset manager prepares for its next phase of growth under Chief Executive Marc Rowan.",
           "firms": [
-            "Berkshire"
+            "Apollo"
           ],
+          "section": "private-markets"
+        },
+        {
+          "id": "3f11cc6ab167",
+          "title": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
+          "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-09T11:02:00.000Z",
+          "teaser": "Plus, Wall Street searches for allies in the changing mix of the Democratic Party, and lobbyists discover a secret weapon: Susie Wiles’s daughters.",
+          "firms": [],
           "section": "markets"
         }
       ]
@@ -86,74 +86,74 @@
       "id": "ft",
       "items": [
         {
-          "id": "b20c228ccc00",
-          "title": "Market Huangst",
-          "url": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-08T21:00:00.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "a97a55cb00b6",
-          "title": "US announces final rules opening up retirement funds to private equity",
-          "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-08T16:26:39.000Z",
+          "id": "d60ef6ffbd18",
+          "title": "PKF accounting firms in US and UK in advanced talks to merge",
+          "url": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-09T23:41:30.000Z",
           "teaser": "",
           "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "9f47e2b915d7",
-          "title": "Oracle bonds are too big to flail",
-          "url": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
-          "publishedAt": "2026-12-08T13:00:03.000Z",
+          "id": "7e849a90f532",
+          "title": "Hargreaves Lansdown client data obtained in cyber attack",
+          "url": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-09T18:29:35.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "bd8852981a0e",
-          "title": "Gold, the anti-robot trade?",
-          "url": "https://www.ft.com/content/6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-08T06:30:06.000Z",
+          "id": "f53e15ede825",
+          "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+          "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-09T17:39:41.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "a5c2dcc2f40c",
-          "title": "Caribbean island ‘ignored’ critical report on law enabling libertarian enclave",
-          "url": "https://www.ft.com/content/001e823a-d7a9-4aa7-a57a-1a04679fb9f9?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-08T05:00:29.000Z",
+          "id": "26d5932a4099",
+          "title": "US stocks waver ahead of Fed decision",
+          "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-09T17:22:42.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "b31f573aafea",
-          "title": "Cinven explores stake sale to bolster planned fundraising",
-          "url": "https://www.ft.com/content/115887a4-a1e3-4c51-85ec-00bd0d1b150a?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-08T05:00:29.000Z",
+          "id": "b3dc2b797e5c",
+          "title": "Cinven tries a high-stakes way to beat the private equity cash drought",
+          "url": "https://www.ft.com/content/2268b715-b715-41a8-9d78-bce3e77811af?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-09T13:19:41.000Z",
           "teaser": "",
           "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "65169039000b",
-          "title": "South Korea holds opportunities beyond the chipmakers",
-          "url": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-08T05:00:28.000Z",
+          "id": "74b27bb645db",
+          "title": "Melrose in talks over £8.8bn private equity takeover",
+          "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-09T12:45:53.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "dd673ee0f78e",
+          "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
+          "url": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-09T10:14:24.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "fb78d12ddafb",
-          "title": "Investment-grade inflation",
-          "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-08T05:00:08.000Z",
-          "teaser": "Top credit ratings are opening the way for complex deals to fund the AI boom.",
+          "id": "f16e835854d6",
+          "title": "The shrinking UK stock market is doing its job",
+          "url": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
+          "publishedAt": "2026-12-09T05:00:13.000Z",
+          "teaser": "Do we really need further regulatory changes that might be more profitable for market participants than end-investors?",
           "firms": [],
           "section": "markets"
         }
@@ -163,56 +163,65 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "55d7795bda24",
-          "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback",
-          "publishedAt": "2026-12-08T21:26:06.000Z",
-          "teaser": "Five Democratic state leaders want to delay Anthropic PBC’s inclusion in major stock indexes, citing the volatility following SpaceX’s debut as a warning of the risks mega-cap IPOs could pose to retirement savings and public employees’ investments.",
+          "id": "030167008501",
+          "title": "Fidelity Fund Hunts Bargains in China, Indonesia to Beat Peers",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/fidelity-fund-hunts-bargains-in-china-indonesia-to-beat-peers",
+          "publishedAt": "2026-12-10T00:24:28.000Z",
+          "teaser": "A top-performing fund manager at Fidelity International Ltd. is a big fan of China and Indonesia, taking a minority view that bets on trend-bucking businesses and good bargains in two of the world’s weakest markets.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "6ad374199bdf",
-          "title": "Russell Wins Alternatives Mandate From Japan’s Tohoku University",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/russell-wins-alternatives-mandate-from-japan-s-tohoku-university",
-          "publishedAt": "2026-12-08T21:00:00.000Z",
-          "teaser": "Russell Investments Group Ltd. has won a mandate worth tens of billions of yen to manage alternative assets for Tohoku University, as the US firm seeks to tap growing demand from Japanese academic institutions diversifying their portfolios.",
+          "id": "f42312ac5e8b",
+          "title": "Mark Walter’s Delaware Life Downgraded by Fitch Amid DOJ Probe",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe",
+          "publishedAt": "2026-12-10T00:03:59.000Z",
+          "teaser": "Fitch Ratings cut financial-strength and credit ratings for Mark Walter’s biggest insurer, expressing concern about its ability to swiftly unwind lending to the billionaire’s other business interests and shore up internal oversight.",
           "firms": [],
           "section": "private-markets"
         },
         {
-          "id": "4086ef7e46b4",
-          "title": "Wells Fargo Investment Institute Sees Earnings Driving 2027 Stock Market Gains",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-          "publishedAt": "2026-12-08T20:47:42.000Z",
-          "teaser": "Earnings growth will be the key driver of further equity market gains in 2027, according to Wells Fargo Investment Institute.",
+          "id": "d6b644eca863",
+          "title": "Malaysia Bonds Become Fund Favorite on Low Volatility, Growth",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
+          "publishedAt": "2026-12-10T00:00:00.000Z",
+          "teaser": "Malaysian government bonds are drawing investor interest because of their low volatility, relatively attractive yields and the country’s improving economic fundamentals, money managers say.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "0c6bc948ffa4",
-          "title": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-private-credit-flows-sink-65-as-sector-loses-luster",
-          "publishedAt": "2026-12-08T20:30:01.000Z",
-          "teaser": "Australia’s private credit industry is on track for the smallest annual inflow since 2020, a sign the once-hot sector is losing its luster after a series of mishaps.",
+          "id": "14c8af3fd5d2",
+          "title": "Pictet Wealth Bullish on Japan Bonds for First Time in a Decade",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/pictet-wealth-bullish-on-japan-bonds-for-first-time-in-a-decade",
+          "publishedAt": "2026-12-09T23:46:58.000Z",
+          "teaser": "Pictet Wealth Management has turned overweight on Japanese government bonds for the first time in at least a decade, betting that interest-rate hikes and authorities’ determination to defend the yen will bolster returns.",
           "firms": [],
-          "section": "private-markets"
+          "section": "family-offices"
         },
         {
-          "id": "cdd0c26d9aae",
-          "title": "US Stocks Gain as Investors Await Nvidia Filing, Fed Decision",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
-          "publishedAt": "2026-12-08T12:57:29.000Z",
-          "teaser": "US stocks gained on Tuesday as traders await Nvidia Corp.’s delayed quarterly financing statement filing and Wednesday’s Federal Reserve meeting.",
+          "id": "6c175f1ac1df",
+          "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+          "publishedAt": "2026-12-09T23:33:11.000Z",
+          "teaser": "Gold held a gain, supported by a retreat in Treasury yields, as investors weighed the Federal Reserve’s signals for more interest-rate hikes against less hawkish comments by its chairman.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "35f595672609",
-          "title": "Gold Wavers as Focus Turns to Federal Reserve’s Path for Rates",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-          "publishedAt": "2026-12-07T23:30:12.000Z",
-          "teaser": "Gold fluctuated as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
+          "id": "7d184232a1ba",
+          "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears",
+          "publishedAt": "2026-12-09T23:00:00.000Z",
+          "teaser": "China’s worst bout of credit stress in years has investors bracing for more spillover effects as doubts grow about the ability and willingness of local governments to rescue ailing state-backed firms.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "d09885396a26",
+          "title": "JBS, National Beef Probed as US Aims at Foreign Meatpackers",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
+          "publishedAt": "2026-12-09T20:59:55.000Z",
+          "teaser": "The US Department of Agriculture is investigating Brazilian-owned meatpackers JBS NV and National Beef Inc. in the Trump administration’s latest move targeting the industry for high beef prices.",
           "firms": [],
           "section": "markets"
         }
@@ -222,10 +231,10 @@
       "id": "economist",
       "items": [
         {
-          "id": "6e898c558203",
-          "title": "Lessons for boards from Nvidia and Berkshire Hathaway",
-          "url": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
-          "publishedAt": "2026-12-03T13:57:54.000Z",
+          "id": "007882815edf",
+          "title": "America needs more Buffett, less bitcoin",
+          "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+          "publishedAt": "2026-12-09T21:21:12.000Z",
           "teaser": "",
           "firms": [
             "Berkshire"
@@ -233,10 +242,10 @@
           "section": "markets"
         },
         {
-          "id": "a5cfb241d033",
-          "title": "Unpacking Warren Buffett’s remarkable record",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-          "publishedAt": "2026-12-02T22:49:25.000Z",
+          "id": "6e898c558203",
+          "title": "Lessons for boards from Nvidia and Berkshire Hathaway",
+          "url": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
+          "publishedAt": "2026-12-03T13:57:54.000Z",
           "teaser": "",
           "firms": [
             "Berkshire"
