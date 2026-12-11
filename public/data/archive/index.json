@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-10T00:50:55.838Z",
+  "updatedAt": "2026-12-11T03:20:57.316Z",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "edition": 78,
+      "headline": "Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital",
+      "items": 27
+    },
     {
       "date": "2026-12-09",
       "edition": 77,
