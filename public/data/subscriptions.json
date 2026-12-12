@@ -1,82 +1,80 @@
 {
-  "generatedAt": "2026-12-11T03:20:57.316Z",
+  "generatedAt": "2026-12-12T03:17:37.070Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "225622d6d0d5",
-          "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
-          "url": "https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main",
-          "publishedAt": "2026-12-11T02:33:00.000Z",
-          "teaser": "Investors trimmed technology holdings amid anxieties over AI financing, compounded by ongoing scrutiny surrounding Nvidia.",
+          "id": "8a5207386f7d",
+          "title": "Vail Is Hurtling Toward a Make-or-Break Winter",
+          "url": "https://www.wsj.com/business/vail-ski-activist-investor-oasis-5cf189cc?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-12T01:00:00.000Z",
+          "teaser": "",
           "firms": [],
-          "section": "markets"
+          "section": "hedge-funds"
         },
         {
-          "id": "64ba925ed8ca",
-          "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-          "url": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
-          "publishedAt": "2026-12-11T00:03:00.000Z",
-          "teaser": "The company could seek a valuation of around $15 billion or more.",
+          "id": "f0536497c67d",
+          "title": "Opinion | The Permitting Law Upgrades Older Resources",
+          "url": "https://www.wsj.com/opinion/the-permitting-law-upgrades-older-resources-7447506a?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-11T22:36:00.000Z",
+          "teaser": "It streamlines approvals for updates to existing infrastructure.",
           "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "9036c6ca851b",
-          "title": "Live Nation Rival AEG Hires Bankers to Explore IPO",
-          "url": "https://www.wsj.com/business/live-nation-rival-aeg-hires-bankers-to-explore-ipo-88e588b5?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-10T22:57:00.000Z",
-          "teaser": "The owner of MLS’s Los Angeles Galaxy soccer team could seek a valuation of around $20 billion, according to people familiar with the matter.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "ca3832e249f3",
-          "title": "Ciena Raises Outlook as AI-Networking Demand Outpaces Supply",
-          "url": "https://www.wsj.com/business/ciena-raises-outlook-as-ai-networking-demand-outpaces-supply-d82a8105?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-10T17:44:00.000Z",
-          "teaser": "The company now expects revenue of $8.4 billion to $8.8 billion in fiscal 2027 as it continues to benefit from accelerating demand for network infrastructure.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "1c1acc398aa0",
-          "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
-          "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
-          "publishedAt": "2026-12-10T17:38:00.000Z",
-          "teaser": "Three Democratic-appointed governors questioned the rule, which will allow America’s banks to hold billions of dollars less in capital to protect against economic downturns.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "7ede773853be",
-          "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
-          "url": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
-          "publishedAt": "2026-12-10T16:25:00.000Z",
-          "teaser": "Treasury yields fell, but the two-year tenor slipped more slowly than the 10-year.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "bfaf7953b3d4",
-          "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
-          "url": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
-          "publishedAt": "2026-12-10T15:29:00.000Z",
-          "teaser": "Designed by the firm of British architect Norman Foster, the tower is set to be the 2.0 version of the bank’s shiny new Manhattan headquarters.",
-          "firms": [
-            "J.P. Morgan"
-          ],
           "section": "private-markets"
         },
         {
-          "id": "13d0079ad7be",
-          "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
-          "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-10T06:20:00.000Z",
-          "teaser": "The U.K. company paused work on a massive West Virginia project and earlier called off a planned software startup acquisition.",
+          "id": "df723fee7182",
+          "title": "Opinion | Venezuela’s Oil Industry Is Back in Business",
+          "url": "https://www.wsj.com/opinion/venezuelas-oil-industry-is-back-in-business-d07b939e?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-11T22:28:00.000Z",
+          "teaser": "Under a new partnership with the U.S., exports are up as foreign investment pours into the country.",
           "firms": [],
-          "section": "private-equity"
+          "section": "markets"
+        },
+        {
+          "id": "4577fada04b7",
+          "title": "Treasury Yields Bounce Back Up as Stocks Recover",
+          "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+          "publishedAt": "2026-12-11T21:40:00.000Z",
+          "teaser": "Long-dated U.S. Treasury yields whipsawed as investors tentatively returned to risk assets.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "438cc2b3acee",
+          "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
+          "url": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "teaser": "Investment scams often rely on the trust salespeople build up with their neighbors.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "bc76aa4bdbbc",
+          "title": "IBM Offers Investors a Business Case for Quantum Computing",
+          "url": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-11T12:00:00.000Z",
+          "teaser": "Company expects at least $30 billion in annual revenue potential within a decade.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "15a2e219ca73",
+          "title": "The CEO Is a Total Dork. That’s Good.",
+          "url": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
+          "publishedAt": "2026-12-11T11:35:00.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "21c818eace52",
+          "title": "Alarm Bells are Ringing in the AI Ecosystem",
+          "url": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main",
+          "publishedAt": "2026-12-11T11:33:00.000Z",
+          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+          "firms": [],
+          "section": "markets"
         }
       ]
     },
@@ -84,55 +82,55 @@
       "id": "ft",
       "items": [
         {
-          "id": "c93c85f84b67",
-          "title": "Nscale board considers selling off flagship West Virginia site",
-          "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-11T00:11:40.000Z",
+          "id": "8fccb3dd722a",
+          "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
+          "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-11T18:46:49.000Z",
           "teaser": "",
           "firms": [],
-          "section": "private-markets"
+          "section": "markets"
+        },
+        {
+          "id": "dc26d6db463a",
+          "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+          "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-11T18:20:58.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "329884bf4a17",
+          "title": "UK accounting regulator probes BDO’s audit of Man City",
+          "url": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-11T15:38:34.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "ef52887429dd",
+          "title": "‘High-value’ Hargreaves Lansdown customers at risk of scams",
+          "url": "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-11T15:31:30.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "48db8d27b236",
+          "title": "What are your top investment tips for 2027?",
+          "url": "https://www.ft.com/content/bb7b1eab-27f8-4f97-b85d-53c0226f832e?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-11T12:00:02.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
         },
         {
           "id": "2177a88d63ba",
           "title": "Wall Street banks given $60bn capital boost by final Basel rules",
           "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
           "publishedAt": "2026-12-10T15:24:23.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "7042793af50b",
-          "title": "The London raider facing barbarians at its gate",
-          "url": "https://www.ft.com/content/88b6732c-942b-4ba9-8015-70a6141ed398?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-10T05:00:21.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "d60ef6ffbd18",
-          "title": "PKF accounting firms in US and UK in advanced talks to merge",
-          "url": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-09T23:41:30.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "7e849a90f532",
-          "title": "Hargreaves Lansdown client data obtained in cyber attack",
-          "url": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-09T18:29:35.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "26d5932a4099",
-          "title": "US stocks waver ahead of Fed decision",
-          "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-09T17:22:42.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
@@ -143,60 +141,31 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "ef903606557b",
-          "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
-          "publishedAt": "2026-12-11T02:54:55.000Z",
-          "teaser": "Asian stocks tumbled, led by technology-heavy markets in Taiwan and South Korea, on investor concerns over chip controls and financing for the artificial-intelligence buildout.",
+          "id": "edbdf4686532",
+          "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
+          "publishedAt": "2026-12-12T01:21:50.000Z",
+          "teaser": "The International Monetary Fund approved the release of $1.2 billion in loans to Pakistan, bolstering the South Asian nation’s finances as it grapples with the economic fallout from the Middle East conflict.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "c51858546cdc",
-          "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally",
-          "publishedAt": "2026-12-11T02:30:52.000Z",
-          "teaser": "Gold ETFs drew inflows of 90.76 billion rupees, the highest in 10 months.",
+          "id": "d537958bc8b8",
+          "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
+          "publishedAt": "2026-12-11T23:36:40.000Z",
+          "teaser": "Buyers of a commercial mortgage backed security tied to New York’s largest mall suffered a 100% loss on their investment, marking an unprecedented blow for the asset class.",
+          "firms": [],
+          "section": "real-estate"
+        },
+        {
+          "id": "bde747420ed5",
+          "title": "Diameter, Redwood Among Quick Winners of Legoland Trade",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
+          "publishedAt": "2026-12-11T20:57:33.000Z",
+          "teaser": "Distressed-debt investors who bet on Merlin Entertainments just a few months ago are already reaping a sizable windfall.",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "85b4dcddeba3",
-          "title": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund",
-          "publishedAt": "2026-12-11T02:11:32.000Z",
-          "teaser": "Texas bought nearly $500 million in gold bars using money from its rainy day fund, the reserve it can draw on to cover budget shortfalls.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "a39783351190",
-          "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
-          "publishedAt": "2026-12-11T00:58:57.000Z",
-          "teaser": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
-          "firms": [
-            "Goldman Sachs"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "f1c45ae54140",
-          "title": "Tokyo Woman’s University Targets 50% in Alternative Assets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-11/tokyo-woman-s-university-targets-50-in-alternative-assets",
-          "publishedAt": "2026-12-11T00:00:00.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "f42fe17a0c4e",
-          "title": "Abu Dhabi Fund Set for Windfall on IPO of Huawei’s $12 Billion AI Server Spinoff",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff",
-          "publishedAt": "2026-12-10T10:54:27.000Z",
-          "teaser": "An Abu Dhabi private equity firm is in line for a windfall from the listing of a Huawei Technologies Co. spinoff, the latest example of an Emirati investor racking up gains from bets on Chinese technology companies.",
-          "firms": [],
-          "section": "private-equity"
         }
       ]
     },
