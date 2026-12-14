@@ -1,0 +1,1211 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T01:49:54.825Z",
+  "engine": "rules-v5",
+  "edition": 81,
+  "brief": {
+    "headline": "Chiron to Sell 179 Medical Office Properties to TPG for $1.2B",
+    "bullets": [
+      "Real Estate: Bethesda, Md.-based Chiron Real Estate has agreed to sell 179 medical office properties and two mezzanine loans to a TPG Real Estate-led entity for up to $1.2 billion as it shifts its investment strategy to senior housing.",
+      "Exits & Secondaries: This week brought the clearest signal yet that private markets are moving into retirement and wealth portfolios, and, within days.",
+      "Fed & Rates: Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation?",
+      "Investor Outlook: Barry speaks with Gary Gensler, Professor of the Practice of Global Economics and Management & Finance at MIT, and former Chair of the Securities and Exchange Commission.",
+      "Exits & Secondaries: Investment giant Apollo Global Management paid $74 million for a warehouse near the western edge of Broward County, Fla., property records show."
+    ],
+    "marketRead": "Bottom line: signals are mixed, with some markets calm and others showing strain, so expect selective risk-taking. The S&P 500 stands at 7,066.17 (up 0.3% on the prior reading) and the VIX is 26.2, an elevated reading that signals nervous markets. The effective fed funds rate is 4.14%, the 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). High-yield credit spreads are 3.76%, near long-run norms (up 11 bps on the prior reading).",
+    "themes": [
+      {
+        "id": "rates",
+        "label": "Fed & Rates",
+        "count": 3
+      },
+      {
+        "id": "markets",
+        "label": "Market Moves",
+        "count": 3
+      },
+      {
+        "id": "real-estate",
+        "label": "Real Estate",
+        "count": 3
+      },
+      {
+        "id": "exits",
+        "label": "Exits & Secondaries",
+        "count": 2
+      },
+      {
+        "id": "voices",
+        "label": "Investor Outlook",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "label": "Earnings & AUM",
+        "count": 1
+      }
+    ]
+  },
+  "market": [
+    {
+      "id": "SP500",
+      "label": "S&P 500",
+      "unit": "index",
+      "value": 7066.17,
+      "previous": 7046.57,
+      "asOf": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "value": 7619.38
+        },
+        {
+          "date": "2026-11-12",
+          "value": 7592.4
+        },
+        {
+          "date": "2026-11-13",
+          "value": 7561.67
+        },
+        {
+          "date": "2026-11-16",
+          "value": 7416.59
+        },
+        {
+          "date": "2026-11-17",
+          "value": 7340.53
+        },
+        {
+          "date": "2026-11-18",
+          "value": 7323.63
+        },
+        {
+          "date": "2026-11-19",
+          "value": 7175.83
+        },
+        {
+          "date": "2026-11-20",
+          "value": 6910.39
+        },
+        {
+          "date": "2026-11-23",
+          "value": 7237.17
+        },
+        {
+          "date": "2026-11-24",
+          "value": 7201.09
+        },
+        {
+          "date": "2026-11-25",
+          "value": 7182.78
+        },
+        {
+          "date": "2026-11-27",
+          "value": 7297.49
+        },
+        {
+          "date": "2026-11-30",
+          "value": 7344.73
+        },
+        {
+          "date": "2026-12-01",
+          "value": 7404.2
+        },
+        {
+          "date": "2026-12-02",
+          "value": 7401.26
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7405.98
+        },
+        {
+          "date": "2026-12-04",
+          "value": 7297.07
+        },
+        {
+          "date": "2026-12-07",
+          "value": 7222.54
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7257.08
+        },
+        {
+          "date": "2026-12-09",
+          "value": 7258.07
+        },
+        {
+          "date": "2026-12-10",
+          "value": 7046.57
+        },
+        {
+          "date": "2026-12-11",
+          "value": 7066.17
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "id": "DGS10",
+      "label": "10-Yr Treasury",
+      "unit": "percent",
+      "value": 4.93,
+      "previous": 4.92,
+      "asOf": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-11-09",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.98
+        },
+        {
+          "date": "2026-11-12",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-13",
+          "value": 5.15
+        },
+        {
+          "date": "2026-11-16",
+          "value": 5.12
+        },
+        {
+          "date": "2026-11-17",
+          "value": 5.1
+        },
+        {
+          "date": "2026-11-18",
+          "value": 5.07
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.04
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.92
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.91
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.92
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.93
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "id": "DGS2",
+      "label": "2-Yr Treasury",
+      "unit": "percent",
+      "value": 4.78,
+      "previous": 4.78,
+      "asOf": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-11-09",
+          "value": 4.56
+        },
+        {
+          "date": "2026-11-10",
+          "value": 4.73
+        },
+        {
+          "date": "2026-11-12",
+          "value": 4.86
+        },
+        {
+          "date": "2026-11-13",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-16",
+          "value": 4.83
+        },
+        {
+          "date": "2026-11-17",
+          "value": 4.8
+        },
+        {
+          "date": "2026-11-18",
+          "value": 4.8
+        },
+        {
+          "date": "2026-11-19",
+          "value": 4.76
+        },
+        {
+          "date": "2026-11-20",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-23",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-24",
+          "value": 4.63
+        },
+        {
+          "date": "2026-11-25",
+          "value": 4.61
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.69
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.74
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.84
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 4.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.79
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.78
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.78
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+      "id": "T10Y2Y",
+      "label": "10Y–2Y Curve",
+      "unit": "percent",
+      "value": 0.14,
+      "previous": 0.15,
+      "asOf": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-11-10",
+          "value": 0.25
+        },
+        {
+          "date": "2026-11-12",
+          "value": 0.24
+        },
+        {
+          "date": "2026-11-13",
+          "value": 0.27
+        },
+        {
+          "date": "2026-11-16",
+          "value": 0.29
+        },
+        {
+          "date": "2026-11-17",
+          "value": 0.3
+        },
+        {
+          "date": "2026-11-18",
+          "value": 0.27
+        },
+        {
+          "date": "2026-11-19",
+          "value": 0.28
+        },
+        {
+          "date": "2026-11-20",
+          "value": 0.29
+        },
+        {
+          "date": "2026-11-23",
+          "value": 0.29
+        },
+        {
+          "date": "2026-11-24",
+          "value": 0.28
+        },
+        {
+          "date": "2026-11-25",
+          "value": 0.24
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0.25
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.19
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.22
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.18
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.14
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.15
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0.14
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    {
+      "id": "VIXCLS",
+      "label": "VIX",
+      "unit": "index",
+      "value": 26.23,
+      "previous": 20.73,
+      "asOf": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "value": 17.49
+        },
+        {
+          "date": "2026-11-12",
+          "value": 18.7
+        },
+        {
+          "date": "2026-11-13",
+          "value": 19.3
+        },
+        {
+          "date": "2026-11-16",
+          "value": 22.91
+        },
+        {
+          "date": "2026-11-17",
+          "value": 25.46
+        },
+        {
+          "date": "2026-11-18",
+          "value": 24.56
+        },
+        {
+          "date": "2026-11-19",
+          "value": 28.44
+        },
+        {
+          "date": "2026-11-20",
+          "value": 35.89
+        },
+        {
+          "date": "2026-11-23",
+          "value": 26.62
+        },
+        {
+          "date": "2026-11-24",
+          "value": 26.36
+        },
+        {
+          "date": "2026-11-25",
+          "value": 28.29
+        },
+        {
+          "date": "2026-11-26",
+          "value": 26.8
+        },
+        {
+          "date": "2026-11-27",
+          "value": 23.76
+        },
+        {
+          "date": "2026-11-30",
+          "value": 21.85
+        },
+        {
+          "date": "2026-12-01",
+          "value": 19.08
+        },
+        {
+          "date": "2026-12-02",
+          "value": 18.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23.26
+        },
+        {
+          "date": "2026-12-08",
+          "value": 21.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 20.73
+        },
+        {
+          "date": "2026-12-10",
+          "value": 26.23
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
+    },
+    {
+      "id": "BAMLH0A0HYM2",
+      "label": "High-Yield Spread",
+      "unit": "percent",
+      "value": 3.76,
+      "previous": 3.65,
+      "asOf": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "value": 3.3
+        },
+        {
+          "date": "2026-11-12",
+          "value": 3.2
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.23
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.34
+        },
+        {
+          "date": "2026-11-17",
+          "value": 3.43
+        },
+        {
+          "date": "2026-11-18",
+          "value": 3.47
+        },
+        {
+          "date": "2026-11-19",
+          "value": 3.52
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.76
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.63
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.72
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.77
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.77
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.68
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.6
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.51
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.48
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.48
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.63
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.6
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.65
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.76
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    },
+    {
+      "id": "DFF",
+      "label": "Fed Funds Rate",
+      "unit": "percent",
+      "value": 4.14,
+      "previous": 3.89,
+      "asOf": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-21",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-22",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-28",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-29",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-05",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-06",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.14
+        }
+      ],
+      "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
+    }
+  ],
+  "topStoryIds": [
+    "cc556a88ec8f",
+    "2da14dea44f0",
+    "82db8ab05a08"
+  ],
+  "items": [
+    {
+      "id": "82db8ab05a08",
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-13T15:56:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "rates",
+        "label": "Fed & Rates"
+      },
+      "importance": 2,
+      "takeaway": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation?",
+      "whyItMatters": "Moves in rates feed straight into borrowing costs for deals, bond prices and property values, so they change the hurdle every investment has to clear.",
+      "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Basis point",
+        "explanation": "One hundredth of a percentage point (0.01%). A rate rising from 4.00% to 4.25% has risen 25 basis points."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "e22dce029719",
+      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "earnings",
+        "label": "Earnings & AUM"
+      },
+      "importance": 2,
+      "takeaway": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+      "whyItMatters": "Micron's results reset expectations for AI, and a big surprise either way changes how investors value similar public and private companies.",
+      "marketContext": "The S&P 500 stands at 7,066.17 (up 0.3% on the prior reading) and the VIX is 26.2, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Assets under management (AUM)",
+        "explanation": "The total market value of money a firm invests on behalf of clients. It is the main yardstick of an asset manager's size."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "4e060b779163",
+      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-13T14:00:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 2,
+      "takeaway": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+      "whyItMatters": "Moves in rates feed straight into borrowing costs for deals, bond prices and property values, so they change the hurdle every investment has to clear.",
+      "marketContext": "The VIX is 26.2, an elevated reading that signals nervous markets and high-yield credit spreads are 3.76%, near long-run norms (up 11 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "374c5711b2c6",
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-12T19:50:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "rates",
+        "label": "Fed & Rates"
+      },
+      "importance": 2,
+      "takeaway": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "whyItMatters": "Moves in rates feed straight into borrowing costs for deals, bond prices and property values, so they change the hurdle every investment has to clear.",
+      "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Fed funds rate",
+        "explanation": "The short-term interest rate set by the Federal Reserve. It drives borrowing costs across the economy, including floating-rate private loans."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "e36a31452b56",
+      "title": "The Fed has suddenly started talking tough on inflation. And here’s why.",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a969390b-1844-4ac9-a703-3bd818cfcfde&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-13T15:58:38.000Z",
+      "source": {
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "rates",
+        "label": "Fed & Rates"
+      },
+      "importance": 2,
+      "takeaway": "MarketWatch reports: The Fed has suddenly started talking tough on inflation. And here’s why.",
+      "whyItMatters": "Moves in rates feed straight into borrowing costs for deals, bond prices and property values, so they change the hurdle every investment has to clear.",
+      "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Basis point",
+        "explanation": "One hundredth of a percentage point (0.01%). A rate rising from 4.00% to 4.25% has risen 25 basis points."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "9d2a583fc04f",
+      "title": "The Iran war has cost the typical American family $2,337, says top economist",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9cc08a64-54de-4f22-8887-482c2f057515&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-13T15:35:35.000Z",
+      "source": {
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "macro",
+        "label": "Macro & Geopolitics"
+      },
+      "importance": 2,
+      "takeaway": "MarketWatch reports: The Iran war has cost the typical American family $2,337, says top economist.",
+      "whyItMatters": "This view is a useful benchmark from someone close to the market, but it is a forecast to weigh against your own, not a guarantee.",
+      "marketContext": "The VIX is 26.2, an elevated reading that signals nervous markets and high-yield credit spreads are 3.76%, near long-run norms (up 11 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Recession",
+        "explanation": "A broad, sustained decline in economic activity, commonly (though not officially) defined as two quarters of shrinking GDP."
+      },
+      "storyType": "quote",
+      "aiSummarized": false
+    },
+    {
+      "id": "22ae31694c85",
+      "title": "Indications that Fed interest-rate policy is already choking off economic growth",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=81cd7fc8-e714-4d91-a2d6-95f00de92919&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-13T15:23:37.000Z",
+      "source": {
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 2,
+      "takeaway": "MarketWatch reports: Indications that Fed interest-rate policy is already choking off economic growth.",
+      "whyItMatters": "Moves in rates feed straight into borrowing costs for deals, bond prices and property values, so they change the hurdle every investment has to clear.",
+      "marketContext": "The VIX is 26.2, an elevated reading that signals nervous markets and high-yield credit spreads are 3.76%, near long-run norms (up 11 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "61c56b24bdbd",
+      "title": "Government shutdown averted, but new budget battles loom in new year",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&mod=mw_rss_bulletins",
+      "publishedAt": "2026-12-12T14:59:17.000Z",
+      "source": {
+        "id": "marketwatch-bulletins",
+        "name": "MarketWatch — Bulletins",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 1,
+      "takeaway": "MarketWatch reports: Government shutdown averted, but new budget battles loom in new year.",
+      "whyItMatters": "Big market moves change portfolio weights and can prompt rebalancing across asset classes.",
+      "marketContext": "The VIX is 26.2, an elevated reading that signals nervous markets and high-yield credit spreads are 3.76%, near long-run norms (up 11 bps on the prior reading). Signals on risk appetite are mixed. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "142d286a2d17",
+      "title": "Huntington Issues Statement Regarding Recent Cybersecurity Reports",
+      "url": "https://www.prnewswire.com/news-releases/huntington-issues-statement-regarding-recent-cybersecurity-reports-302966173.html",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
+      },
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "private-markets",
+        "label": "Private Markets"
+      },
+      "importance": 2,
+      "takeaway": "COLUMBUS, Ohio, Dec. 13, 2026 /PRNewswire/ -- Huntington Bancshares Incorporated (Nasdaq: HBAN) issued a statement in response to recent reports about a cybersecurity incident: We are conducting an investigation with third-party experts into an incident.",
+      "whyItMatters": "Private markets now hold a large and growing share of global investment capital; shifts here affect pensions, endowments and family offices alike.",
+      "marketContext": "The 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and high-yield credit spreads are 3.76%, near long-run norms (up 11 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Limited partner (LP)",
+        "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "2da14dea44f0",
+      "title": "Private Markets Just Won the Retirement Channel. Who Funds the Exit When Redemptions Exceed the Gate?",
+      "url": "https://hedgeco.net/news/12/2026/private-markets-just-won-the-retirement-channel-who-funds-the-exit-when-redemptions-exceed-the-gate.html",
+      "publishedAt": "2026-12-13T12:54:11.000Z",
+      "source": {
+        "id": "hedgeco",
+        "name": "HedgeCo Networks",
+        "homepage": "https://www.hedgeco.net/news/",
+        "contentType": "news"
+      },
+      "section": "private-equity",
+      "firms": [],
+      "theme": {
+        "id": "exits",
+        "label": "Exits & Secondaries"
+      },
+      "importance": 2,
+      "takeaway": "This week brought the clearest signal yet that private markets are moving into retirement and wealth portfolios, and, within days.",
+      "whyItMatters": "These withdrawals show investors cooling on private markets, and if outflows continue they weigh on prices and on the managers' fee income.",
+      "marketContext": "The S&P 500 stands at 7,066.17 (up 0.3% on the prior reading) and the VIX is 26.2, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Continuation vehicle",
+        "explanation": "A new fund set up by a manager to keep holding its best assets longer, while giving existing investors the option to cash out."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "cc556a88ec8f",
+      "title": "Chiron to Sell 179 Medical Office Properties to TPG for $1.2B",
+      "url": "https://commercialobserver.com/2026/12/chiron-medical-office-tpg/",
+      "publishedAt": "2026-12-11T23:10:24.000Z",
+      "source": {
+        "id": "commercial-observer",
+        "name": "Commercial Observer",
+        "homepage": "https://commercialobserver.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "TPG"
+      ],
+      "theme": {
+        "id": "real-estate",
+        "label": "Real Estate"
+      },
+      "importance": 4,
+      "takeaway": "Bethesda, Md.-based Chiron Real Estate has agreed to sell 179 medical office properties and two mezzanine loans to a TPG Real Estate-led entity for up to $1.2 billion as it shifts its investment strategy to senior housing.",
+      "whyItMatters": "The $1.2bn deal for this medical office property is a fresh price point for medical office values, which owners, lenders and appraisers use to value similar buildings.",
+      "marketContext": "The 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "REIT",
+        "explanation": "Real estate investment trust, a company that owns income-producing property and must pay out most of its income to shareholders. Many trade on stock exchanges; non-traded REITs such as BREIT are sold to individuals and limit how much can be withdrawn."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "9cb422cdfc80",
+      "title": "Apollo Buys South Florida Distribution Center for $74M",
+      "url": "https://commercialobserver.com/2026/12/apollo-broward-florida-distribution-center-bridge-logistics-properties/",
+      "publishedAt": "2026-12-11T22:00:23.000Z",
+      "source": {
+        "id": "commercial-observer",
+        "name": "Commercial Observer",
+        "homepage": "https://commercialobserver.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [
+        "Apollo"
+      ],
+      "theme": {
+        "id": "exits",
+        "label": "Exits & Secondaries"
+      },
+      "importance": 3,
+      "takeaway": "Investment giant Apollo Global Management paid $74 million for a warehouse near the western edge of Broward County, Fla., property records show.",
+      "whyItMatters": "Apollo's $74m deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
+      "marketContext": "The S&P 500 stands at 7,066.17 (up 0.3% on the prior reading) and the VIX is 26.2, an elevated reading that signals nervous markets. Volatile public markets tend to shut the IPO window and delay exits. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Distributions (DPI)",
+        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "d945ff784d77",
+      "title": "Steelwave, Invesco Sell Anduril's 634K SF Costa Mesa HQ",
+      "url": "https://www.bisnow.com/news/los-angeles/office/steelwave-invesco-sell-634k-sf-costa-mesa-anduril-hq",
+      "publishedAt": "2026-12-11T23:26:31.000Z",
+      "source": {
+        "id": "bisnow",
+        "name": "Bisnow",
+        "homepage": "https://www.bisnow.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [],
+      "theme": {
+        "id": "real-estate",
+        "label": "Real Estate"
+      },
+      "importance": 2,
+      "takeaway": "SteelWave and Invesco have sold Anduril's 634K SF Costa Mesa headquarters, where the $61B defense company has 13 years left on its lease.",
+      "whyItMatters": "Real estate is highly sensitive to interest rates, so it is often the first place higher or lower borrowing costs show up in valuations.",
+      "marketContext": "The 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Cap rate",
+        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "50f0a93c3f72",
+      "title": "Jack in the Box Plans Orange County HQ Move, Sale of San Diego Office",
+      "url": "https://commercialobserver.com/2026/12/jack-in-the-box-plans-orange-county-hq-move-sale-of-san-diego-office/",
+      "publishedAt": "2026-12-11T22:33:18.000Z",
+      "source": {
+        "id": "commercial-observer",
+        "name": "Commercial Observer",
+        "homepage": "https://commercialobserver.com/",
+        "contentType": "news"
+      },
+      "section": "real-estate",
+      "firms": [],
+      "theme": {
+        "id": "real-estate",
+        "label": "Real Estate"
+      },
+      "importance": 2,
+      "takeaway": "Jack in the Box plans to shrink and relocate its corporate headquarters to Orange County, Calif., and sell its existing 70,000-square-foot office property in San Diego as part of a larger effort to reduce debt and restructure operations.",
+      "whyItMatters": "The sale gives a live read on what private assets are really worth, and every completed sale returns cash that investors can put into new funds.",
+      "marketContext": "The 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Cap rate",
+        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "7c2440adab27",
+      "title": "Former SEC Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
+      "url": "https://omny.fm/shows/masters-in-business/former-sec-chair-warns-of-ai-bubble-masters-in-business-with-gary-gensler",
+      "publishedAt": "2026-12-11T22:54:01.000Z",
+      "source": {
+        "id": "masters-in-business",
+        "name": "Masters in Business (Bloomberg podcast)",
+        "homepage": "https://www.bloomberg.com/podcasts/series/masters-in-business",
+        "contentType": "podcast"
+      },
+      "section": "voices",
+      "firms": [
+        "Goldman Sachs"
+      ],
+      "theme": {
+        "id": "voices",
+        "label": "Investor Outlook"
+      },
+      "importance": 3,
+      "takeaway": "Barry speaks with Gary Gensler, Professor of the Practice of Global Economics and Management & Finance at MIT, and former Chair of the Securities and Exchange Commission.",
+      "whyItMatters": "Gary Gensler's take on AI comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
+      "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Market cycle",
+        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
+      },
+      "storyType": "podcast",
+      "aiSummarized": false
+    },
+    {
+      "id": "c801ffde0c45",
+      "title": "How Expropriation Is Creating a New Age of State Capitalism",
+      "url": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "source": {
+        "id": "odd-lots",
+        "name": "Odd Lots (Bloomberg podcast)",
+        "homepage": "https://www.bloomberg.com/oddlots",
+        "contentType": "podcast"
+      },
+      "section": "voices",
+      "firms": [],
+      "theme": {
+        "id": "voices",
+        "label": "Investor Outlook"
+      },
+      "importance": 2,
+      "takeaway": "Recently, the Dutch government seized Nexperia, wresting it away from its Chinese owners, citing the need to safeguard “crucial technological knowledge and capabilities.",
+      "whyItMatters": "This take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
+      "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 4.93% (up 1 bp on the prior reading) and the 10Y–2Y yield curve is +0.14 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 11.)",
+      "beginnerNote": {
+        "term": "Market cycle",
+        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
+      },
+      "storyType": "podcast",
+      "aiSummarized": false
+    }
+  ],
+  "stats": {
+    "sourcesChecked": 52,
+    "sourcesOk": 34,
+    "candidates": 34,
+    "selected": 16
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:58:10.374Z",
+  "generatedAt": "2026-12-14T01:49:54.825Z",
   "publishers": [
     {
       "id": "wsj",
@@ -9,7 +9,7 @@
           "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
           "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
           "publishedAt": "2026-12-13T01:00:00.000Z",
-          "teaser": "Big fund managers are helping defend bitcoin from the threat of AI, but the firms’ priorities might not always align with crypto developers.",
+          "teaser": "Big fund managers are helping defend bitcoin from the threat of artificial intelligence, but the firms’ priorities might not always align with crypto developers.",
           "firms": [],
           "section": "markets"
         },
@@ -18,7 +18,7 @@
           "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
           "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
           "publishedAt": "2026-12-13T00:00:00.000Z",
-          "teaser": "As the AI trade unravels, investors are piling into old-economy stalwarts.",
+          "teaser": "As the artificial-intelligence trade unravels, investors are piling into old-economy stalwarts.",
           "firms": [],
           "section": "markets"
         },
@@ -48,39 +48,21 @@
           "teaser": "",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "8a5207386f7d",
-          "title": "Vail Is Hurtling Toward a Make-or-Break Winter",
-          "url": "https://www.wsj.com/business/vail-ski-activist-investor-oasis-5cf189cc?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-12T01:00:00.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "hedge-funds"
-        },
-        {
-          "id": "f0536497c67d",
-          "title": "Opinion | The Permitting Law Upgrades Older Resources",
-          "url": "https://www.wsj.com/opinion/the-permitting-law-upgrades-older-resources-7447506a?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-11T22:36:00.000Z",
-          "teaser": "It streamlines approvals for updates to existing infrastructure.",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "df723fee7182",
-          "title": "Opinion | Venezuela’s Oil Industry Is Back in Business",
-          "url": "https://www.wsj.com/opinion/venezuelas-oil-industry-is-back-in-business-d07b939e?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-11T22:28:00.000Z",
-          "teaser": "Under a new partnership with the U.S., exports are up as foreign investment pours into the country.",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
     {
       "id": "ft",
       "items": [
+        {
+          "id": "39a7518d2f62",
+          "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
+          "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-13T12:00:08.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
         {
           "id": "8441a3718c35",
           "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
@@ -131,15 +113,6 @@
           "section": "private-markets"
         },
         {
-          "id": "725f5a726df2",
-          "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
-          "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-12T05:00:27.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
           "id": "0e9387e92933",
           "title": "What investors need to look out for in 2027",
           "url": "https://www.ft.com/content/413f9539-59a8-43f4-97d7-113138918165?syn-25a6b1a6=1",
@@ -163,29 +136,50 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "96e7e10a424f",
-          "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
-          "publishedAt": "2026-12-13T00:00:00.000Z",
-          "teaser": "",
+          "id": "6bbf6e326eca",
+          "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/asset-managers-slash-bearish-aussie-dollar-bets-by-record-amount",
+          "publishedAt": "2026-12-14T01:23:22.000Z",
+          "teaser": "Asset managers cut bearish bets on the Australian dollar by a record amount, in a sign of possible profit-taking as the currency slid to its weakest level in more than a year.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "437b5741dd33",
-          "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
-          "publishedAt": "2026-12-12T20:00:00.000Z",
-          "teaser": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
+          "id": "40f03528093b",
+          "title": "Billionaire Villar’s Vista Land Downgraded as Debt Stress Rises",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
+          "publishedAt": "2026-12-13T23:00:44.000Z",
+          "teaser": "A major Philippine credit rating firm has downgraded billionaire Manuel Villar’s Vista Land & Lifescapes Inc. to “very near default” status from top grade, as the distressed developer grapples with mounting debt obligations and dwindling cash reserves.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "cfb16d13fbe6",
-          "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
-          "publishedAt": "2026-12-12T07:04:45.000Z",
-          "teaser": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people.",
+          "id": "713633f4f406",
+          "title": "CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
+          "publishedAt": "2026-12-13T23:00:00.000Z",
+          "teaser": "Born as China’s boldest experiment in Wall Street-style capitalism, China International Capital Corp. has spent recent years reshaping itself around Communist Party priorities.",
+          "firms": [
+            "Goldman Sachs",
+            "Morgan Stanley"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "eb109d8c2a2f",
+          "title": "Australia Mulls Tighter Regulations for Private Credit Funds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
+          "publishedAt": "2026-12-13T22:29:08.000Z",
+          "teaser": "Australia’s corporate regulator has unveiled stricter proposals for private credit funds in an effort to crackdown on misleading investor claims and to improve transparency across the embattled sector.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "f63f07942c83",
+          "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
+          "publishedAt": "2026-12-13T16:00:00.000Z",
+          "teaser": "For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.",
           "firms": [],
           "section": "markets"
         }
