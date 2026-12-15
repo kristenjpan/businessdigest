@@ -1,53 +1,84 @@
 {
-  "generatedAt": "2026-12-14T01:49:54.825Z",
+  "generatedAt": "2026-12-15T07:35:14.789Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "8b9cd017fe04",
-          "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
-          "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
-          "publishedAt": "2026-12-13T01:00:00.000Z",
-          "teaser": "Big fund managers are helping defend bitcoin from the threat of artificial intelligence, but the firms’ priorities might not always align with crypto developers.",
+          "id": "0d641014d75b",
+          "title": "General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
+          "url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-15T01:32:00.000Z",
+          "teaser": "The defense and tech company is planning a $600 million investment, betting on new Pentagon orders.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "35a400d769c6",
-          "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
-          "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
-          "publishedAt": "2026-12-13T00:00:00.000Z",
-          "teaser": "As the artificial-intelligence trade unravels, investors are piling into old-economy stalwarts.",
+          "id": "a72d3551b6c5",
+          "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
+          "url": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=rss_markets_main",
+          "publishedAt": "2026-12-15T00:30:00.000Z",
+          "teaser": "The vice president floats using stock as a way to share in the nation’s vast wealth creation; some companies back the idea but the giveaway could dilute investor shares.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "761b713109d0",
-          "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
-          "url": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-12T19:55:00.000Z",
-          "teaser": "The 63-year-old leader of the food and beverage giant has faced pressure from investors to boost performance.",
+          "id": "79555108ab34",
+          "title": "The New Fast-Food War: McDonald’s vs. Its Own Franchisees",
+          "url": "https://www.wsj.com/articles/mcdonalds-franchise-investments-meals-11948581?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-15T00:00:00.000Z",
+          "teaser": "Company executives are pushing six-figure investments for meal and beverage upgrades, leaving little breathing room for local operators.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "658d481b519f",
-          "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
-          "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-12T10:30:00.000Z",
-          "teaser": "Everyday Tesla shareholders are expressing frustration about being left out of the AI boom.",
-          "firms": [],
-          "section": "private-equity"
+          "id": "e06efacb64d4",
+          "title": "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
+          "url": "https://www.wsj.com/business/buffetts-will-leaves-millions-to-friends-familyand-a-cnbc-anchor-f26b9bc1?mod=rss_markets_main",
+          "publishedAt": "2026-12-14T23:16:00.000Z",
+          "teaser": "Some of the biggest individual gifts will be given to his wife and children as well as select Berkshire colleagues.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
         },
         {
-          "id": "359c6e4525f4",
-          "title": "A Hollywood Murder, a Trust Fund and the Bitter Battle Over Defending Nick Reiner",
-          "url": "https://www.wsj.com/us-news/rob-reiner-murder-case-nick-michele-trust-inheritance-f9236828?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-12T02:00:00.000Z",
-          "teaser": "",
+          "id": "786e65ce879a",
+          "title": "Who Ended Up in Warren Buffett’s Will?",
+          "url": "https://www.wsj.com/business/who-ended-up-in-warren-buffetts-will-670e1caa?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-14T22:56:00.000Z",
+          "teaser": "Plus, the Supreme Court sidesteps the Ten Commandments case, and a 17-year-old will be tried in criminal court.",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "388ea0982726",
+          "title": "Opinion | Stranger Things: Trump Edition",
+          "url": "https://www.wsj.com/opinion/hollywood-tax-credits-donald-trump-adam-schiff-86faf217?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-14T22:48:00.000Z",
+          "teaser": "A federal tax credit for Hollywood is a subsidy for the California left.",
           "firms": [],
           "section": "markets"
+        },
+        {
+          "id": "b5c99ec71613",
+          "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+          "url": "https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-14T21:24:00.000Z",
+          "teaser": "The company said that its investment plans through fiscal year 2030 were fully funded with no need to raise additional capital.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "3cbad3e9f8e7",
+          "title": "Oil Futures End Little Changed as Gulf Risks Temper Oversupply Fears",
+          "url": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-14T20:44:00.000Z",
+          "teaser": "Oil futures steadied after falling last week to their lowest levels since August, with markets weighing prospects of an oversupply against mounting threats to Middle East energy infrastructure and shipping.",
+          "firms": [],
+          "section": "private-markets"
         }
       ]
     },
@@ -55,80 +86,76 @@
       "id": "ft",
       "items": [
         {
-          "id": "39a7518d2f62",
-          "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
-          "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-13T12:00:08.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "8441a3718c35",
-          "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
-          "url": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-12T11:00:08.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "947933893fae",
-          "title": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
-          "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-12T11:00:08.000Z",
-          "teaser": "",
-          "firms": [
-            "Blackstone"
-          ],
-          "section": "hedge-funds"
-        },
-        {
-          "id": "e49a513f2445",
-          "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
-          "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-12T10:30:06.000Z",
+          "id": "865f35cd9414",
+          "title": "Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave",
+          "url": "https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-15T05:00:18.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "5ae358fd99d6",
-          "title": "Vistry shareholders balk at housebuilder’s £500mn cash call",
-          "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-12T05:00:37.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "62d34b390235",
-          "title": "MPs’ pension fund pulls BlackRock equity investments",
-          "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
-          "publishedAt": "2026-12-12T05:00:37.000Z",
-          "teaser": "",
-          "firms": [
-            "BlackRock"
-          ],
-          "section": "private-markets"
-        },
-        {
-          "id": "0e9387e92933",
-          "title": "What investors need to look out for in 2027",
-          "url": "https://www.ft.com/content/413f9539-59a8-43f4-97d7-113138918165?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-12T05:00:19.000Z",
+          "id": "58d60d74c540",
+          "title": "State Street explores deals for UBS businesses",
+          "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-15T05:00:18.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "b5c4e5418e2c",
-          "title": "Zombie ETFs lurk in shadow of the boom",
-          "url": "https://www.ft.com/content/f24ec7a0-f825-4acd-bb63-b4a200538462",
-          "publishedAt": "2026-12-12T05:00:09.000Z",
+          "id": "ed901bced6ae",
+          "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
+          "url": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-15T05:00:17.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
+        },
+        {
+          "id": "08971b011868",
+          "title": "Partners Group blames State Street for fund reporting error",
+          "url": "https://www.ft.com/content/36793eb0-1add-4ad6-8307-dac69b9f07e6?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-15T05:00:17.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "875ca8e6845a",
+          "title": "Dubai investment group failures leave thousands chasing their savings",
+          "url": "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-15T05:00:09.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "96aa26255878",
+          "title": "China’s economic activity falters in November",
+          "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-15T04:15:18.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "0396068e02c0",
+          "title": "How Melrose might wring more out of its private equity suitors",
+          "url": "https://www.ft.com/content/02b92c7f-ef98-4ad1-bab0-3e2b2e48c10a?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-14T17:28:42.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "55213f915ed3",
+          "title": "Rio Tinto raises $7bn to turbocharge copper investment",
+          "url": "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-14T07:59:59.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
         }
       ]
     },
@@ -136,50 +163,56 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "6bbf6e326eca",
-          "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/asset-managers-slash-bearish-aussie-dollar-bets-by-record-amount",
-          "publishedAt": "2026-12-14T01:23:22.000Z",
-          "teaser": "Asset managers cut bearish bets on the Australian dollar by a record amount, in a sign of possible profit-taking as the currency slid to its weakest level in more than a year.",
+          "id": "dca409998c9b",
+          "title": "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
+          "publishedAt": "2026-12-15T06:44:43.000Z",
+          "teaser": "South Korean stocks tumbled Tuesday as foreign investors cut positions in chipmakers and banks amid mounting concerns over further global monetary tightening.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "40f03528093b",
-          "title": "Billionaire Villar’s Vista Land Downgraded as Debt Stress Rises",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
-          "publishedAt": "2026-12-13T23:00:44.000Z",
-          "teaser": "A major Philippine credit rating firm has downgraded billionaire Manuel Villar’s Vista Land & Lifescapes Inc. to “very near default” status from top grade, as the distressed developer grapples with mounting debt obligations and dwindling cash reserves.",
+          "id": "e819e80b3979",
+          "title": "Pernod Ricard India $1 Billion IPO Docs May Be Filed This Month",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/pernod-ricard-india-french-spirits-maker-ipo-filing-this-month",
+          "publishedAt": "2026-12-15T06:12:59.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "7e0f2d4fe3f1",
+          "title": "1,000 Investors Flood Chinese State Firm Call as Debt Fears Grow",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/investors-flood-chinese-state-science-city-guangzhou-investment-group-debt-fears",
+          "publishedAt": "2026-12-15T06:10:39.000Z",
+          "teaser": "China’s credit market is so on edge that 1,000 investors joined a call to grill a state-owned developer in Guangdong on rumors it was struggling to meet debt payments.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "713633f4f406",
-          "title": "CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
-          "publishedAt": "2026-12-13T23:00:00.000Z",
-          "teaser": "Born as China’s boldest experiment in Wall Street-style capitalism, China International Capital Corp. has spent recent years reshaping itself around Communist Party priorities.",
-          "firms": [
-            "Goldman Sachs",
-            "Morgan Stanley"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "eb109d8c2a2f",
-          "title": "Australia Mulls Tighter Regulations for Private Credit Funds",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
-          "publishedAt": "2026-12-13T22:29:08.000Z",
-          "teaser": "Australia’s corporate regulator has unveiled stricter proposals for private credit funds in an effort to crackdown on misleading investor claims and to improve transparency across the embattled sector.",
+          "id": "2aa7dccb4e16",
+          "title": "Deutsche AM Sets Up Retail Private Markets Fund With Russell",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/deutsche-asset-management-retail-private-markets-fund-russell-germany-europe",
+          "publishedAt": "2026-12-15T05:00:00.000Z",
+          "teaser": "Deutsche Asset Management is partnering with Russell Investments to set up a private markets fund targeting retail investors in Europe, as Germany’s largest asset manager seeks to further boost its alternatives unit.",
           "firms": [],
           "section": "private-markets"
         },
         {
-          "id": "f63f07942c83",
-          "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
-          "publishedAt": "2026-12-13T16:00:00.000Z",
-          "teaser": "For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.",
+          "id": "3b9f45a7a0bf",
+          "title": "US Futures Climb After Oracle Beat, Bitcoin Slumps: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+          "publishedAt": "2026-12-14T22:19:53.000Z",
+          "teaser": "US equity-index futures rose after better-than-expected results from Oracle Corp. offered some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "4b4c0e703a4e",
+          "title": "Senegal President Passes Budget by Decree, Clearing IMF Hurdle",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/senegal-s-faye-enacts-2027-budget-by-decree-clearing-imf-hurdle",
+          "publishedAt": "2026-12-14T20:18:43.000Z",
+          "teaser": "Senegalese President Bassirou Diomaye Faye approved next year’s budget by decree, circumventing parliamentary opposition and bringing the debt-strapped country a step closer to securing an International Monetary Fund bailout.",
           "firms": [],
           "section": "markets"
         }
@@ -188,6 +221,15 @@
     {
       "id": "economist",
       "items": [
+        {
+          "id": "62196f9d6a0d",
+          "title": "Is Oracle betting the house on OpenAI?",
+          "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+          "publishedAt": "2026-12-15T04:23:32.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "db2640b7230c",
           "title": "War or no war, Abu Dhabi wants to be the capital of capital",
