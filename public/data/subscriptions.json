@@ -1,78 +1,82 @@
 {
-  "generatedAt": "2026-12-16T19:54:13.058Z",
+  "generatedAt": "2026-12-17T16:29:29.703Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
+        {
+          "id": "688f4084cd4f",
+          "title": "Micron to Invest $25B in Advanced Packing Site in New York",
+          "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
+          "publishedAt": "2026-12-17T14:57:00.000Z",
+          "teaser": "The Marcy, N.Y. site will include new cleanroom space for advanced packaging research and development and high-volume manufacturing, Micron said.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "6e0e53487671",
+          "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
+          "url": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
+          "publishedAt": "2026-12-17T13:00:00.000Z",
+          "teaser": "At the $1.4 trillion asset manager, nobody says no when President Jon Gray casts them in a sports-themed holiday spectacle.",
+          "firms": [
+            "Blackstone"
+          ],
+          "section": "private-equity"
+        },
+        {
+          "id": "821582b935c4",
+          "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+          "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
+          "publishedAt": "2026-12-17T10:30:00.000Z",
+          "teaser": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "09e8a64326a3",
+          "title": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
+          "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-17T07:45:00.000Z",
+          "teaser": "Santos and partners including ExxonMobil and TotalEnergies approved a final investment decision on a liquefied natural gas project in Papua New Guinea at a gross capital cost of about $13.85 billion.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "dd9f67afb7c7",
+          "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
+          "url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+          "publishedAt": "2026-12-17T05:42:00.000Z",
+          "teaser": "Investors weighed developments in the tech sector against the prospect of more interest-rate increases by the Federal Reserve.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "5803aaa32211",
+          "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+          "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+          "publishedAt": "2026-12-16T22:49:00.000Z",
+          "teaser": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons.",
+          "firms": [
+            "J.P. Morgan"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "a7ff871ca98b",
+          "title": "Learjet Pilots Changed Course to Avoid Weather Before Crash",
+          "url": "https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-16T21:50:00.000Z",
+          "teaser": "Investigators released some communications between the flight crew and air-traffic controllers.",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "354764955957",
           "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
           "url": "https://www.wsj.com/business/airlines/hunt-for-mystery-blue-goo-in-small-planes-grips-pilots-and-regulators-a6099686?mod=pls_whats_news_us_business_f",
           "publishedAt": "2026-12-16T18:37:00.000Z",
           "teaser": "A Wall Street Journal investigation linked the residue to potential power loss in roughly 8,000 planes.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "e3b620730d8c",
-          "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
-          "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-16T17:34:00.000Z",
-          "teaser": "Samsung Electronics will increase its investment in U.S.-based semiconductor manufacturing, with plans to build three more chip-fabrication facilities in Taylor, Texas.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "d9d9355cc356",
-          "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-          "url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
-          "publishedAt": "2026-12-16T17:08:00.000Z",
-          "teaser": "U.S. prosecutors and the SEC have been investigating whether Walter and his businesses committed fraud by concealing connections while borrowing billions from insurers he controls.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "ea89b465c46f",
-          "title": "Akzo Nobel, Axalta Outline $25 Billion Merger Details",
-          "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-16T14:51:00.000Z",
-          "teaser": "The new company—expected to form early next year with the name Axanzo—would have Akzo’s development head Wiebe Wiechers as its chief operating officer.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "9ac4e35e0390",
-          "title": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal",
-          "url": "https://www.wsj.com/business/deals/first-majestic-silver-to-acquire-endeavour-silver-in-2-6-billion-stock-deal-eafbad5b?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-16T12:37:00.000Z",
-          "teaser": "First Majestic Silver agreed to acquire Endeavour Silver in an all stock deal valued at roughly $2.6 billion, combining two Canadian miners into an $8.5 billion silver producer with operations across Mexico and Peru.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "161d3b92e086",
-          "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
-          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-16T12:36:00.000Z",
-          "teaser": "Plus, Klarna fined by FTC and DoorDash merger attracts Democrats’ scrutiny.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "d4602369e7f4",
-          "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
-          "url": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
-          "publishedAt": "2026-12-16T11:46:00.000Z",
-          "teaser": "Three insurers and Guggenheim Partners are no longer targets in the investigation, which authorities told the firms is ongoing.",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "0d230928b72c",
-          "title": "Trillion Dollar Companies Will Be Mediocre Investments",
-          "url": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main",
-          "publishedAt": "2026-12-16T11:13:00.000Z",
-          "teaser": "",
           "firms": [],
           "section": "markets"
         }
@@ -82,59 +86,46 @@
       "id": "ft",
       "items": [
         {
-          "id": "a04ac32add02",
-          "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
-          "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-16T19:06:40.000Z",
+          "id": "b507166ac6a2",
+          "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+          "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-17T09:45:06.000Z",
           "teaser": "",
-          "firms": [
-            "Blackstone",
-            "Apollo",
-            "Goldman Sachs"
-          ],
+          "firms": [],
           "section": "markets"
+        },
+        {
+          "id": "edd640b1d1e1",
+          "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+          "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-17T05:00:16.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "c44ca14fd76b",
+          "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
+          "url": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-17T05:00:09.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "804d058c84b0",
+          "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
+          "url": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-17T05:00:09.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
         },
         {
           "id": "9047f74ac054",
           "title": "UK investment trusts undergo biggest manager shake-up on record",
           "url": "https://www.ft.com/content/a389dd25-d941-4364-a59f-eba95516337a?syn-25a6b1a6=1",
           "publishedAt": "2026-12-16T18:10:30.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "97ceca6842a7",
-          "title": "Top Fed official warns of threat to financial stability from AI boom",
-          "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-16T16:29:09.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "45402057f932",
-          "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-          "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-16T05:00:14.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "23fab7b56ded",
-          "title": "Asia’s capex supercycle lives on",
-          "url": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-16T00:01:03.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "fe15a31ef7b6",
-          "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
-          "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-15T16:54:25.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
@@ -145,11 +136,56 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "6c4e41f69015",
-          "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
-          "publishedAt": "2026-12-16T12:57:58.000Z",
-          "teaser": "US stocks were higher after shuffling between gains and losses, with investors cautious in the face of worries over the economy and the path of the artificial intelligence trade.",
+          "id": "d753396936ba",
+          "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
+          "publishedAt": "2026-12-17T15:40:31.000Z",
+          "teaser": "Foreign investors purchased a record amount of Canadian government bonds this year as Prime Minister Mark Carney ramps up public spending and seeks to attract global capital to finance the country’s investment ambitions.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "cf385b70991d",
+          "title": "Bolivia Passes Investment Bill to Move Away From State-Led Model",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/bolivia-passes-investment-bill-to-move-away-from-state-led-model",
+          "publishedAt": "2026-12-17T14:11:07.000Z",
+          "teaser": "Bolivia’s senate approved an investment bill Wednesday evening as President Rodrigo Paz seeks to shift the economy away from a state-led model and attract private capital.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "9ddbb16889e5",
+          "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
+          "publishedAt": "2026-12-17T13:05:35.000Z",
+          "teaser": "An unusual year-end decline in US equity financing costs is offering some relief to leveraged investors caught off guard by turbulence in the artificial intelligence trade.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "6c52adca8cf4",
+          "title": "Private Equity’s Slow IPO Year Leaves Hope for 2027 Revival",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/private-equity-s-slow-ipo-year-leaves-hope-for-2027-revival",
+          "publishedAt": "2026-12-17T13:00:00.000Z",
+          "teaser": "Private equity-backed IPOs had a disappointing year despite blockbuster fundraising for just about everything else, but bankers see a path to a turnaround in 2027.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "dcc8e425aaf1",
+          "title": "Buyout Bankers Limp Toward 2027 With LBO Forecasts Fading",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
+          "publishedAt": "2026-12-17T10:10:44.000Z",
+          "teaser": "It’s something of a holiday season tradition.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "f23a81738df3",
+          "title": "Stocks Soar With Tech Higher as Treasuries Decline: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+          "publishedAt": "2026-12-16T22:13:27.000Z",
+          "teaser": "US stocks extended gains, staging a recovery for a second day as investors look to Micron Technology Inc.’s earnings and scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner.",
           "firms": [],
           "section": "markets"
         }
@@ -165,26 +201,6 @@
           "publishedAt": "2026-12-15T04:23:32.000Z",
           "teaser": "",
           "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "db2640b7230c",
-          "title": "War or no war, Abu Dhabi wants to be the capital of capital",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-          "publishedAt": "2026-12-10T10:10:45.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "007882815edf",
-          "title": "America needs more Buffett, less bitcoin",
-          "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
-          "publishedAt": "2026-12-09T21:21:12.000Z",
-          "teaser": "",
-          "firms": [
-            "Berkshire"
-          ],
           "section": "markets"
         }
       ]
