@@ -1,83 +1,81 @@
 {
-  "generatedAt": "2026-12-17T16:29:29.703Z",
+  "generatedAt": "2026-12-18T16:12:21.812Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "688f4084cd4f",
-          "title": "Micron to Invest $25B in Advanced Packing Site in New York",
-          "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
-          "publishedAt": "2026-12-17T14:57:00.000Z",
-          "teaser": "The Marcy, N.Y. site will include new cleanroom space for advanced packaging research and development and high-volume manufacturing, Micron said.",
+          "id": "d2a32f348e53",
+          "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
+          "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
+          "publishedAt": "2026-12-18T14:00:00.000Z",
+          "teaser": "Sharp swings are typical when investors try to make sense of the unpredictable.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "6e0e53487671",
-          "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
-          "url": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
-          "publishedAt": "2026-12-17T13:00:00.000Z",
-          "teaser": "At the $1.4 trillion asset manager, nobody says no when President Jon Gray casts them in a sports-themed holiday spectacle.",
-          "firms": [
-            "Blackstone"
-          ],
+          "id": "275d12e5db50",
+          "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
+          "url": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-18T12:54:00.000Z",
+          "teaser": "Darden Restaurants’ second-quarter sales rose on growth across the majority of its portfolio of restaurant brands with particular strength at Olive Garden.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "10885cbafe5e",
+          "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
+          "url": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
+          "publishedAt": "2026-12-18T11:58:00.000Z",
+          "teaser": "The subsidiary of Volkswagen-owned Traton, said the agreement was part of the company’s strategy which includes increased use of AI, expansion of its portfolio and services, and cost cutting.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "ee8ef6c90989",
+          "title": "Cheap Stocks Are Now More Expensive Than Expensive Stocks",
+          "url": "https://www.wsj.com/finance/investing/cheap-stocks-are-now-more-expensive-than-expensive-stocks-b3da40c6?mod=rss_markets_main",
+          "publishedAt": "2026-12-18T11:25:00.000Z",
+          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "e7e128f8819e",
+          "title": "The Year That AI Tanked the Corporate Bond Market",
+          "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
+          "publishedAt": "2026-12-18T10:30:00.000Z",
+          "teaser": "Analysts expect the torrent of AI bonds to intensify to over $400 billion next year, putting more pressure on big bond funds.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "7ec2348e9cd5",
+          "title": "Akzo Nobel Narrows in on Private Equity for Unit Sale",
+          "url": "https://www.wsj.com/business/deals/akzo-nobel-narrows-in-on-private-equity-for-unit-sale-fd21e0b8?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-18T09:19:00.000Z",
+          "teaser": "Akzo is only considering a deal with a private-equity group for its European vehicle-refinishing business rather than looking at industry peers, CEO Greg Poux-Guillaume said.",
+          "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "821582b935c4",
-          "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-          "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
-          "publishedAt": "2026-12-17T10:30:00.000Z",
-          "teaser": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
+          "id": "d21e2bdbc5a6",
+          "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
+          "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+          "publishedAt": "2026-12-18T07:48:00.000Z",
+          "teaser": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron’s lackluster guidance.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "09e8a64326a3",
-          "title": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
-          "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-17T07:45:00.000Z",
-          "teaser": "Santos and partners including ExxonMobil and TotalEnergies approved a final investment decision on a liquefied natural gas project in Papua New Guinea at a gross capital cost of about $13.85 billion.",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "dd9f67afb7c7",
-          "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
-          "url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
-          "publishedAt": "2026-12-17T05:42:00.000Z",
-          "teaser": "Investors weighed developments in the tech sector against the prospect of more interest-rate increases by the Federal Reserve.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "5803aaa32211",
-          "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-          "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
-          "publishedAt": "2026-12-16T22:49:00.000Z",
-          "teaser": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons.",
+          "id": "dd4d8e6542fe",
+          "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
+          "url": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-18T01:00:00.000Z",
+          "teaser": "The friendship between Becky Quick and “the Oracle of Omaha” yielded the cable network major benefits.",
           "firms": [
-            "J.P. Morgan"
+            "Berkshire"
           ],
-          "section": "markets"
-        },
-        {
-          "id": "a7ff871ca98b",
-          "title": "Learjet Pilots Changed Course to Avoid Weather Before Crash",
-          "url": "https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-16T21:50:00.000Z",
-          "teaser": "Investigators released some communications between the flight crew and air-traffic controllers.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "354764955957",
-          "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
-          "url": "https://www.wsj.com/business/airlines/hunt-for-mystery-blue-goo-in-small-planes-grips-pilots-and-regulators-a6099686?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-16T18:37:00.000Z",
-          "teaser": "A Wall Street Journal investigation linked the residue to potential power loss in roughly 8,000 planes.",
-          "firms": [],
           "section": "markets"
         }
       ]
@@ -86,46 +84,73 @@
       "id": "ft",
       "items": [
         {
-          "id": "b507166ac6a2",
-          "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-          "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-17T09:45:06.000Z",
+          "id": "edf14f6ca0d9",
+          "title": "Wealth managers fail to beat ‘simple portfolio’ despite high fees",
+          "url": "https://www.ft.com/content/89e30b2e-b0bc-4c74-b493-c20d45ec110c?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-18T13:00:10.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "family-offices"
+        },
+        {
+          "id": "c0a31fc197da",
+          "title": "FT People of the Year: Dario and Daniela Amodei",
+          "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-18T13:00:10.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "6d0d3d1d7488",
+          "title": "When it comes to stocks, ‘growth’ and ‘value’ are just labels",
+          "url": "https://www.ft.com/content/1861fc7f-8cfc-46c8-be58-108774c687ca",
+          "publishedAt": "2026-12-18T12:00:11.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
+        },
+        {
+          "id": "c34d5f6dd21b",
+          "title": "‘Behaviour has to change’: Meg O’Neill’s culture shift inside BP",
+          "url": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-18T05:00:23.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "687ffb2f7c4e",
+          "title": "US retail investors’ exposure to AI stocks grows to more than a third",
+          "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-18T05:00:13.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "family-offices"
+        },
+        {
+          "id": "b8b9979c63af",
+          "title": "Private equity investor Hg explores selling software businesses",
+          "url": "https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-18T05:00:13.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "9e2554ec4fbb",
+          "title": "Chinese IPO applications plummet 94% in second half",
+          "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-18T04:02:42.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
         },
         {
           "id": "edd640b1d1e1",
           "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
           "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
           "publishedAt": "2026-12-17T05:00:16.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "c44ca14fd76b",
-          "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
-          "url": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-17T05:00:09.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "804d058c84b0",
-          "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
-          "url": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-17T05:00:09.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "9047f74ac054",
-          "title": "UK investment trusts undergo biggest manager shake-up on record",
-          "url": "https://www.ft.com/content/a389dd25-d941-4364-a59f-eba95516337a?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-16T18:10:30.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
@@ -136,56 +161,31 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "d753396936ba",
-          "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
-          "publishedAt": "2026-12-17T15:40:31.000Z",
-          "teaser": "Foreign investors purchased a record amount of Canadian government bonds this year as Prime Minister Mark Carney ramps up public spending and seeks to attract global capital to finance the country’s investment ambitions.",
+          "id": "5c542f6b55bc",
+          "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+          "publishedAt": "2026-12-18T15:32:29.000Z",
+          "teaser": "Goldman Sachs Group Inc.’s Robert Kaplan, a former president of the Dallas Federal Reserve, said the central bank must prioritize fighting inflation now because the productivity gains from artificial intelligence have yet to arrive.",
+          "firms": [
+            "Goldman Sachs"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "d5811d17c40e",
+          "title": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big",
+          "publishedAt": "2026-12-18T14:36:38.000Z",
+          "teaser": "French asset manager Carmignac is wading back into Argentine bonds, looking to capitalize on a brutal selloff after taking profits earlier this year on one of its most lucrative trades.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "cf385b70991d",
-          "title": "Bolivia Passes Investment Bill to Move Away From State-Led Model",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/bolivia-passes-investment-bill-to-move-away-from-state-led-model",
-          "publishedAt": "2026-12-17T14:11:07.000Z",
-          "teaser": "Bolivia’s senate approved an investment bill Wednesday evening as President Rodrigo Paz seeks to shift the economy away from a state-led model and attract private capital.",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "9ddbb16889e5",
-          "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
-          "publishedAt": "2026-12-17T13:05:35.000Z",
-          "teaser": "An unusual year-end decline in US equity financing costs is offering some relief to leveraged investors caught off guard by turbulence in the artificial intelligence trade.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "6c52adca8cf4",
-          "title": "Private Equity’s Slow IPO Year Leaves Hope for 2027 Revival",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/private-equity-s-slow-ipo-year-leaves-hope-for-2027-revival",
-          "publishedAt": "2026-12-17T13:00:00.000Z",
-          "teaser": "Private equity-backed IPOs had a disappointing year despite blockbuster fundraising for just about everything else, but bankers see a path to a turnaround in 2027.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "dcc8e425aaf1",
-          "title": "Buyout Bankers Limp Toward 2027 With LBO Forecasts Fading",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
-          "publishedAt": "2026-12-17T10:10:44.000Z",
-          "teaser": "It’s something of a holiday season tradition.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "f23a81738df3",
-          "title": "Stocks Soar With Tech Higher as Treasuries Decline: Markets Wrap",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-          "publishedAt": "2026-12-16T22:13:27.000Z",
-          "teaser": "US stocks extended gains, staging a recovery for a second day as investors look to Micron Technology Inc.’s earnings and scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner.",
+          "id": "ab6d548c1482",
+          "title": "Wall Street’s Value Trade Faces Shakeup in Best Year Since 2000",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-s-value-trade-faces-shakeup-in-best-year-since-2000",
+          "publishedAt": "2026-12-18T14:00:00.000Z",
+          "teaser": "After years in the shadow of fast-growing technology companies, value investing is enjoying one of its best stretches in decades.",
           "firms": [],
           "section": "markets"
         }
