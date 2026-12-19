@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-18T16:12:21.812Z",
+  "generatedAt": "2026-12-19T15:27:16.423Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
+        {
+          "id": "bf360e55f9e9",
+          "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+          "publishedAt": "2026-12-18T21:34:00.000Z",
+          "teaser": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "7acf7033e0a1",
+          "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+          "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+          "publishedAt": "2026-12-18T19:00:00.000Z",
+          "teaser": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "d2a32f348e53",
           "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
@@ -19,24 +37,6 @@
           "url": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f",
           "publishedAt": "2026-12-18T12:54:00.000Z",
           "teaser": "Darden Restaurants’ second-quarter sales rose on growth across the majority of its portfolio of restaurant brands with particular strength at Olive Garden.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "10885cbafe5e",
-          "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
-          "url": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
-          "publishedAt": "2026-12-18T11:58:00.000Z",
-          "teaser": "The subsidiary of Volkswagen-owned Traton, said the agreement was part of the company’s strategy which includes increased use of AI, expansion of its portfolio and services, and cost cutting.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "ee8ef6c90989",
-          "title": "Cheap Stocks Are Now More Expensive Than Expensive Stocks",
-          "url": "https://www.wsj.com/finance/investing/cheap-stocks-are-now-more-expensive-than-expensive-stocks-b3da40c6?mod=rss_markets_main",
-          "publishedAt": "2026-12-18T11:25:00.000Z",
-          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
           "firms": [],
           "section": "markets"
         },
@@ -84,6 +84,44 @@
       "id": "ft",
       "items": [
         {
+          "id": "ed397f3fe51f",
+          "title": "Germany’s Diehl family enters race for TK Elevator business",
+          "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-19T09:35:09.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "06d95d525acd",
+          "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+          "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+          "publishedAt": "2026-12-19T05:00:41.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "13d54a5c7664",
+          "title": "Be a Buffett of ideas",
+          "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-19T05:00:30.000Z",
+          "teaser": "",
+          "firms": [
+            "Berkshire"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "ec47a3d373c7",
+          "title": "It is back to basics for investors",
+          "url": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-18T18:00:10.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
           "id": "edf14f6ca0d9",
           "title": "Wealth managers fail to beat ‘simple portfolio’ despite high fees",
           "url": "https://www.ft.com/content/89e30b2e-b0bc-4c74-b493-c20d45ec110c?syn-25a6b1a6=1",
@@ -91,15 +129,6 @@
           "teaser": "",
           "firms": [],
           "section": "family-offices"
-        },
-        {
-          "id": "c0a31fc197da",
-          "title": "FT People of the Year: Dario and Daniela Amodei",
-          "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-18T13:00:10.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
         },
         {
           "id": "6d0d3d1d7488",
@@ -118,42 +147,6 @@
           "teaser": "",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "687ffb2f7c4e",
-          "title": "US retail investors’ exposure to AI stocks grows to more than a third",
-          "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-18T05:00:13.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "family-offices"
-        },
-        {
-          "id": "b8b9979c63af",
-          "title": "Private equity investor Hg explores selling software businesses",
-          "url": "https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-18T05:00:13.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "9e2554ec4fbb",
-          "title": "Chinese IPO applications plummet 94% in second half",
-          "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-18T04:02:42.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "edd640b1d1e1",
-          "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
-          "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-17T05:00:16.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
@@ -161,31 +154,49 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "5c542f6b55bc",
-          "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
-          "publishedAt": "2026-12-18T15:32:29.000Z",
-          "teaser": "Goldman Sachs Group Inc.’s Robert Kaplan, a former president of the Dallas Federal Reserve, said the central bank must prioritize fighting inflation now because the productivity gains from artificial intelligence have yet to arrive.",
-          "firms": [
-            "Goldman Sachs"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "d5811d17c40e",
-          "title": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big",
-          "publishedAt": "2026-12-18T14:36:38.000Z",
-          "teaser": "French asset manager Carmignac is wading back into Argentine bonds, looking to capitalize on a brutal selloff after taking profits earlier this year on one of its most lucrative trades.",
+          "id": "b2539541754a",
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+          "publishedAt": "2026-12-19T15:00:00.000Z",
+          "teaser": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "ab6d548c1482",
-          "title": "Wall Street’s Value Trade Faces Shakeup in Best Year Since 2000",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-s-value-trade-faces-shakeup-in-best-year-since-2000",
-          "publishedAt": "2026-12-18T14:00:00.000Z",
-          "teaser": "After years in the shadow of fast-growing technology companies, value investing is enjoying one of its best stretches in decades.",
+          "id": "771926697b86",
+          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+          "publishedAt": "2026-12-19T14:56:56.000Z",
+          "teaser": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "98020ec90293",
+          "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+          "publishedAt": "2026-12-19T10:57:43.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "e956ef539705",
+          "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
+          "publishedAt": "2026-12-19T01:42:53.000Z",
+          "teaser": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
+          "firms": [
+            "Blackstone"
+          ],
+          "section": "real-estate"
+        },
+        {
+          "id": "7a117932c0d1",
+          "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+          "publishedAt": "2026-12-18T23:14:46.000Z",
+          "teaser": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
           "firms": [],
           "section": "markets"
         }
