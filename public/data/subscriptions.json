@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-19T15:27:16.423Z",
+  "generatedAt": "2026-12-20T15:40:32.542Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
+        {
+          "id": "da6ec5463f0f",
+          "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
+          "url": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
+          "publishedAt": "2026-12-20T12:02:00.000Z",
+          "teaser": "Plus, our reporter let AI agents manage her investment portfolio, and see why meatpackers are missing out on America’s protein boom.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "072c8142bfba",
+          "title": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.",
+          "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+          "publishedAt": "2026-12-20T00:00:00.000Z",
+          "teaser": "The agents managed my portfolio for weeks.",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "bf360e55f9e9",
           "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
@@ -20,62 +38,6 @@
           "publishedAt": "2026-12-18T19:00:00.000Z",
           "teaser": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
           "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "d2a32f348e53",
-          "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
-          "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
-          "publishedAt": "2026-12-18T14:00:00.000Z",
-          "teaser": "Sharp swings are typical when investors try to make sense of the unpredictable.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "275d12e5db50",
-          "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
-          "url": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-18T12:54:00.000Z",
-          "teaser": "Darden Restaurants’ second-quarter sales rose on growth across the majority of its portfolio of restaurant brands with particular strength at Olive Garden.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "e7e128f8819e",
-          "title": "The Year That AI Tanked the Corporate Bond Market",
-          "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
-          "publishedAt": "2026-12-18T10:30:00.000Z",
-          "teaser": "Analysts expect the torrent of AI bonds to intensify to over $400 billion next year, putting more pressure on big bond funds.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "7ec2348e9cd5",
-          "title": "Akzo Nobel Narrows in on Private Equity for Unit Sale",
-          "url": "https://www.wsj.com/business/deals/akzo-nobel-narrows-in-on-private-equity-for-unit-sale-fd21e0b8?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-18T09:19:00.000Z",
-          "teaser": "Akzo is only considering a deal with a private-equity group for its European vehicle-refinishing business rather than looking at industry peers, CEO Greg Poux-Guillaume said.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "d21e2bdbc5a6",
-          "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
-          "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
-          "publishedAt": "2026-12-18T07:48:00.000Z",
-          "teaser": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron’s lackluster guidance.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "dd4d8e6542fe",
-          "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
-          "url": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-18T01:00:00.000Z",
-          "teaser": "The friendship between Becky Quick and “the Oracle of Omaha” yielded the cable network major benefits.",
-          "firms": [
-            "Berkshire"
-          ],
           "section": "markets"
         }
       ]
@@ -102,48 +64,10 @@
           "section": "private-equity"
         },
         {
-          "id": "13d54a5c7664",
-          "title": "Be a Buffett of ideas",
-          "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-19T05:00:30.000Z",
-          "teaser": "",
-          "firms": [
-            "Berkshire"
-          ],
-          "section": "markets"
-        },
-        {
           "id": "ec47a3d373c7",
           "title": "It is back to basics for investors",
           "url": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
           "publishedAt": "2026-12-18T18:00:10.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "edf14f6ca0d9",
-          "title": "Wealth managers fail to beat ‘simple portfolio’ despite high fees",
-          "url": "https://www.ft.com/content/89e30b2e-b0bc-4c74-b493-c20d45ec110c?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-18T13:00:10.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "family-offices"
-        },
-        {
-          "id": "6d0d3d1d7488",
-          "title": "When it comes to stocks, ‘growth’ and ‘value’ are just labels",
-          "url": "https://www.ft.com/content/1861fc7f-8cfc-46c8-be58-108774c687ca",
-          "publishedAt": "2026-12-18T12:00:11.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "c34d5f6dd21b",
-          "title": "‘Behaviour has to change’: Meg O’Neill’s culture shift inside BP",
-          "url": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-18T05:00:23.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
@@ -154,49 +78,60 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "b2539541754a",
-          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-          "publishedAt": "2026-12-19T15:00:00.000Z",
-          "teaser": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "771926697b86",
-          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-          "publishedAt": "2026-12-19T14:56:56.000Z",
-          "teaser": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "98020ec90293",
-          "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
-          "publishedAt": "2026-12-19T10:57:43.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "e956ef539705",
-          "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-          "publishedAt": "2026-12-19T01:42:53.000Z",
-          "teaser": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
+          "id": "b40b891d23d6",
+          "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+          "publishedAt": "2026-12-20T13:30:12.000Z",
+          "teaser": "El entusiasmo por los mercados emergentes dio paso a la cautela.",
           "firms": [
-            "Blackstone"
+            "BlackRock"
           ],
-          "section": "real-estate"
+          "section": "markets"
         },
         {
-          "id": "7a117932c0d1",
-          "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-          "publishedAt": "2026-12-18T23:14:46.000Z",
-          "teaser": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+          "id": "52f3a2f8069d",
+          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+          "publishedAt": "2026-12-20T13:30:00.000Z",
+          "teaser": "All across emerging markets, bonds and currencies were rallying as the Federal Reserve’s interest-rate cuts and the dollar’s slide sent investors hunting for bigger payouts around the globe.",
+          "firms": [
+            "BlackRock"
+          ],
+          "section": "markets"
+        },
+        {
+          "id": "e2907e9bbe90",
+          "title": "China Approves Arrests in Sick-Pig Meat Probe, Report Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
+          "publishedAt": "2026-12-20T11:31:22.000Z",
+          "teaser": "China escalated its investigation into the alleged slaughter of sick and dying pigs in the northeastern city of Harbin for meat, with prosecutors approving the arrest of 15 people, according to a local news report.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "bbabd7c0f2f6",
+          "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+          "publishedAt": "2026-12-20T01:00:00.000Z",
+          "teaser": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "281f52873136",
+          "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+          "publishedAt": "2026-12-19T20:00:00.000Z",
+          "teaser": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+          "firms": [],
+          "section": "hedge-funds"
+        },
+        {
+          "id": "daf0b81d259f",
+          "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+          "publishedAt": "2026-12-19T14:01:45.000Z",
+          "teaser": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago.",
           "firms": [],
           "section": "markets"
         }

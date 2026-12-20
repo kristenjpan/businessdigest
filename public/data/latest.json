@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T15:27:16.423Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T15:40:32.542Z",
   "engine": "rules-v5",
-  "edition": 86,
+  "edition": 87,
   "brief": {
     "headline": "Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite",
     "bullets": [
       "Real Estate: Brookfield's nontraded REIT reported a 2.7% drop in net asset value per share as higher interest rates weigh on property valuations.",
-      "Private Markets: Blackstone’s annual Christmas video has dropped, and this year the world’s largest alternatives manager has gone full sports mode, launching its very own league, dubbed the BX Alternatives League.",
-      "Macro & Geopolitics: Bridgewater Associates' flagship onshore China fund may post its first annual loss since inception after a third consecutive monthly decline.",
-      "Investor Outlook: They discuss his early career in sports management, leading Nomura's purchase of Macquarie, steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US.",
-      "Real Estate: MIAMI, Dec. 18, 2026 /PRNewswire/ -- Starwood Property Trust, Inc. (NYSE: STWD) (\"the Company\") today announced that the Company's Board of Directors has declared a dividend of $0.33 per share of common stock for the quarter ending December 31, 2026."
+      "Earnings & AUM: Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "Real Estate: MIAMI, Dec. 18, 2026 /PRNewswire/ -- Starwood Property Trust, Inc. (NYSE: STWD) (\"the Company\") today announced that the Company's Board of Directors has declared a dividend of $0.33 per share of common stock for the quarter ending December 31, 2026.",
+      "Investor Outlook: Today is our annual episode with two of the top minds at Goldman Sachs — Jan Hatzius, chief economist and head of research, and Ben Snider, chief US equity strategist — and we get their take on the year we've had and what they're expecting for 2027.",
+      "Market Moves: All investors want for Christmas is to break even in December."
     ],
     "marketRead": "Market data was unavailable for this edition.",
     "themes": [
@@ -25,23 +25,23 @@
         "count": 4
       },
       {
-        "id": "deals",
-        "label": "M&A & Buyouts",
+        "id": "fundraising",
+        "label": "Fundraising",
         "count": 3
       },
       {
-        "id": "voices",
-        "label": "Investor Outlook",
-        "count": 3
-      },
-      {
-        "id": "macro",
-        "label": "Macro & Geopolitics",
+        "id": "exits",
+        "label": "Exits & Secondaries",
         "count": 2
       },
       {
-        "id": "private-markets",
-        "label": "Private Markets",
+        "id": "rates",
+        "label": "Fed & Rates",
+        "count": 2
+      },
+      {
+        "id": "people",
+        "label": "People & Leadership",
         "count": 2
       }
     ]
@@ -49,10 +49,122 @@
   "market": [],
   "topStoryIds": [
     "39fa18e7b462",
-    "ba2aeb796720",
-    "efeed39134fc"
+    "4a8a9d2be991",
+    "73aa9543bf12"
   ],
   "items": [
+    {
+      "id": "4a8a9d2be991",
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-20T15:01:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "earnings",
+        "label": "Earnings & AUM"
+      },
+      "importance": 2,
+      "takeaway": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+      "whyItMatters": "Results from listed alternative managers are a real-time read on private-market health: fundraising, deployment, exits and fees in one report.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Assets under management (AUM)",
+        "explanation": "The total market value of money a firm invests on behalf of clients. It is the main yardstick of an asset manager's size."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "0f6d24d770e4",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "publishedAt": "2026-12-18T13:50:00.000Z",
+      "source": {
+        "id": "sec-press",
+        "name": "SEC — Press Releases",
+        "homepage": "https://www.sec.gov/newsroom/press-releases",
+        "contentType": "regulator"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "exits",
+        "label": "Exits & Secondaries"
+      },
+      "importance": 2,
+      "takeaway": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets.",
+      "whyItMatters": "If regulators act on it, the change would affect how these products are offered and taxed, so the industry is pushing for clarity before rules are set.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "IPO",
+        "explanation": "Initial public offering, when a private company first sells shares on a stock exchange. It is a key exit route for private-equity and venture investors."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "45a86220a888",
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+      "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-20T14:59:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 2,
+      "takeaway": "All investors want for Christmas is to break even in December.",
+      "whyItMatters": "Big market moves change portfolio weights and can prompt rebalancing across asset classes.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "23c315e3cbcc",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "publishedAt": "2026-12-18T21:12:39.000Z",
+      "source": {
+        "id": "sec-press",
+        "name": "SEC — Press Releases",
+        "homepage": "https://www.sec.gov/newsroom/press-releases",
+        "contentType": "regulator"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "regulation",
+        "label": "Regulation & Policy"
+      },
+      "importance": 2,
+      "takeaway": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks.",
+      "whyItMatters": "If regulators act on it, the change would affect how these products are offered and taxed, so the industry is pushing for clarity before rules are set.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Accredited investor",
+        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
     {
       "id": "d5d572e57028",
       "title": "Bowman, Opening Remarks",
@@ -70,7 +182,7 @@
         "id": "rates",
         "label": "Fed & Rates"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "Federal Reserve official Bowman spoke on “Opening Remarks” at the Policy Roundtable: A Discussion with Federal and State Financial Regulators and Industry Leaders, Little Rock, Arkansas.",
       "whyItMatters": "Fed officials' comments move expectations for the next rate decision, which sets borrowing costs for deals and the yield on cash and bonds.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
@@ -138,64 +250,6 @@
       "aiSummarized": false
     },
     {
-      "id": "639ed38b9ce7",
-      "title": "Kaiko Aims to Provide Data For All Assets Trading 24/7",
-      "url": "https://www.marketsmedia.com/kaiko-aims-to-provide-data-benchmarks-for-all-assets-trading-24-7/",
-      "publishedAt": "2026-12-17T19:06:42.000Z",
-      "source": {
-        "id": "markets-media",
-        "name": "Markets Media",
-        "homepage": "https://www.marketsmedia.com/",
-        "contentType": "news"
-      },
-      "section": "markets",
-      "firms": [],
-      "theme": {
-        "id": "markets",
-        "label": "Market Moves"
-      },
-      "importance": 1,
-      "takeaway": "Anastasia Melachrinos joined as a research & data analyst in 2019 and is now head of growth at Kaiko.",
-      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Volatility (VIX)",
-        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "ba2aeb796720",
-      "title": "Blackstone’s festive video: An alternative take on sport",
-      "url": "https://alternativecreditinvestor.com/2026/12/17/blackstones-festive-video-an-alternative-take-on-sport/",
-      "publishedAt": "2026-12-17T15:48:18.000Z",
-      "source": {
-        "id": "alt-credit-investor",
-        "name": "Alternative Credit Investor",
-        "homepage": "https://alternativecreditinvestor.com/",
-        "contentType": "news"
-      },
-      "section": "private-markets",
-      "firms": [
-        "Blackstone"
-      ],
-      "theme": {
-        "id": "private-markets",
-        "label": "Private Markets"
-      },
-      "importance": 3,
-      "takeaway": "Blackstone’s annual Christmas video has dropped, and this year the world’s largest alternatives manager has gone full sports mode, launching its very own league, dubbed the BX Alternatives League.",
-      "whyItMatters": "Private markets now hold a large and growing share of global investment capital; shifts here affect pensions, endowments and family offices alike.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Limited partner (LP)",
-        "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
       "id": "73aa9543bf12",
       "title": "Starwood Property Trust Announces $0.33 Per Share Dividend for Fourth Quarter 2026",
       "url": "https://www.prnewswire.com/news-releases/starwood-property-trust-announces-0-33-per-share-dividend-for-fourth-quarter-2026--302972042.html",
@@ -214,7 +268,7 @@
         "id": "real-estate",
         "label": "Real Estate"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "MIAMI, Dec. 18, 2026 /PRNewswire/ -- Starwood Property Trust, Inc. (NYSE: STWD) (\"the Company\") today announced that the Company's Board of Directors has declared a dividend of $0.33 per share of common stock for the quarter ending December 31, 2026.",
       "whyItMatters": "Property is a core holding for family offices and pensions; shifts in values or flows affect a large share of private portfolios.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
@@ -254,6 +308,62 @@
       "aiSummarized": false
     },
     {
+      "id": "be14ffe0d1c4",
+      "title": "Blume Ventures Completes Final Close of Fifth Flagship Fund at Rs 2,400 Crore ($260 Million) With Backing From India’s RDI Fund",
+      "url": "https://hedgeco.net/news/12/2026/blume-ventures-completes-final-close-of-fifth-flagship-fund-at-rs-2400-crore-260-million-with-backing-from-indias-rdi-fund.html",
+      "publishedAt": "2026-12-18T11:46:55.000Z",
+      "source": {
+        "id": "hedgeco",
+        "name": "HedgeCo Networks",
+        "homepage": "https://www.hedgeco.net/news/",
+        "contentType": "news"
+      },
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "fundraising",
+        "label": "Fundraising"
+      },
+      "importance": 2,
+      "takeaway": "Net) Blume Ventures has completed the final close of its fifth flagship fund at Rs 2,400 crore, or approximately $260 million.",
+      "whyItMatters": "Blume Ventures' $260 million raise shows investors are still committing money, and a strong raise makes it easier for other managers in the strategy to raise too.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Fund close",
+        "explanation": "A milestone in fundraising. The first close lets a fund start investing; the final close means no new investors can join."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "69221ee1bc22",
+      "title": "Long Journey Ventures Closes Fifth Seed Fund at $236.4 Million, Stepping Up From Prior Vehicle",
+      "url": "https://hedgeco.net/news/12/2026/long-journey-ventures-closes-fifth-seed-fund-at-236-4-million-stepping-up-from-prior-vehicle.html",
+      "publishedAt": "2026-12-18T11:46:54.000Z",
+      "source": {
+        "id": "hedgeco",
+        "name": "HedgeCo Networks",
+        "homepage": "https://www.hedgeco.net/news/",
+        "contentType": "news"
+      },
+      "section": "private-markets",
+      "firms": [],
+      "theme": {
+        "id": "fundraising",
+        "label": "Fundraising"
+      },
+      "importance": 2,
+      "takeaway": "Net) Long Journey Ventures has closed its fifth seed-stage venture fund at exactly $236,363,636.36, according to a Fortune report.",
+      "whyItMatters": "Long Journey Ventures' $236.4 million raise shows investors are still committing money, and a strong raise makes it easier for other managers in the strategy to raise too.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Dry powder",
+        "explanation": "Money investors have committed to private funds that has not yet been invested. It is a measure of how much buying power is waiting on the sidelines."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
       "id": "922e48ec0d10",
       "title": "Pollen Street backs Spanish SME lender Kintai",
       "url": "https://alternativecreditinvestor.com/2026/12/18/pollen-street-backs-spanish-sme-lender-kintai/",
@@ -282,61 +392,29 @@
       "aiSummarized": false
     },
     {
-      "id": "1c66ff78fbd1",
-      "title": "Well Fargo's FiNet Recruits Nine Advisors With Combined $1.4B In Assets",
-      "url": "https://www.fa-mag.com/news/well-fargo-s-finet-hires-advisors-managing-about--1-4b-in-assets-89650.html",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "id": "ad50f09b22fd",
+      "title": "RSM Survey: U.S. Middle Market Companies Gear up for Growth in 2027 Amid Persistent Inflation",
+      "url": "https://www.prnewswire.com/news-releases/rsm-survey-us-middle-market-companies-gear-up-for-growth-in-2027-amid-persistent-inflation-302971968.html",
+      "publishedAt": "2026-12-18T18:45:00.000Z",
       "source": {
-        "id": "fa-mag",
-        "name": "Financial Advisor Magazine",
-        "homepage": "https://www.fa-mag.com/",
-        "contentType": "news"
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
       },
-      "section": "family-offices",
-      "firms": [
-        "J.P. Morgan"
-      ],
+      "section": "private-markets",
+      "firms": [],
       "theme": {
-        "id": "family-office",
-        "label": "Family Offices & Wealth"
+        "id": "rates",
+        "label": "Fed & Rates"
       },
-      "importance": 3,
-      "takeaway": "The advisors came from rivals such as Raymond James, LPL Financial and JPMorgan.",
-      "whyItMatters": "Advisors who move usually take most of their clients' assets with them, so moves like this show which firms are winning the competition for advisors and client money.",
+      "importance": 1,
+      "takeaway": "Sixty-five percent of executives plan to increase capital expenditures and 56% expect to add employees over the next six months, while 71% plan to raise prices CHICAGO, Dec. 18.",
+      "whyItMatters": "Findings like this show where the industry is heading before it shows up in results, though one survey is a snapshot, not a trend.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
       "beginnerNote": {
-        "term": "Family office",
-        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "b672394ca588",
-      "title": "Finra Hits Two Morgan Stanley Units With $1.3 Million In Blue Sheet Fines",
-      "url": "https://www.fa-mag.com/news/finra-hits-two-morgan-stanley-units-with--1-3-million-in-blue-sheet-fines-89632.html",
-      "publishedAt": "2026-12-17T12:45:00.000Z",
-      "source": {
-        "id": "fa-mag",
-        "name": "Financial Advisor Magazine",
-        "homepage": "https://www.fa-mag.com/",
-        "contentType": "news"
-      },
-      "section": "family-offices",
-      "firms": [
-        "Morgan Stanley"
-      ],
-      "theme": {
-        "id": "family-office",
-        "label": "Family Offices & Wealth"
-      },
-      "importance": 3,
-      "takeaway": "The firm's wealth arm will pay another $400,000.",
-      "whyItMatters": "For Morgan Stanley, the outcome could mean fines or new limits, and cases like this often set the rules the rest of the industry has to follow.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Family office",
-        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+        "term": "Basis point",
+        "explanation": "One hundredth of a percentage point (0.01%). A rate rising from 4.00% to 4.25% has risen 25 basis points."
       },
       "storyType": "news",
       "aiSummarized": false
@@ -370,10 +448,38 @@
       "aiSummarized": false
     },
     {
-      "id": "ddbeeb8a24ca",
-      "title": "Cetera Buys Assets of N.C. Affiliated Practice Managing $580M",
-      "url": "https://www.fa-mag.com/news/cetera-buys-assets--of-n-c--affiliated-practice-managing--580m-89633.html",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "id": "e33de081cf91",
+      "title": "FUSE: Advisors Tap Traditional Investments To Fund Alt Allocations",
+      "url": "https://www.wealthmanagement.com/alternative-investments/advisors-tap-stocks-to-fund-alt-allocations",
+      "publishedAt": "2026-12-18T17:51:52.000Z",
+      "source": {
+        "id": "wealthmanagement",
+        "name": "WealthManagement.com",
+        "homepage": "https://www.wealthmanagement.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 2,
+      "takeaway": "Many financial advisors are reallocating client portfolios rather than tapping new assets to fund growing alternative investment allocations, new FUSE Research Network data shows.",
+      "whyItMatters": "Private-market firms are racing to reach wealthy families and individuals, their biggest new source of growth after pensions and endowments.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "472214cb3d8d",
+      "title": "&Partners' Big Bet On Ownership Is Paying Off",
+      "url": "https://www.fa-mag.com/news/ampersand-partners--big-bet-on-ownership-is-paying-off-89603.html",
+      "publishedAt": "2026-12-18T15:30:00.000Z",
       "source": {
         "id": "fa-mag",
         "name": "Financial Advisor Magazine",
@@ -387,8 +493,64 @@
         "label": "Family Offices & Wealth"
       },
       "importance": 2,
-      "takeaway": "Financial Directions Group will join Cetera's employee advisor RIA.",
-      "whyItMatters": "Cetera's deal adds to the consolidation of advisory firms, which gives clients bigger platforms but can change their advisor's fees, products and independence.",
+      "takeaway": "The firm was born out of the idea of two ex-Wells Fargo execs who wanted to offer advisors ownership.",
+      "whyItMatters": "New products aimed at private wealth are changing how individuals access private equity, credit and real estate, including liquidity terms and fees.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "9bdb0bc69572",
+      "title": "American Osteopathic Foundation and Osteopathic Heritage Foundation Launch $1 Million Osteopathic Research and Innovation Fund",
+      "url": "https://www.prnewswire.com/news-releases/american-osteopathic-foundation-and-osteopathic-heritage-foundation-launch-1-million-osteopathic-research-and-innovation-fund-302972103.html",
+      "publishedAt": "2026-12-19T00:24:00.000Z",
+      "source": {
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 1,
+      "takeaway": "This joint initiative will support early-career investigators and strengthen research capacity at colleges and schools of osteopathic medicine through competitive grants.",
+      "whyItMatters": "Osteopathic Heritage Foundation's new offering gives wealth clients and advisors a new way into the market; compare its fees and how easily you can get your money out with existing options.",
+      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
+      "beginnerNote": {
+        "term": "Family office",
+        "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "970be282e070",
+      "title": "Diversified Joins FFP Initiative To Expand Pro Bono Financial Planning",
+      "url": "https://www.fa-mag.com/news/diversified-joins-ffp-initiative-to-expand-pro-bono-financial-planning-89651.html",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "source": {
+        "id": "fa-mag",
+        "name": "Financial Advisor Magazine",
+        "homepage": "https://www.fa-mag.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "people",
+        "label": "People & Leadership"
+      },
+      "importance": 1,
+      "takeaway": "The $3.6 billion RIA will provide volunteer advisors and financial support to help underserved communities access free financial guidance.",
+      "whyItMatters": "Advisors who move usually take most of their clients' assets with them, so moves like this show which firms are winning the competition for advisors and client money.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
       "beginnerNote": {
         "term": "RIA",
@@ -398,14 +560,14 @@
       "aiSummarized": false
     },
     {
-      "id": "c5756da0a288",
-      "title": "IFM Investors to acquire remaining Aqualia stake for €2.9bn",
-      "url": "https://privateequitywire.com/news/ifm-investors-to-acquire-remaining-aqualia-stake-for-2-9bn",
-      "publishedAt": "2026-12-18T10:24:00.000Z",
+      "id": "664947c20904",
+      "title": "Advent International Completes $3.5 Billion Raise for First Dedicated Mid-Market Buyout Fund",
+      "url": "https://hedgeco.net/news/12/2026/advent-international-completes-3-5-billion-raise-for-first-dedicated-mid-market-buyout-fund.html",
+      "publishedAt": "2026-12-18T11:46:48.000Z",
       "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
+        "id": "hedgeco",
+        "name": "HedgeCo Networks",
+        "homepage": "https://www.hedgeco.net/news/",
         "contentType": "news"
       },
       "section": "private-equity",
@@ -415,96 +577,40 @@
         "label": "M&A & Buyouts"
       },
       "importance": 2,
-      "takeaway": "IFM has held a 49% stake in Aqualia since 2018, during which time the company has nearly doubled its EBITDA and the population it serves.",
-      "whyItMatters": "IFM's €2.9bn deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
+      "takeaway": "Net) Advent International has completed fundraising for Advent Mid-Market Private Equity, its first dedicated vehicle targeting smaller buyouts.",
+      "whyItMatters": "Advent International's $3.5 billion raise shows investors are still committing money to private equity, and a strong raise makes it easier for other managers in the strategy to raise too.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
       "beginnerNote": {
-        "term": "EBITDA",
-        "explanation": "Earnings before interest, taxes, depreciation and amortization, a common proxy for a company's operating cash flow used to price deals."
+        "term": "Leveraged buyout (LBO)",
+        "explanation": "Buying a company using a large amount of borrowed money, secured against the company's own cash flows, to amplify returns."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "f01e057d43e0",
-      "title": "VI Asset Management to acquire Tanarra Credit Partners",
-      "url": "https://privateequitywire.com/news/vi-asset-management-to-acquire-tanarra-credit-partners",
-      "publishedAt": "2026-12-18T10:10:00.000Z",
+      "id": "ee76fb03ff10",
+      "title": "Purpose Investments Inc. Announces Additional December 2026 Distributions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424746/0/en/purpose-investments-inc-announces-additional-december-2026-distributions.html",
+      "publishedAt": "2026-12-18T22:15:00.000Z",
       "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
-        "contentType": "news"
+        "id": "gnw-financials",
+        "name": "GlobeNewswire — Financials",
+        "homepage": "https://www.globenewswire.com/",
+        "contentType": "press-release"
       },
       "section": "private-equity",
       "firms": [],
       "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
+        "id": "exits",
+        "label": "Exits & Secondaries"
       },
-      "importance": 2,
-      "takeaway": "Hong Kong-based VI Asset Management has agreed to acquire the private credit business of Australian investment firm Tanarra Capital, according to a report by Bloomberg.",
-      "whyItMatters": "VI Asset Management's deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
+      "importance": 1,
+      "takeaway": "TORONTO, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Purpose Investments Inc. (“Purpose”) announces December 2026 distributions for the following open-end exchange traded funds (“the Funds”), which were not included in its press release on December 17, 2026.",
+      "whyItMatters": "The pace of exits determines when investors get cash back and how much they can recommit to new funds.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
       "beginnerNote": {
-        "term": "Private credit",
-        "explanation": "Loans made by investment funds rather than banks, usually to mid-sized companies. They often pay higher, floating interest rates."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "1b4635d7749c",
-      "title": "BNI refinances $112m Indonesian private credit deal",
-      "url": "https://privateequitywire.com/news/bni-refinances-112m-indonesian-private-credit-deal",
-      "publishedAt": "2026-12-18T10:07:00.000Z",
-      "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [],
-      "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
-      },
-      "importance": 2,
-      "takeaway": "Bank Negara Indonesia (BNI) has refinanced an AUD175m private credit facility for a holding company of Indonesian pharmaceutical business Soho Global Health, according to a report by Bloomberg.",
-      "whyItMatters": "Bank Negara Indonesia's $112m deal shows private lenders are still putting money to work in private credit, and the terms they win set the bar for returns across the strategy.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Private credit",
-        "explanation": "Loans made by investment funds rather than banks, usually to mid-sized companies. They often pay higher, floating interest rates."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "6e58d2922190",
-      "title": "Hg explores sales of software portfolio businesses",
-      "url": "https://privateequitywire.com/news/hg-explores-sales-of-software-portfolio-businesses",
-      "publishedAt": "2026-12-18T10:28:00.000Z",
-      "source": {
-        "id": "pe-wire",
-        "name": "Private Equity Wire",
-        "homepage": "https://www.privateequitywire.co.uk/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [],
-      "theme": {
-        "id": "ai-tech",
-        "label": "AI & Technology"
-      },
-      "importance": 2,
-      "takeaway": "The UK-based firm is reportedly considering divesting The Access Group’s construction business, which could be worth around £1bn, and Visma’s public sector division, which could be worth several hundred million euros.",
-      "whyItMatters": "Capital flowing into AI shapes returns across asset classes, from tech equities to power infrastructure and private credit for data centers.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Portfolio company",
-        "explanation": "A business owned by a private-equity fund."
+        "term": "Distributions (DPI)",
+        "explanation": "Cash a fund actually returns to investors. DPI (distributions to paid-in capital) measures how much cash has come back per dollar invested."
       },
       "storyType": "news",
       "aiSummarized": false
@@ -558,7 +664,7 @@
         "id": "hotels",
         "label": "Hotels & Hospitality"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "Hyatt Place Durham Southpoint credits Canary's Digital Tipping with reduced housekeeper turnover and a 6-point cleanliness score jump, from 92 to 98.",
       "whyItMatters": "Hotel values move with travel demand and room rates, so hotel news is an early read on consumer and business spending.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
@@ -586,7 +692,7 @@
         "id": "real-estate",
         "label": "Real Estate"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "Developers of the Nora District in West Palm Beach, Fla., have secured a $190 million construction loan to add a multifamily component to the 40-acre, open-air development.",
       "whyItMatters": "New apartment supply like this can hold down rents nearby once it opens, so it matters to owners and lenders of competing apartments.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
@@ -614,7 +720,7 @@
         "id": "real-estate",
         "label": "Real Estate"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "The alternative investment manager exceeded its fundraising target for its latest opportunistic CRE strategy with more than $600 million of committed capital.",
       "whyItMatters": "The $600m raise shows investors are still committing money, and a strong raise makes it easier for other managers in the strategy to raise too.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
@@ -626,119 +732,31 @@
       "aiSummarized": false
     },
     {
-      "id": "efeed39134fc",
-      "title": "Bridgewater’s China Flagship Heads Toward Its First Annual Loss After a Third Straight Monthly Decline Tests the All-Weather Approach",
-      "url": "https://hedgeco.net/news/12/2026/bridgewaters-china-flagship-heads-toward-its-first-annual-loss-after-a-third-straight-monthly-decline-tests-the-all-weather-approach.html",
-      "publishedAt": "2026-12-17T11:48:16.000Z",
+      "id": "f49d319a3d25",
+      "title": "Fold Holdings, Inc. Announces 1-for-25 Reverse Stock Split",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424666/0/en/fold-holdings-inc-announces-1-for-25-reverse-stock-split.html",
+      "publishedAt": "2026-12-18T21:00:00.000Z",
       "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
-        "contentType": "news"
-      },
-      "section": "hedge-funds",
-      "firms": [
-        "Bridgewater"
-      ],
-      "theme": {
-        "id": "macro",
-        "label": "Macro & Geopolitics"
-      },
-      "importance": 3,
-      "takeaway": "Bridgewater Associates' flagship onshore China fund may post its first annual loss since inception after a third consecutive monthly decline.",
-      "whyItMatters": "Macro shocks such as trade, growth and geopolitics change the outlook for corporate earnings, rates and risk appetite all at once.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Recession",
-        "explanation": "A broad, sustained decline in economic activity, commonly (though not officially) defined as two quarters of shrinking GDP."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "ae1ffcc68071",
-      "title": "U.S. Spot Bitcoin ETFs Extend Their Outflow Streak to Five Sessions, Shedding $1.06 Billion and Erasing the Prior Run of Inflows",
-      "url": "https://hedgeco.net/news/12/2026/u-s-spot-bitcoin-etfs-extend-their-outflow-streak-to-five-sessions-shedding-1-06-billion-and-erasing-the-prior-run-of-inflows.html",
-      "publishedAt": "2026-12-17T11:48:11.000Z",
-      "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
-        "contentType": "news"
+        "id": "gnw-financials",
+        "name": "GlobeNewswire — Financials",
+        "homepage": "https://www.globenewswire.com/",
+        "contentType": "press-release"
       },
       "section": "hedge-funds",
       "firms": [],
       "theme": {
-        "id": "earnings",
-        "label": "Earnings & AUM"
+        "id": "holdings",
+        "label": "13F & Positioning"
       },
-      "importance": 2,
-      "takeaway": "U.S. spot bitcoin exchange-traded funds posted net outflows for a fifth straight trading session on December 16.",
-      "whyItMatters": "$1.06 billion of withdrawals show investors cooling on crypto, and if outflows continue they weigh on prices and on the managers' fee income.",
+      "importance": 1,
+      "takeaway": "Split-adjusted trading expected to begin on The Nasdaq Capital Market on December 23, 2026 Split-adjusted trading expected to begin on The Nasdaq Capital Market on December 23.",
+      "whyItMatters": "Tracking big-manager holdings shows which themes professionals are leaning into, though the data is up to 45 days old when published.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
       "beginnerNote": {
-        "term": "Assets under management (AUM)",
-        "explanation": "The total market value of money a firm invests on behalf of clients. It is the main yardstick of an asset manager's size."
+        "term": "13F filing",
+        "explanation": "A quarterly SEC report listing the U.S. stocks held by managers with over $100 million. It is published up to 45 days after quarter-end and excludes short positions."
       },
       "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "5160b660cdef",
-      "title": "Long/Short Hedge Funds Cut Net Equity Exposure to the Lowest Level Since February 2009, BofA’s Fund Manager Survey Shows",
-      "url": "https://hedgeco.net/news/12/2026/long-short-hedge-funds-cut-net-equity-exposure-to-the-lowest-level-since-february-2009-bofas-fund-manager-survey-shows.html",
-      "publishedAt": "2026-12-17T11:48:10.000Z",
-      "source": {
-        "id": "hedgeco",
-        "name": "HedgeCo Networks",
-        "homepage": "https://www.hedgeco.net/news/",
-        "contentType": "news"
-      },
-      "section": "hedge-funds",
-      "firms": [],
-      "theme": {
-        "id": "hedge-funds",
-        "label": "Hedge Funds"
-      },
-      "importance": 2,
-      "takeaway": "Equity long/short hedge funds have cut their net stock exposure to the lowest level since February 2009.",
-      "whyItMatters": "Findings like this show where hedge funds is heading before it shows up in results, though one survey is a snapshot, not a trend.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Multi-strategy fund",
-        "explanation": "A hedge fund that allocates money to many independent trading teams (pods) across strategies, aiming for steady returns with tight risk limits."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "cd7b36869470",
-      "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
-      "url": "https://www.goldmansachs.com/insights/series/exchanges-at-goldman-sachs/index.html",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "source": {
-        "id": "gs-exchanges",
-        "name": "Goldman Sachs Exchanges",
-        "homepage": "https://www.goldmansachs.com/insights/podcasts/",
-        "contentType": "podcast"
-      },
-      "section": "voices",
-      "firms": [
-        "Goldman Sachs"
-      ],
-      "theme": {
-        "id": "ai-tech",
-        "label": "AI & Technology"
-      },
-      "importance": 3,
-      "takeaway": "On the Goldman Sachs Exchanges: Great Investors podcast, he notes that bonds are providing less portfolio diversification amid elevated inflation, making cash more attractive in the short run.",
-      "whyItMatters": "This take on AI comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Valuation multiple",
-        "explanation": "How expensive a company is relative to its earnings or sales, for example 12× EBITDA. Higher multiples mean investors are paying more for each dollar of profit."
-      },
-      "storyType": "podcast",
       "aiSummarized": false
     },
     {
@@ -772,36 +790,6 @@
       "aiSummarized": false
     },
     {
-      "id": "0db9bacdbf1a",
-      "title": "At The Money: Generating Income with ETF Options",
-      "url": "https://omny.fm/shows/masters-in-business/at-the-money-generating-income-with-etf-options",
-      "publishedAt": "2026-12-16T21:16:05.000Z",
-      "source": {
-        "id": "masters-in-business",
-        "name": "Masters in Business (Bloomberg podcast)",
-        "homepage": "https://www.bloomberg.com/podcasts/series/masters-in-business",
-        "contentType": "podcast"
-      },
-      "section": "voices",
-      "firms": [
-        "Goldman Sachs"
-      ],
-      "theme": {
-        "id": "voices",
-        "label": "Investor Outlook"
-      },
-      "importance": 3,
-      "takeaway": "NEOS was recently acquired by Goldman Sachs Asset Management.",
-      "whyItMatters": "ETF Options' take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
-      "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
-      "beginnerNote": {
-        "term": "Market cycle",
-        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
-      },
-      "storyType": "podcast",
-      "aiSummarized": false
-    },
-    {
       "id": "23dc30754627",
       "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
       "url": "https://omny.fm/shows/masters-in-business/japans-trillion-dollar-asset-manager-masters-in-business-with-shawn-lytle",
@@ -818,7 +806,7 @@
         "id": "voices",
         "label": "Investor Outlook"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "They discuss his early career in sports management, leading Nomura's purchase of Macquarie, steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US.",
       "whyItMatters": "Shawn Lytle's take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
       "marketContext": "Live market data was unavailable for this edition. See the Sources page for FRED links.",
@@ -832,8 +820,8 @@
   ],
   "stats": {
     "sourcesChecked": 52,
-    "sourcesOk": 33,
-    "candidates": 162,
+    "sourcesOk": 34,
+    "candidates": 104,
     "selected": 27
   }
 }
