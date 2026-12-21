@@ -1,44 +1,82 @@
 {
-  "generatedAt": "2026-12-20T15:40:32.542Z",
+  "generatedAt": "2026-12-21T19:47:08.053Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "da6ec5463f0f",
-          "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
-          "url": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
-          "publishedAt": "2026-12-20T12:02:00.000Z",
-          "teaser": "Plus, our reporter let AI agents manage her investment portfolio, and see why meatpackers are missing out on America’s protein boom.",
+          "id": "ea3e93a165bd",
+          "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
+          "url": "https://www.wsj.com/business/telecom/at-t-to-spend-75-million-on-cybersecurity-after-fcc-probe-into-data-breach-89c18fc4?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-21T19:27:00.000Z",
+          "teaser": "The company agreed to invest at least $75 million in cybersecurity enhancements, make a voluntary contribution of $15 million to the U.S. Treasury and implement a rigorous compliance plan as part of the resolution.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "072c8142bfba",
-          "title": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.",
-          "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
-          "publishedAt": "2026-12-20T00:00:00.000Z",
-          "teaser": "The agents managed my portfolio for weeks.",
+          "id": "682c93cd4cbe",
+          "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
+          "url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-21T13:30:00.000Z",
+          "teaser": "The deal could help expand bank’s auto-loan business, which has recently grown faster than its larger credit-card business.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "e91e39f82093",
+          "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+          "url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+          "publishedAt": "2026-12-21T12:06:00.000Z",
+          "teaser": "Plus, tech rally faces doubts as credit markets fail to confirm optimism.",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "8f26ec6eb553",
+          "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+          "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
+          "publishedAt": "2026-12-21T12:01:00.000Z",
+          "teaser": "DuPont agreed to acquire healthcare packaging company Nelipak from investment firm Kohlberg for about $1.63 billion in an all-cash deal.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "bcc8bc9bb646",
+          "title": "When Investors Try To Make Sense of the Unpredictable",
+          "url": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
+          "publishedAt": "2026-12-21T11:25:00.000Z",
+          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "bf360e55f9e9",
-          "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
-          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
-          "publishedAt": "2026-12-18T21:34:00.000Z",
-          "teaser": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower.",
+          "id": "6c7258b220d3",
+          "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+          "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
+          "publishedAt": "2026-12-21T10:30:00.000Z",
+          "teaser": "Elevated yield premiums on bonds are reflecting the risk that an investment boom is turning into a bust.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "7acf7033e0a1",
-          "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-          "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-          "publishedAt": "2026-12-18T19:00:00.000Z",
-          "teaser": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
+          "id": "0ad27dcd43e4",
+          "title": "IHH Healthcare Drops Pursuit of TPG’s Malaysian Hospital Assets",
+          "url": "https://www.wsj.com/business/deals/ihh-healthcare-drops-pursuit-of-tpgs-malaysian-hospital-assets-e21e559c?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-21T09:24:00.000Z",
+          "teaser": "TPG had been running the sale talks in parallel with preparations for an initial public offering of the business.",
+          "firms": [
+            "TPG"
+          ],
+          "section": "private-equity"
+        },
+        {
+          "id": "e86c09a6ae29",
+          "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
+          "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-21T08:08:00.000Z",
+          "teaser": "A consortium formed by Bouygues Telecom, the Free-iliad Group and Orange entered the binding deal in one of the biggest European telecom acquisitions in recent years.",
           "firms": [],
-          "section": "markets"
+          "section": "private-equity"
         }
       ]
     },
@@ -46,28 +84,10 @@
       "id": "ft",
       "items": [
         {
-          "id": "ed397f3fe51f",
-          "title": "Germany’s Diehl family enters race for TK Elevator business",
-          "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-19T09:35:09.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "06d95d525acd",
-          "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
-          "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-          "publishedAt": "2026-12-19T05:00:41.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "ec47a3d373c7",
-          "title": "It is back to basics for investors",
-          "url": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-18T18:00:10.000Z",
+          "id": "f004453340b4",
+          "title": "Asset Management: the year that was",
+          "url": "https://www.ft.com/content/8fcf76a5-f697-480b-8a02-331c30464ddb?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-21T06:00:03.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
@@ -78,60 +98,58 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "b40b891d23d6",
-          "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
-          "publishedAt": "2026-12-20T13:30:12.000Z",
-          "teaser": "El entusiasmo por los mercados emergentes dio paso a la cautela.",
-          "firms": [
-            "BlackRock"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "52f3a2f8069d",
-          "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
-          "publishedAt": "2026-12-20T13:30:00.000Z",
-          "teaser": "All across emerging markets, bonds and currencies were rallying as the Federal Reserve’s interest-rate cuts and the dollar’s slide sent investors hunting for bigger payouts around the globe.",
-          "firms": [
-            "BlackRock"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "e2907e9bbe90",
-          "title": "China Approves Arrests in Sick-Pig Meat Probe, Report Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
-          "publishedAt": "2026-12-20T11:31:22.000Z",
-          "teaser": "China escalated its investigation into the alleged slaughter of sick and dying pigs in the northeastern city of Harbin for meat, with prosecutors approving the arrest of 15 people, according to a local news report.",
+          "id": "6a766535cb74",
+          "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng",
+          "publishedAt": "2026-12-21T19:35:08.000Z",
+          "teaser": "China Export & Credit Insurance Corp. is in talks to help fund a proposed liquefied natural gas export facility off the coast of Argentina that would be one of the largest floating fuel terminals in the world.",
           "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "4ca5360eedbe",
+          "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+          "publishedAt": "2026-12-21T19:22:13.000Z",
+          "teaser": "Morgan Stanley’s Mike Wilson says he’s very bullish on US stocks with the recent slump clearing the path for a robust rally into 2027.",
+          "firms": [
+            "Morgan Stanley"
+          ],
           "section": "markets"
         },
         {
-          "id": "bbabd7c0f2f6",
-          "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-          "publishedAt": "2026-12-20T01:00:00.000Z",
-          "teaser": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+          "id": "5ca08acb41d9",
+          "title": "Ghana Fidelity Bank Lists on Bourse in Ghana’s Largest Bank IPO",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo",
+          "publishedAt": "2026-12-21T17:20:23.000Z",
+          "teaser": "Fidelity Bank Ghana Plc. listed on the Ghana Stock Exchange on Monday following a 1.6 billion cedi ($135 million) initial public offer that was the West African nation’s largest for a bank.",
           "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "281f52873136",
-          "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-          "publishedAt": "2026-12-19T20:00:00.000Z",
-          "teaser": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+          "id": "52ef26d19fcd",
+          "title": "Century-Old Private Debt Market Doubles in Three Years on AI",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-companies-drive-record-private-placement-sales-wider-spreads",
+          "publishedAt": "2026-12-21T16:42:33.000Z",
+          "teaser": "The usually sleepy market for high-grade private placements is kicking into a higher gear as tech companies with vast needs for capital are borrowing everywhere, and finding that this market can accommodate complex deals.",
           "firms": [],
-          "section": "hedge-funds"
+          "section": "markets"
         },
         {
-          "id": "daf0b81d259f",
-          "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-          "publishedAt": "2026-12-19T14:01:45.000Z",
-          "teaser": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago.",
+          "id": "0916ab2fbd26",
+          "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+          "publishedAt": "2026-12-21T15:30:52.000Z",
+          "teaser": "Anthropic PBC shares fell sharply Monday as investors took gains after a six-day, 33% rally leading up to its inclusion in the Nasdaq 100 Index.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "dd608e3ead9e",
+          "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
+          "publishedAt": "2026-12-21T13:15:00.000Z",
+          "teaser": "",
           "firms": [],
           "section": "markets"
         }
@@ -140,6 +158,15 @@
     {
       "id": "economist",
       "items": [
+        {
+          "id": "0ab97e6a7163",
+          "title": "How private credit toughed out its annus horribilis",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "publishedAt": "2026-12-21T13:45:56.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
         {
           "id": "62196f9d6a0d",
           "title": "Is Oracle betting the house on OpenAI?",
