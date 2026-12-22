@@ -1,88 +1,122 @@
 {
-  "generatedAt": "2026-12-21T19:47:08.053Z",
+  "generatedAt": "2026-12-22T17:30:56.535Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "ea3e93a165bd",
-          "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
-          "url": "https://www.wsj.com/business/telecom/at-t-to-spend-75-million-on-cybersecurity-after-fcc-probe-into-data-breach-89c18fc4?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-21T19:27:00.000Z",
-          "teaser": "The company agreed to invest at least $75 million in cybersecurity enhancements, make a voluntary contribution of $15 million to the U.S. Treasury and implement a rigorous compliance plan as part of the resolution.",
+          "id": "ddf17b662706",
+          "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-22T16:35:00.000Z",
+          "teaser": "Oil prices rose Tuesday, with Brent crude holding above $90 a barrel as investors weighed mounting security risks in Middle Eastern waters amid Iran’s escalating campaign against regional shipping.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "682c93cd4cbe",
-          "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
-          "url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-21T13:30:00.000Z",
-          "teaser": "The deal could help expand bank’s auto-loan business, which has recently grown faster than its larger credit-card business.",
+          "id": "f53587cf008e",
+          "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
+          "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+          "publishedAt": "2026-12-22T14:29:00.000Z",
+          "teaser": "Access Industries, the investment firm founded by billionaire Leonard Blavatnik, has agreed to buy Brian Roberts’s stake in Versant Media Group, giving it all of the company’s Class B shares and one-third of its voting power.",
           "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "e91e39f82093",
-          "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
-          "url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
-          "publishedAt": "2026-12-21T12:06:00.000Z",
-          "teaser": "Plus, tech rally faces doubts as credit markets fail to confirm optimism.",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "8f26ec6eb553",
-          "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
-          "url": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
-          "publishedAt": "2026-12-21T12:01:00.000Z",
-          "teaser": "DuPont agreed to acquire healthcare packaging company Nelipak from investment firm Kohlberg for about $1.63 billion in an all-cash deal.",
+          "id": "1c97ed791c70",
+          "title": "Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion",
+          "url": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=rss_markets_main",
+          "publishedAt": "2026-12-22T13:35:00.000Z",
+          "teaser": "Shell said the move is part of its efforts to shift its investments toward areas where it expects to see bigger returns, like its sprawling network of gas stations and convenience stores in the U.S.",
           "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "bcc8bc9bb646",
-          "title": "When Investors Try To Make Sense of the Unpredictable",
-          "url": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
-          "publishedAt": "2026-12-21T11:25:00.000Z",
-          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+          "id": "beb1947ccc87",
+          "title": "The Case For Moving Your Best Finance Employee Into a New Role",
+          "url": "https://www.wsj.com/cfo-journal/the-case-for-moving-your-best-finance-employee-into-a-new-role-91ff6c9f?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-22T12:00:00.000Z",
+          "teaser": "Plus, Congress cracks down on U.S. AI chips to China, and OpenAI will have to walk an IPO tightrope in 2027.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "6c7258b220d3",
-          "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-          "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
-          "publishedAt": "2026-12-21T10:30:00.000Z",
-          "teaser": "Elevated yield premiums on bonds are reflecting the risk that an investment boom is turning into a bust.",
+          "id": "0d61982d8d3f",
+          "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
+          "url": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-22T09:54:00.000Z",
+          "teaser": "The software group is working toward a deal to acquire Pigment, a platform that uses artificial intelligence to help companies plan their operations.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "0ad27dcd43e4",
-          "title": "IHH Healthcare Drops Pursuit of TPG’s Malaysian Hospital Assets",
-          "url": "https://www.wsj.com/business/deals/ihh-healthcare-drops-pursuit-of-tpgs-malaysian-hospital-assets-e21e559c?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-21T09:24:00.000Z",
-          "teaser": "TPG had been running the sale talks in parallel with preparations for an initial public offering of the business.",
-          "firms": [
-            "TPG"
-          ],
+          "id": "ccf1846df558",
+          "title": "Oil Still Biggest Swing Factor for Asian Macro Outlook",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
+          "publishedAt": "2026-12-22T09:49:00.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "be5cf765ffa1",
+          "title": "France’s Safran Signs $570 Million Deal for American Engine-Parts Maker TGS",
+          "url": "https://www.wsj.com/business/deals/frances-safran-signs-570-million-deal-for-american-engine-parts-maker-tgs-39662387?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-22T07:27:00.000Z",
+          "teaser": "The French company agreed to acquire Triumph Geared Solutions, boosting its exposure to the American defense market.",
+          "firms": [],
           "section": "private-equity"
         },
         {
-          "id": "e86c09a6ae29",
-          "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
-          "url": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-21T08:08:00.000Z",
-          "teaser": "A consortium formed by Bouygues Telecom, the Free-iliad Group and Orange entered the binding deal in one of the biggest European telecom acquisitions in recent years.",
+          "id": "f3d5921e44c4",
+          "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally",
+          "url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8?mod=rss_markets_main",
+          "publishedAt": "2026-12-22T04:49:00.000Z",
+          "teaser": "Meanwhile, crude oil futures gave up earlier gains as markets weighed 2027 surplus expectations against ongoing attacks on ships in the Middle East.",
           "firms": [],
-          "section": "private-equity"
+          "section": "markets"
         }
       ]
     },
     {
       "id": "ft",
       "items": [
+        {
+          "id": "33b4a468baca",
+          "title": "Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant",
+          "url": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-22T16:07:23.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "acec65512da5",
+          "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+          "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-22T13:18:48.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "c402bdab08c4",
+          "title": "Italian agribusiness group explores London IPO of international division",
+          "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-22T05:00:23.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "83996f98e2af",
+          "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+          "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-22T01:40:53.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "f004453340b4",
           "title": "Asset Management: the year that was",
@@ -98,58 +132,56 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "6a766535cb74",
-          "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng",
-          "publishedAt": "2026-12-21T19:35:08.000Z",
-          "teaser": "China Export & Credit Insurance Corp. is in talks to help fund a proposed liquefied natural gas export facility off the coast of Argentina that would be one of the largest floating fuel terminals in the world.",
+          "id": "845a27a89f19",
+          "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
+          "publishedAt": "2026-12-22T16:49:20.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "fe0d96b18087",
+          "title": "Kast Scores Another Win as Chile Passes Capital Markets Overhaul",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul",
+          "publishedAt": "2026-12-22T16:44:27.000Z",
+          "teaser": "Chile President José Antonio Kast’s administration steamrolled another flagship economic bill through Congress on Tuesday when the Lower House gave final approval to an overhaul of capital markets.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "474874197b8f",
+          "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
+          "publishedAt": "2026-12-22T15:15:00.000Z",
+          "teaser": "Canadian stocks are heading toward their fourth straight year of gains — a rare winning streak that may have more room to run — as an unraveling global AI trade and an infrastructure push cause investors to pile into old economy sectors.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "3e5d25340206",
+          "title": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mozambique-says-imf-deal-held-up-by-civil-servant-reforms",
+          "publishedAt": "2026-12-22T14:44:47.000Z",
+          "teaser": "Mozambique’s long-awaited deal for a new International Monetary Fund program has been delayed because the Washington-based lender’s reform proposals clash with local legal requirements, with authorities now targeting a deal by March.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "73bbc8e4828f",
+          "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/silver-point-s-michael-gatto-steps-back-from-private-credit-role",
+          "publishedAt": "2026-12-22T13:30:00.000Z",
+          "teaser": "Michael Gatto is stepping back from his role leading private credit and restructuring at Silver Point Capital to be the firm’s vice chairman, according to an investor letter seen by Bloomberg.",
           "firms": [],
           "section": "private-markets"
         },
         {
-          "id": "4ca5360eedbe",
-          "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
-          "publishedAt": "2026-12-21T19:22:13.000Z",
-          "teaser": "Morgan Stanley’s Mike Wilson says he’s very bullish on US stocks with the recent slump clearing the path for a robust rally into 2027.",
-          "firms": [
-            "Morgan Stanley"
-          ],
-          "section": "markets"
-        },
-        {
-          "id": "5ca08acb41d9",
-          "title": "Ghana Fidelity Bank Lists on Bourse in Ghana’s Largest Bank IPO",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo",
-          "publishedAt": "2026-12-21T17:20:23.000Z",
-          "teaser": "Fidelity Bank Ghana Plc. listed on the Ghana Stock Exchange on Monday following a 1.6 billion cedi ($135 million) initial public offer that was the West African nation’s largest for a bank.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "52ef26d19fcd",
-          "title": "Century-Old Private Debt Market Doubles in Three Years on AI",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-companies-drive-record-private-placement-sales-wider-spreads",
-          "publishedAt": "2026-12-21T16:42:33.000Z",
-          "teaser": "The usually sleepy market for high-grade private placements is kicking into a higher gear as tech companies with vast needs for capital are borrowing everywhere, and finding that this market can accommodate complex deals.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "0916ab2fbd26",
-          "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-          "publishedAt": "2026-12-21T15:30:52.000Z",
-          "teaser": "Anthropic PBC shares fell sharply Monday as investors took gains after a six-day, 33% rally leading up to its inclusion in the Nasdaq 100 Index.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "dd608e3ead9e",
-          "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
-          "publishedAt": "2026-12-21T13:15:00.000Z",
-          "teaser": "",
+          "id": "c409f9dcbe44",
+          "title": "India Drops Rule Making Global Funds Reveal Ultimate Owners",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors",
+          "publishedAt": "2026-12-22T12:57:40.000Z",
+          "teaser": "India’s markets regulator on Tuesday approved the removal of some additional disclosure requirements for foreign portfolio investors, as it steps up efforts to attract overseas flows.",
           "firms": [],
           "section": "markets"
         }
@@ -166,15 +198,6 @@
           "teaser": "",
           "firms": [],
           "section": "private-markets"
-        },
-        {
-          "id": "62196f9d6a0d",
-          "title": "Is Oracle betting the house on OpenAI?",
-          "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
-          "publishedAt": "2026-12-15T04:23:32.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     }
