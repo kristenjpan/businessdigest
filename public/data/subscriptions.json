@@ -1,79 +1,81 @@
 {
-  "generatedAt": "2026-12-22T17:30:56.535Z",
+  "generatedAt": "2026-12-23T17:12:47.180Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "ddf17b662706",
-          "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-22T16:35:00.000Z",
-          "teaser": "Oil prices rose Tuesday, with Brent crude holding above $90 a barrel as investors weighed mounting security risks in Middle Eastern waters amid Iran’s escalating campaign against regional shipping.",
+          "id": "1c4541fc8f97",
+          "title": "How AI Is Changing KPMG’s Auditing Process",
+          "url": "https://www.wsj.com/cfo-journal/how-ai-is-changing-kpmgs-auditing-process-0df6bedf?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-23T12:01:00.000Z",
+          "teaser": "Plus: S&P Global Ratings lowers its long-term issuer credit rating on Nvidia.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "f53587cf008e",
-          "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
-          "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
-          "publishedAt": "2026-12-22T14:29:00.000Z",
-          "teaser": "Access Industries, the investment firm founded by billionaire Leonard Blavatnik, has agreed to buy Brian Roberts’s stake in Versant Media Group, giving it all of the company’s Class B shares and one-third of its voting power.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "1c97ed791c70",
-          "title": "Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion",
-          "url": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=rss_markets_main",
-          "publishedAt": "2026-12-22T13:35:00.000Z",
-          "teaser": "Shell said the move is part of its efforts to shift its investments toward areas where it expects to see bigger returns, like its sprawling network of gas stations and convenience stores in the U.S.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "beb1947ccc87",
-          "title": "The Case For Moving Your Best Finance Employee Into a New Role",
-          "url": "https://www.wsj.com/cfo-journal/the-case-for-moving-your-best-finance-employee-into-a-new-role-91ff6c9f?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-22T12:00:00.000Z",
-          "teaser": "Plus, Congress cracks down on U.S. AI chips to China, and OpenAI will have to walk an IPO tightrope in 2027.",
+          "id": "29b451b452c2",
+          "title": "U.S. Economic Sanctions Haven’t Fazed Its Global Adversaries",
+          "url": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main",
+          "publishedAt": "2026-12-23T11:36:00.000Z",
+          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "0d61982d8d3f",
-          "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
-          "url": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-22T09:54:00.000Z",
-          "teaser": "The software group is working toward a deal to acquire Pigment, a platform that uses artificial intelligence to help companies plan their operations.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "ccf1846df558",
-          "title": "Oil Still Biggest Swing Factor for Asian Macro Outlook",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
-          "publishedAt": "2026-12-22T09:49:00.000Z",
+          "id": "9a9ba10cfa65",
+          "title": "Great Investing Expectations Are Boosting America’s Economy",
+          "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
+          "publishedAt": "2026-12-23T11:31:00.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "be5cf765ffa1",
-          "title": "France’s Safran Signs $570 Million Deal for American Engine-Parts Maker TGS",
-          "url": "https://www.wsj.com/business/deals/frances-safran-signs-570-million-deal-for-american-engine-parts-maker-tgs-39662387?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-22T07:27:00.000Z",
-          "teaser": "The French company agreed to acquire Triumph Geared Solutions, boosting its exposure to the American defense market.",
+          "id": "abba38e56f15",
+          "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
+          "url": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
+          "publishedAt": "2026-12-23T10:50:00.000Z",
+          "teaser": "Plus, Wall Street is cashing in like never before on an Asian stock boom, and our travel columnist shares how she leveled up her loyalty status in two quick Vegas trips.",
           "firms": [],
-          "section": "private-equity"
+          "section": "markets"
         },
         {
-          "id": "f3d5921e44c4",
-          "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally",
-          "url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8?mod=rss_markets_main",
-          "publishedAt": "2026-12-22T04:49:00.000Z",
-          "teaser": "Meanwhile, crude oil futures gave up earlier gains as markets weighed 2027 surplus expectations against ongoing attacks on ships in the Middle East.",
+          "id": "b9c95b476198",
+          "title": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims",
+          "url": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-23T01:00:00.000Z",
+          "teaser": "A bumper year in the oil patch enabled the British energy company to fund a trust to fulfill its remaining obligations tied to its 2010 disaster.",
           "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "50a82ffa9d46",
+          "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+          "url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-23T01:00:00.000Z",
+          "teaser": "Google and FedEx have been investigating how shipments arrived without the devices.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "53eb3b5c0dd9",
+          "title": "S&P Lowers Nvidia’s Credit Rating",
+          "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-22T21:45:00.000Z",
+          "teaser": "The company pointed to investigations into internal controls at the chip maker.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "639b27583cbb",
+          "title": "Opinion | Musk Sets an Example for the Buffetts",
+          "url": "https://www.wsj.com/opinion/musk-sets-an-example-for-the-buffetts-011d387b?mod=rss_markets_main",
+          "publishedAt": "2026-12-22T20:58:00.000Z",
+          "teaser": "Why not put Berkshire Hathaway shares into the Trump Accounts of every eligible child?",
+          "firms": [
+            "Berkshire"
+          ],
           "section": "markets"
         }
       ]
@@ -82,13 +84,22 @@
       "id": "ft",
       "items": [
         {
-          "id": "33b4a468baca",
-          "title": "Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant",
-          "url": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-22T16:07:23.000Z",
+          "id": "c9ad87e8c990",
+          "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-23T05:00:22.000Z",
           "teaser": "",
           "firms": [],
-          "section": "private-equity"
+          "section": "markets"
+        },
+        {
+          "id": "4264a29d0152",
+          "title": "Chinese investors pile back into US stocks",
+          "url": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-23T04:07:40.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
         },
         {
           "id": "acec65512da5",
@@ -116,15 +127,6 @@
           "teaser": "",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "f004453340b4",
-          "title": "Asset Management: the year that was",
-          "url": "https://www.ft.com/content/8fcf76a5-f697-480b-8a02-331c30464ddb?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-21T06:00:03.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
@@ -132,56 +134,40 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "845a27a89f19",
-          "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
-          "publishedAt": "2026-12-22T16:49:20.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "fe0d96b18087",
-          "title": "Kast Scores Another Win as Chile Passes Capital Markets Overhaul",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul",
-          "publishedAt": "2026-12-22T16:44:27.000Z",
-          "teaser": "Chile President José Antonio Kast’s administration steamrolled another flagship economic bill through Congress on Tuesday when the Lower House gave final approval to an overhaul of capital markets.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "474874197b8f",
-          "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
-          "publishedAt": "2026-12-22T15:15:00.000Z",
-          "teaser": "Canadian stocks are heading toward their fourth straight year of gains — a rare winning streak that may have more room to run — as an unraveling global AI trade and an infrastructure push cause investors to pile into old economy sectors.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "3e5d25340206",
-          "title": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mozambique-says-imf-deal-held-up-by-civil-servant-reforms",
-          "publishedAt": "2026-12-22T14:44:47.000Z",
-          "teaser": "Mozambique’s long-awaited deal for a new International Monetary Fund program has been delayed because the Washington-based lender’s reform proposals clash with local legal requirements, with authorities now targeting a deal by March.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "73bbc8e4828f",
-          "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/silver-point-s-michael-gatto-steps-back-from-private-credit-role",
-          "publishedAt": "2026-12-22T13:30:00.000Z",
-          "teaser": "Michael Gatto is stepping back from his role leading private credit and restructuring at Silver Point Capital to be the firm’s vice chairman, according to an investor letter seen by Bloomberg.",
-          "firms": [],
+          "id": "5e8e94eca7d6",
+          "title": "Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/insurer-santa-lucia-is-said-in-talks-to-buy-elliott-s-medvida",
+          "publishedAt": "2026-12-23T16:11:46.000Z",
+          "teaser": "Spanish insurer Santa Lucía is in talks to acquire smaller rival Medvida Partners from Elliott Investment Management LP, according to people familiar with the matter.",
+          "firms": [
+            "Elliott"
+          ],
           "section": "private-markets"
         },
         {
-          "id": "c409f9dcbe44",
-          "title": "India Drops Rule Making Global Funds Reveal Ultimate Owners",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors",
-          "publishedAt": "2026-12-22T12:57:40.000Z",
-          "teaser": "India’s markets regulator on Tuesday approved the removal of some additional disclosure requirements for foreign portfolio investors, as it steps up efforts to attract overseas flows.",
+          "id": "b5ff8e53a5c3",
+          "title": "Marvell-Lumentum Advisers Set for More Than $200 Million Pay Day",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/marvell-lumentum-advisers-set-for-more-than-200-million-pay-day",
+          "publishedAt": "2026-12-23T15:09:25.000Z",
+          "teaser": "Advisers working on the agreed $115 billion merger of Marvell Technology Inc. and Lumentum Holdings Inc. stand to earn more than $200 million in fees.",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "ab28de08be29",
+          "title": "Mizuho Seeks to Bring More US Stock Deals to Japan Households",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/mizuho-seeks-to-bring-more-us-stock-deals-to-japan-households",
+          "publishedAt": "2026-12-23T15:00:01.000Z",
+          "teaser": "Mizuho Financial Group Inc.’s brokerage arm is looking to bring more US share offerings to Japan’s individual investors, building on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic PBC and SpaceX.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "e3516abb5d59",
+          "title": "Rates Traders’ Margin Costs Seen Tumbling in US Clearing Revamp",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/margin-costs-to-tumble-on-fed-rate-bets-in-us-clearing-revamp",
+          "publishedAt": "2026-12-23T15:00:00.000Z",
+          "teaser": "The two biggest firms clearing trades in the Treasuries market plan to expand a program that would let investors betting on the direction of US interest rates slash the collateral they put up by as much as 80%.",
           "firms": [],
           "section": "markets"
         }
