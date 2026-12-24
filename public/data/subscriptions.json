@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-23T17:12:47.180Z",
+  "generatedAt": "2026-12-24T17:13:19.076Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
+        {
+          "id": "fd357aa3d5b6",
+          "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
+          "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+          "publishedAt": "2026-12-24T11:22:00.000Z",
+          "teaser": "The dollar rose to 161.98 yen.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "5d1da90b1167",
+          "title": "Four Charts That Defined Investing This Year",
+          "url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main",
+          "publishedAt": "2026-12-24T11:21:00.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "edea02778677",
+          "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+          "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+          "publishedAt": "2026-12-24T05:29:00.000Z",
+          "teaser": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "08ab3933d6b3",
+          "title": "The New Shopping Scam: Fake Websites",
+          "url": "https://www.wsj.com/business/retail/the-new-shopping-scam-fake-websites-ae67440a?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-23T23:00:00.000Z",
+          "teaser": "Unsuspecting consumers are giving credit-card numbers and other sensitive information to counterfeit Amazon, Walmart and other sites.",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "1c4541fc8f97",
           "title": "How AI Is Changing KPMG’s Auditing Process",
@@ -32,50 +68,12 @@
           "section": "markets"
         },
         {
-          "id": "abba38e56f15",
-          "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
-          "url": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
-          "publishedAt": "2026-12-23T10:50:00.000Z",
-          "teaser": "Plus, Wall Street is cashing in like never before on an Asian stock boom, and our travel columnist shares how she leveled up her loyalty status in two quick Vegas trips.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "b9c95b476198",
-          "title": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims",
-          "url": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-23T01:00:00.000Z",
-          "teaser": "A bumper year in the oil patch enabled the British energy company to fund a trust to fulfill its remaining obligations tied to its 2010 disaster.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
           "id": "50a82ffa9d46",
           "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
           "url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
           "publishedAt": "2026-12-23T01:00:00.000Z",
           "teaser": "Google and FedEx have been investigating how shipments arrived without the devices.",
           "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "53eb3b5c0dd9",
-          "title": "S&P Lowers Nvidia’s Credit Rating",
-          "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-22T21:45:00.000Z",
-          "teaser": "The company pointed to investigations into internal controls at the chip maker.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "639b27583cbb",
-          "title": "Opinion | Musk Sets an Example for the Buffetts",
-          "url": "https://www.wsj.com/opinion/musk-sets-an-example-for-the-buffetts-011d387b?mod=rss_markets_main",
-          "publishedAt": "2026-12-22T20:58:00.000Z",
-          "teaser": "Why not put Berkshire Hathaway shares into the Trump Accounts of every eligible child?",
-          "firms": [
-            "Berkshire"
-          ],
           "section": "markets"
         }
       ]
@@ -84,10 +82,46 @@
       "id": "ft",
       "items": [
         {
-          "id": "c9ad87e8c990",
-          "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
-          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-23T05:00:22.000Z",
+          "id": "c9e9dc4c6ffa",
+          "title": "Embattled asset managers notch up record dealmaking streak",
+          "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-24T13:00:08.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "b261c1c37e7a",
+          "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+          "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-24T06:07:06.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "2c7214592831",
+          "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
+          "url": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-24T05:00:09.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "5fa4989614f8",
+          "title": "The SpaceX moonshot | FT Film",
+          "url": "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-24T05:00:00.000Z",
+          "teaser": "SpaceX's $1.8tn IPO: can Musk deliver?",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "cf060582571d",
+          "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+          "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-23T19:28:30.000Z",
           "teaser": "",
           "firms": [],
           "section": "markets"
@@ -100,33 +134,6 @@
           "teaser": "",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "acec65512da5",
-          "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
-          "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-22T13:18:48.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "c402bdab08c4",
-          "title": "Italian agribusiness group explores London IPO of international division",
-          "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-22T05:00:23.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "83996f98e2af",
-          "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
-          "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-22T01:40:53.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
@@ -134,42 +141,46 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "5e8e94eca7d6",
-          "title": "Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/insurer-santa-lucia-is-said-in-talks-to-buy-elliott-s-medvida",
-          "publishedAt": "2026-12-23T16:11:46.000Z",
-          "teaser": "Spanish insurer Santa Lucía is in talks to acquire smaller rival Medvida Partners from Elliott Investment Management LP, according to people familiar with the matter.",
-          "firms": [
-            "Elliott"
-          ],
-          "section": "private-markets"
+          "id": "5377a6e301d3",
+          "title": "National Sovereignty for Sale",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
+          "publishedAt": "2026-12-24T15:30:01.000Z",
+          "teaser": "Citizenship by investment and the dream of “Monaco-Dubai of the Caribbean.”",
+          "firms": [],
+          "section": "markets"
         },
         {
-          "id": "b5ff8e53a5c3",
-          "title": "Marvell-Lumentum Advisers Set for More Than $200 Million Pay Day",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/marvell-lumentum-advisers-set-for-more-than-200-million-pay-day",
-          "publishedAt": "2026-12-23T15:09:25.000Z",
-          "teaser": "Advisers working on the agreed $115 billion merger of Marvell Technology Inc. and Lumentum Holdings Inc. stand to earn more than $200 million in fees.",
-          "firms": [],
+          "id": "6a27c486a91c",
+          "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
+          "publishedAt": "2026-12-24T15:28:18.000Z",
+          "teaser": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
+          "firms": [
+            "Carlyle"
+          ],
           "section": "private-equity"
         },
         {
-          "id": "ab28de08be29",
-          "title": "Mizuho Seeks to Bring More US Stock Deals to Japan Households",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/mizuho-seeks-to-bring-more-us-stock-deals-to-japan-households",
-          "publishedAt": "2026-12-23T15:00:01.000Z",
-          "teaser": "Mizuho Financial Group Inc.’s brokerage arm is looking to bring more US share offerings to Japan’s individual investors, building on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic PBC and SpaceX.",
-          "firms": [],
+          "id": "a86cf7af2207",
+          "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+          "publishedAt": "2026-12-24T15:00:00.000Z",
+          "teaser": "Mitsubishi UFJ Financial Group Inc. aims to boost revenue from its main brokerage arm’s Japan operations by more than 40% over the next three years by further leveraging its alliance with Morgan Stanley, a senior executive said.",
+          "firms": [
+            "Morgan Stanley"
+          ],
           "section": "markets"
         },
         {
-          "id": "e3516abb5d59",
-          "title": "Rates Traders’ Margin Costs Seen Tumbling in US Clearing Revamp",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/margin-costs-to-tumble-on-fed-rate-bets-in-us-clearing-revamp",
-          "publishedAt": "2026-12-23T15:00:00.000Z",
-          "teaser": "The two biggest firms clearing trades in the Treasuries market plan to expand a program that would let investors betting on the direction of US interest rates slash the collateral they put up by as much as 80%.",
-          "firms": [],
-          "section": "markets"
+          "id": "4d2139f49097",
+          "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
+          "publishedAt": "2026-12-24T13:04:22.000Z",
+          "teaser": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
+          "firms": [
+            "Ares"
+          ],
+          "section": "private-markets"
         }
       ]
     },
