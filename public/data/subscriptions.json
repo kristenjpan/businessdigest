@@ -1,15 +1,24 @@
 {
-  "generatedAt": "2026-12-24T17:13:19.076Z",
+  "generatedAt": "2026-12-25T17:12:24.251Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "fd357aa3d5b6",
-          "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
-          "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-          "publishedAt": "2026-12-24T11:22:00.000Z",
-          "teaser": "The dollar rose to 161.98 yen.",
+          "id": "f47f516c27c9",
+          "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+          "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+          "publishedAt": "2026-12-25T10:30:00.000Z",
+          "teaser": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
+          "firms": [],
+          "section": "hedge-funds"
+        },
+        {
+          "id": "20c449d9c496",
+          "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+          "publishedAt": "2026-12-24T18:42:00.000Z",
+          "teaser": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as investors cheered a six-month extension of the White House’s trade truce with China.",
           "firms": [],
           "section": "markets"
         },
@@ -39,48 +48,30 @@
           "teaser": "Unsuspecting consumers are giving credit-card numbers and other sensitive information to counterfeit Amazon, Walmart and other sites.",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "1c4541fc8f97",
-          "title": "How AI Is Changing KPMG’s Auditing Process",
-          "url": "https://www.wsj.com/cfo-journal/how-ai-is-changing-kpmgs-auditing-process-0df6bedf?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-23T12:01:00.000Z",
-          "teaser": "Plus: S&P Global Ratings lowers its long-term issuer credit rating on Nvidia.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "29b451b452c2",
-          "title": "U.S. Economic Sanctions Haven’t Fazed Its Global Adversaries",
-          "url": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main",
-          "publishedAt": "2026-12-23T11:36:00.000Z",
-          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "9a9ba10cfa65",
-          "title": "Great Investing Expectations Are Boosting America’s Economy",
-          "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
-          "publishedAt": "2026-12-23T11:31:00.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "50a82ffa9d46",
-          "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
-          "url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-23T01:00:00.000Z",
-          "teaser": "Google and FedEx have been investigating how shipments arrived without the devices.",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
     {
       "id": "ft",
       "items": [
+        {
+          "id": "5a6588cb49dd",
+          "title": "Wine investors toast gains after three years in the red",
+          "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-25T05:00:18.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "fb4680330a4d",
+          "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+          "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-25T05:00:18.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
         {
           "id": "c9e9dc4c6ffa",
           "title": "Embattled asset managers notch up record dealmaking streak",
@@ -100,15 +91,6 @@
           "section": "markets"
         },
         {
-          "id": "2c7214592831",
-          "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
-          "url": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-24T05:00:09.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
           "id": "5fa4989614f8",
           "title": "The SpaceX moonshot | FT Film",
           "url": "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1",
@@ -125,15 +107,6 @@
           "teaser": "",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "4264a29d0152",
-          "title": "Chinese investors pile back into US stocks",
-          "url": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-23T04:07:40.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
@@ -141,46 +114,40 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "5377a6e301d3",
-          "title": "National Sovereignty for Sale",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
-          "publishedAt": "2026-12-24T15:30:01.000Z",
-          "teaser": "Citizenship by investment and the dream of “Monaco-Dubai of the Caribbean.”",
+          "id": "f05441024efb",
+          "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+          "publishedAt": "2026-12-25T11:06:16.000Z",
+          "teaser": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "6a27c486a91c",
-          "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
-          "publishedAt": "2026-12-24T15:28:18.000Z",
-          "teaser": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
-          "firms": [
-            "Carlyle"
-          ],
-          "section": "private-equity"
-        },
-        {
-          "id": "a86cf7af2207",
-          "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-          "publishedAt": "2026-12-24T15:00:00.000Z",
-          "teaser": "Mitsubishi UFJ Financial Group Inc. aims to boost revenue from its main brokerage arm’s Japan operations by more than 40% over the next three years by further leveraging its alliance with Morgan Stanley, a senior executive said.",
-          "firms": [
-            "Morgan Stanley"
-          ],
+          "id": "b0e21ca8ff60",
+          "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+          "publishedAt": "2026-12-25T05:08:12.000Z",
+          "teaser": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
+          "firms": [],
           "section": "markets"
         },
         {
-          "id": "4d2139f49097",
-          "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-          "publishedAt": "2026-12-24T13:04:22.000Z",
-          "teaser": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
-          "firms": [
-            "Ares"
-          ],
-          "section": "private-markets"
+          "id": "3e3c8aaf1a2a",
+          "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+          "publishedAt": "2026-12-24T23:31:33.000Z",
+          "teaser": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "ad24698e5c5b",
+          "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+          "publishedAt": "2026-12-24T10:31:09.000Z",
+          "teaser": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
+          "firms": [],
+          "section": "markets"
         }
       ]
     },
