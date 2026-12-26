@@ -1,33 +1,23 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T17:12:24.251Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T16:17:19.576Z",
   "engine": "rules-v5",
-  "edition": 92,
+  "edition": 93,
   "brief": {
     "headline": "Carlyle-Backed Quest Global Files Draft Papers With SEBI for Up to $1.16 Billion India IPO",
     "bullets": [
       "Exits & Secondaries: Net) Carlyle-backed engineering research and development services provider Quest Global filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India on Dec. 24 for an initial public offering of up to?10,766 crore.",
       "Earnings & AUM: Net) U.S. spot Bitcoin exchange-traded funds recorded $281.7 million in net inflows on Christmas Eve, marking their strongest single-day showing since Dec. 8 and snapping a stretch of early-week redemptions, according to Farside Investors data reported Dec. 25.",
-      "Real Estate: TF Cornerstone has spent a whopping $224.5 million to acquire an entire warehouse at 930 Flushing Avenue in Bushwick, Brooklyn, from Read Property Group, property records show.",
-      "Fundraising: Net) Stockholm-based impact and thematic buyout firm Summa Equity has reportedly reached a €1 billion first close for its fourth flagship vehicle, Summa Equity Fund IV, putting the manager halfway toward its €2 billion target.",
-      "Private Credit: Across the roughly $1.8 trillion asset class."
+      "Regulation & Policy: The new deduction could help millions of people reap some tax savings when they donate money to charity.",
+      "Earnings & AUM: Nvidia and Micron are poised to lift S&P 500 profit growth for one more year.",
+      "Private Markets: SHANGHAI, Dec. 26, 2026 /PRNewswire/ -- Industry research plays an important role in strengthening capital markets and supporting the development of emerging industries."
     ],
     "marketRead": "Bottom line: calm volatility and open credit markets are a supportive backdrop for dealmaking, fundraising and exits. The S&P 500 stands at 7,378.44 (up 0.8% on the prior reading) and the VIX is 15.7, a normal-volatility reading. The effective fed funds rate is 4.14%, the 10-year Treasury yield is 5.02% (unchanged on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). High-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading).",
     "themes": [
       {
-        "id": "real-estate",
-        "label": "Real Estate",
-        "count": 4
-      },
-      {
-        "id": "deals",
-        "label": "M&A & Buyouts",
-        "count": 4
-      },
-      {
         "id": "voices",
         "label": "Investor Outlook",
-        "count": 4
+        "count": 5
       },
       {
         "id": "regulation",
@@ -40,8 +30,18 @@
         "count": 3
       },
       {
-        "id": "private-credit",
-        "label": "Private Credit",
+        "id": "deals",
+        "label": "M&A & Buyouts",
+        "count": 3
+      },
+      {
+        "id": "real-estate",
+        "label": "Real Estate",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "label": "Earnings & AUM",
         "count": 2
       }
     ]
@@ -744,14 +744,14 @@
   "topStoryIds": [
     "def312f5b36b",
     "2dace6c74ae9",
-    "8ee0d8330e7c"
+    "2edd9cdecac8"
   ],
   "items": [
     {
-      "id": "959ac01a4b12",
-      "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-      "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-25T10:05:00.000Z",
+      "id": "2edd9cdecac8",
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+      "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-26T15:42:00.000Z",
       "source": {
         "id": "marketwatch-top",
         "name": "MarketWatch — Top Stories",
@@ -761,25 +761,53 @@
       "section": "markets",
       "firms": [],
       "theme": {
-        "id": "real-estate",
-        "label": "Real Estate"
+        "id": "regulation",
+        "label": "Regulation & Policy"
       },
       "importance": 2,
-      "takeaway": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary.",
-      "whyItMatters": "Real estate trends reveal where demand is strong (data centers, logistics, housing) and where it is weak (older offices).",
-      "marketContext": "The 10-year Treasury yield is 5.02% (unchanged on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 24.)",
+      "takeaway": "The new deduction could help millions of people reap some tax savings when they donate money to charity.",
+      "whyItMatters": "Regulatory scrutiny of private funds is rising as the industry grows; new rules often reshape fees, disclosure and access.",
+      "marketContext": "The VIX is 15.7, a normal-volatility reading and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 24.)",
       "beginnerNote": {
-        "term": "Cap rate",
-        "explanation": "A property's yearly net operating income divided by its price. A building earning $5 million a year that sells for $100 million has a 5% cap rate. A lower cap rate means a higher price, and cap rates tend to rise when interest rates rise."
+        "term": "Accredited investor",
+        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
       },
       "storyType": "news",
       "aiSummarized": false
     },
     {
-      "id": "61a51489e8d8",
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-24T19:08:00.000Z",
+      "id": "1381eb28d3a6",
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-26T13:01:00.000Z",
+      "source": {
+        "id": "marketwatch-top",
+        "name": "MarketWatch — Top Stories",
+        "homepage": "https://www.marketwatch.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "earnings",
+        "label": "Earnings & AUM"
+      },
+      "importance": 2,
+      "takeaway": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year.",
+      "whyItMatters": "These results reset expectations for AI, and a big surprise either way changes how investors value similar public and private companies.",
+      "marketContext": "The S&P 500 stands at 7,378.44 (up 0.8% on the prior reading) and the VIX is 15.7, a normal-volatility reading. Steady public markets keep the IPO window open and support private-company valuations. (FRED data as of Dec 24.)",
+      "beginnerNote": {
+        "term": "Assets under management (AUM)",
+        "explanation": "The total market value of money a firm invests on behalf of clients. It is the main yardstick of an asset manager's size."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "af7d21ae5506",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-25T20:30:00.000Z",
       "source": {
         "id": "marketwatch-top",
         "name": "MarketWatch — Top Stories",
@@ -793,42 +821,14 @@
         "label": "AI & Technology"
       },
       "importance": 2,
-      "takeaway": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "whyItMatters": "AI is the dominant investment theme of the cycle, driving public-market leadership, data-center demand and venture valuations.",
+      "takeaway": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "whyItMatters": "Capital flowing into AI shapes returns across asset classes, from tech equities to power infrastructure and private credit for data centers.",
       "marketContext": "The S&P 500 stands at 7,378.44 (up 0.8% on the prior reading) and the VIX is 15.7, a normal-volatility reading. Steady public markets keep the IPO window open and support private-company valuations. (FRED data as of Dec 24.)",
       "beginnerNote": {
         "term": "Valuation multiple",
         "explanation": "How expensive a company is relative to its earnings or sales, for example 12× EBITDA. Higher multiples mean investors are paying more for each dollar of profit."
       },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "809170173d40",
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-24T21:00:00.000Z",
-      "source": {
-        "id": "marketwatch-top",
-        "name": "MarketWatch — Top Stories",
-        "homepage": "https://www.marketwatch.com/",
-        "contentType": "news"
-      },
-      "section": "markets",
-      "firms": [],
-      "theme": {
-        "id": "markets",
-        "label": "Market Moves"
-      },
-      "importance": 2,
-      "takeaway": "Friday, Dec. 25, will see plenty of closures for the holiday.",
-      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
-      "marketContext": "The VIX is 15.7, a normal-volatility reading and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 24.)",
-      "beginnerNote": {
-        "term": "Volatility (VIX)",
-        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
-      },
-      "storyType": "news",
+      "storyType": "quote",
       "aiSummarized": false
     },
     {
@@ -888,6 +888,62 @@
       "aiSummarized": false
     },
     {
+      "id": "ace035aa0925",
+      "title": "Outlook 2027: Gracy Chen, Bitget",
+      "url": "https://www.marketsmedia.com/outlook-2027-gracy-chen-bitget/",
+      "publishedAt": "2026-12-24T15:03:55.000Z",
+      "source": {
+        "id": "markets-media",
+        "name": "Markets Media",
+        "homepage": "https://www.marketsmedia.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "voices",
+        "label": "Investor Outlook"
+      },
+      "importance": 1,
+      "takeaway": "A 2026 shift was traders refusing to stay inside one asset class.",
+      "whyItMatters": "This view is a useful benchmark from someone close to the market, but it is a forecast to weigh against your own, not a guarantee.",
+      "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 5.02% (unchanged on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 24.)",
+      "beginnerNote": {
+        "term": "Market cycle",
+        "explanation": "The recurring pattern of expansion, peak, downturn and recovery in markets. Investors like Howard Marks argue that knowing where you are in the cycle matters more than prediction."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "62168159ccdf",
+      "title": "Clear Street Cuts Equity Research",
+      "url": "https://www.marketsmedia.com/clear-street-cuts-equity-research/",
+      "publishedAt": "2026-12-24T14:36:54.000Z",
+      "source": {
+        "id": "markets-media",
+        "name": "Markets Media",
+        "homepage": "https://www.marketsmedia.com/",
+        "contentType": "news"
+      },
+      "section": "markets",
+      "firms": [],
+      "theme": {
+        "id": "markets",
+        "label": "Market Moves"
+      },
+      "importance": 1,
+      "takeaway": "The fintech and brokerage concern launched the business in November 2024.",
+      "whyItMatters": "Public-market swings feed directly into private-market valuations, IPO windows and investor sentiment.",
+      "marketContext": "The VIX is 15.7, a normal-volatility reading and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 24.)",
+      "beginnerNote": {
+        "term": "Volatility (VIX)",
+        "explanation": "The VIX measures how much the stock market expects prices to swing over the next month. Above about 20 signals nervousness; below about 15 signals calm."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
       "id": "66103f3a708f",
       "title": "Summa Equity Reaches €1 Billion First Close for Scaled-Back €2 Billion Fourth Flagship Fund",
       "url": "https://hedgeco.net/news/12/2026/summa-equity-reaches-1-billion-euro-first-close-for-scaled-back-2-billion-euro-fourth-flagship-fund.html",
@@ -904,7 +960,7 @@
         "id": "fundraising",
         "label": "Fundraising"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "Net) Stockholm-based impact and thematic buyout firm Summa Equity has reportedly reached a €1 billion first close for its fourth flagship vehicle, Summa Equity Fund IV, putting the manager halfway toward its €2 billion target.",
       "whyItMatters": "Summa Equity's €1 billion raise shows investors are still committing money to private equity, and a strong raise makes it easier for other managers in the strategy to raise too.",
       "marketContext": "The S&P 500 stands at 7,378.44 (up 0.8% on the prior reading) and the 10-year Treasury yield is 5.02% (unchanged on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 24.)",
@@ -932,7 +988,7 @@
         "id": "private-credit",
         "label": "Private Credit"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "Across the roughly $1.8 trillion asset class.",
       "whyItMatters": "Signs of strain in private credit are an early warning for its investors: more defaults or deferred interest would cut income and push down the value of the loans.",
       "marketContext": "The effective fed funds rate is 4.14% and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Most private loans pay a floating rate, so lender income tracks short-term rates while spreads show how much extra investors demand for credit risk. (FRED data as of Dec 24.)",
@@ -944,57 +1000,29 @@
       "aiSummarized": false
     },
     {
-      "id": "786a5386efc3",
-      "title": "The Twelve Days of Christmas (Private Credit Edition)",
-      "url": "https://alternativecreditinvestor.com/2026/12/24/the-twelve-days-of-christmas-private-credit-edition/",
-      "publishedAt": "2026-12-24T09:00:34.000Z",
+      "id": "0c4ce0a6a1bd",
+      "title": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
+      "url": "https://www.prnewswire.com/news-releases/huaan-securities-industry-research-centre-supporting-emerging-industries-through-sector-research-302975031.html",
+      "publishedAt": "2026-12-26T08:06:00.000Z",
       "source": {
-        "id": "alt-credit-investor",
-        "name": "Alternative Credit Investor",
-        "homepage": "https://alternativecreditinvestor.com/",
-        "contentType": "news"
+        "id": "prn-financial",
+        "name": "PR Newswire — Financial Services",
+        "homepage": "https://www.prnewswire.com/news-releases/financial-services-latest-news/",
+        "contentType": "press-release"
       },
       "section": "private-markets",
       "firms": [],
       "theme": {
-        "id": "private-credit",
-        "label": "Private Credit"
+        "id": "private-markets",
+        "label": "Private Markets"
       },
       "importance": 2,
-      "takeaway": "All of us at Alternative Credit Investor wish our readers a happy holiday season, with our take on “The Twelve Days of Christmas”.",
-      "whyItMatters": "Developments here show how easily companies can borrow outside the banking system, and at what price.",
-      "marketContext": "The effective fed funds rate is 4.14% and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Most private loans pay a floating rate, so lender income tracks short-term rates while spreads show how much extra investors demand for credit risk. (FRED data as of Dec 24.)",
+      "takeaway": "SHANGHAI, Dec. 26, 2026 /PRNewswire/ -- Industry research plays an important role in strengthening capital markets and supporting the development of emerging industries.",
+      "whyItMatters": "Private markets now hold a large and growing share of global investment capital; shifts here affect pensions, endowments and family offices alike.",
+      "marketContext": "The 10-year Treasury yield is 5.02% (unchanged on the prior reading) and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 24.)",
       "beginnerNote": {
         "term": "Limited partner (LP)",
         "explanation": "The investors in a private fund, such as pensions, endowments, insurers and family offices. They commit capital but do not manage the fund."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
-      "id": "453183804492",
-      "title": "What They Are Saying: Support for the Department of Labor’s Final Rule Expanding 401(k) Investment Options",
-      "url": "https://www.investmentcouncil.org/what-they-are-saying-support-for-the-department-of-labors-final-rule-expanding-401k-investment-options/",
-      "publishedAt": "2026-12-22T18:51:37.000Z",
-      "source": {
-        "id": "aic",
-        "name": "American Investment Council",
-        "homepage": "https://www.investmentcouncil.org/",
-        "contentType": "research"
-      },
-      "section": "private-markets",
-      "firms": [],
-      "theme": {
-        "id": "regulation",
-        "label": "Regulation & Policy"
-      },
-      "importance": 2,
-      "takeaway": "Washington, D.C. – This month, the Department of Labor (DOL) announced a final rule establishing a clearer roadmap for professional plan managers to prudently evaluate alternative assets in 401(k)s, including private investments.",
-      "whyItMatters": "If regulators act on it, the change would affect how these products are offered and taxed, so the industry is pushing for clarity before rules are set.",
-      "marketContext": "The VIX is 15.7, a normal-volatility reading and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Overall risk appetite is healthy. (FRED data as of Dec 24.)",
-      "beginnerNote": {
-        "term": "Accredited investor",
-        "explanation": "An individual or entity that meets SEC wealth or income tests and is therefore allowed to invest in most private funds."
       },
       "storyType": "news",
       "aiSummarized": false
@@ -1028,34 +1056,6 @@
       "aiSummarized": false
     },
     {
-      "id": "afc9843075dd",
-      "title": "An Increasingly Overlooked But Very Important Job In Every RIA",
-      "url": "https://www.fa-mag.com/news/how-to-be-a-successful-service-advisor-89700.html",
-      "publishedAt": "2026-12-24T14:00:00.000Z",
-      "source": {
-        "id": "fa-mag",
-        "name": "Financial Advisor Magazine",
-        "homepage": "https://www.fa-mag.com/",
-        "contentType": "news"
-      },
-      "section": "family-offices",
-      "firms": [],
-      "theme": {
-        "id": "family-office",
-        "label": "Family Offices & Wealth"
-      },
-      "importance": 2,
-      "takeaway": "Advisors servicing clients and supporting rainmakers are becoming more important to a maturing industry.",
-      "whyItMatters": "Family offices are becoming more institutional, direct and influential investors, often competing alongside PE firms for deals.",
-      "marketContext": "The S&P 500 stands at 7,378.44 (up 0.8% on the prior reading) and the 10-year Treasury yield is 5.02% (unchanged on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 24.)",
-      "beginnerNote": {
-        "term": "RIA",
-        "explanation": "Registered investment adviser, an independent firm legally obliged to act in its clients' best interests when giving investment advice."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
       "id": "f54c170b282b",
       "title": "A Year Of Market Shocks Leaves Wall Street Split On 2027 Trades",
       "url": "https://www.fa-mag.com/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades-89705.html",
@@ -1079,6 +1079,34 @@
       "beginnerNote": {
         "term": "Family office",
         "explanation": "A private firm that manages the investments and affairs of a wealthy family. A single-family office serves one family; a multi-family office serves several."
+      },
+      "storyType": "news",
+      "aiSummarized": false
+    },
+    {
+      "id": "7bc5bb0c9e7a",
+      "title": "Pentagon Enlists Private Sector In New Cyber Strategy",
+      "url": "https://www.fa-mag.com/news/pentagon-enlists-private-sector-in-new-cyber-strategy-89701.html",
+      "publishedAt": "2026-12-24T12:45:00.000Z",
+      "source": {
+        "id": "fa-mag",
+        "name": "Financial Advisor Magazine",
+        "homepage": "https://www.fa-mag.com/",
+        "contentType": "news"
+      },
+      "section": "family-offices",
+      "firms": [],
+      "theme": {
+        "id": "family-office",
+        "label": "Family Offices & Wealth"
+      },
+      "importance": 2,
+      "takeaway": "The Pentagon plans to enlist private companies to help the military carry out cyber operations.",
+      "whyItMatters": "Private-market firms are racing to reach wealthy families and individuals, their biggest new source of growth after pensions and endowments.",
+      "marketContext": "The S&P 500 stands at 7,378.44 (up 0.8% on the prior reading) and the 10-year Treasury yield is 5.02% (unchanged on the prior reading). Stock and bond levels change how much room investors have for private assets. When public holdings fall, private allocations look overweight (the \"denominator effect\"). (FRED data as of Dec 24.)",
+      "beginnerNote": {
+        "term": "Carried interest",
+        "explanation": "The share of a fund's profits (often 20%) paid to the manager once investors get their money back plus a minimum return."
       },
       "storyType": "news",
       "aiSummarized": false
@@ -1114,36 +1142,6 @@
       "aiSummarized": false
     },
     {
-      "id": "83272f0a3a9a",
-      "title": "Ares leads $1.4bn financing for Grant Thornton Advisors’ Cbiz deal",
-      "url": "https://alternativecreditinvestor.com/2026/12/24/ares-leads-1-4bn-financing-for-grant-thornton-advisors-cbiz-deal/",
-      "publishedAt": "2026-12-24T10:06:57.000Z",
-      "source": {
-        "id": "alt-credit-investor",
-        "name": "Alternative Credit Investor",
-        "homepage": "https://alternativecreditinvestor.com/",
-        "contentType": "news"
-      },
-      "section": "private-equity",
-      "firms": [
-        "Ares"
-      ],
-      "theme": {
-        "id": "deals",
-        "label": "M&A & Buyouts"
-      },
-      "importance": 3,
-      "takeaway": "Ares Credit funds have led a $1.4bn (£1.09bn) senior preferred equity financing to support Grant Thornton Advisors’ acquisition of US accounting and advisory firm Cbiz.",
-      "whyItMatters": "Ares' $1.4bn deal shows private lenders are still putting money to work in wealth management, and the terms they win set the bar for returns across the strategy.",
-      "marketContext": "The 10-year Treasury yield is 5.02% (unchanged on the prior reading) and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 24.)",
-      "beginnerNote": {
-        "term": "Take-private",
-        "explanation": "When a private-equity firm buys all the shares of a listed company and removes it from the stock exchange."
-      },
-      "storyType": "news",
-      "aiSummarized": false
-    },
-    {
       "id": "72a000a306a9",
       "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
       "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
@@ -1160,7 +1158,7 @@
         "id": "deals",
         "label": "M&A & Buyouts"
       },
-      "importance": 2,
+      "importance": 1,
       "takeaway": "MINNEAPOLIS, Dec. 24, 2026 /PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close.",
       "whyItMatters": "Centerspace's deal is a fresh marker for what buyers will pay right now, so owners of similar businesses, and the funds that hold them, may be valued against it.",
       "marketContext": "The 10-year Treasury yield is 5.02% (unchanged on the prior reading) and high-yield credit spreads are 3.55%, near long-run norms (down 3 bps on the prior reading). Open debt markets make leveraged deals easier to finance and support valuations. (FRED data as of Dec 24.)",
@@ -1216,7 +1214,7 @@
         "id": "real-estate",
         "label": "Real Estate"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "TF Cornerstone has spent a whopping $224.5 million to acquire an entire warehouse at 930 Flushing Avenue in Bushwick, Brooklyn, from Read Property Group, property records show.",
       "whyItMatters": "The $225m deal for this industrial property is a fresh price point for industrial property values, which owners, lenders and appraisers use to value similar buildings.",
       "marketContext": "The 10-year Treasury yield is 5.02% (unchanged on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Property values move inversely to long-term yields, because buyers compare rental income with what \"safe\" Treasuries pay. (FRED data as of Dec 24.)",
@@ -1414,7 +1412,7 @@
         "id": "voices",
         "label": "Investor Outlook"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments.",
       "whyItMatters": "Charles Ellis' take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
       "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 5.02% (unchanged on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 24.)",
@@ -1442,7 +1440,7 @@
         "id": "voices",
         "label": "Investor Outlook"
       },
-      "importance": 3,
+      "importance": 2,
       "takeaway": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985.",
       "whyItMatters": "Danny Meyer's take comes from someone close to the action, so use it as a check on your own assumptions rather than as a forecast.",
       "marketContext": "The effective fed funds rate is 4.14%, the 10-year Treasury yield is 5.02% (unchanged on the prior reading) and the 10Y–2Y yield curve is +0.19 pts (nearly flat). Rates set the hurdle every investment has to clear and drive borrowing costs across the economy. (FRED data as of Dec 24.)",
@@ -1513,7 +1511,7 @@
   "stats": {
     "sourcesChecked": 52,
     "sourcesOk": 34,
-    "candidates": 79,
+    "candidates": 65,
     "selected": 27
   }
 }

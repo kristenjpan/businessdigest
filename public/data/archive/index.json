@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-25T17:12:24.251Z",
+  "updatedAt": "2026-12-26T16:17:19.576Z",
   "editions": [
+    {
+      "date": "2026-12-26",
+      "edition": 93,
+      "headline": "Carlyle-Backed Quest Global Files Draft Papers With SEBI for Up to $1.16 Billion India IPO",
+      "items": 27
+    },
     {
       "date": "2026-12-25",
       "edition": 92,
@@ -526,12 +532,6 @@
     {
       "date": "2026-09-27",
       "edition": 5,
-      "headline": "Blackstone Launched Blackstone Private Markets Fund for Non-U.S. Investors",
-      "items": 24
-    },
-    {
-      "date": "2026-09-26",
-      "edition": 4,
       "headline": "Blackstone Launched Blackstone Private Markets Fund for Non-U.S. Investors",
       "items": 24
     }

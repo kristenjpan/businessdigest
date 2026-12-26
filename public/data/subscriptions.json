@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-25T17:12:24.251Z",
+  "generatedAt": "2026-12-26T16:17:19.576Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
+          "id": "c16aee71fab5",
+          "title": "Opinion | The Benefit of High Credit-Card Interest",
+          "url": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
+          "publishedAt": "2026-12-25T20:00:00.000Z",
+          "teaser": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
           "id": "f47f516c27c9",
-          "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+          "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
           "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
           "publishedAt": "2026-12-25T10:30:00.000Z",
           "teaser": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
@@ -19,33 +28,6 @@
           "url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
           "publishedAt": "2026-12-24T18:42:00.000Z",
           "teaser": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as investors cheered a six-month extension of the White House’s trade truce with China.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "5d1da90b1167",
-          "title": "Four Charts That Defined Investing This Year",
-          "url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main",
-          "publishedAt": "2026-12-24T11:21:00.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "edea02778677",
-          "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
-          "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
-          "publishedAt": "2026-12-24T05:29:00.000Z",
-          "teaser": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "08ab3933d6b3",
-          "title": "The New Shopping Scam: Fake Websites",
-          "url": "https://www.wsj.com/business/retail/the-new-shopping-scam-fake-websites-ae67440a?mod=pls_whats_news_us_business_f",
-          "publishedAt": "2026-12-23T23:00:00.000Z",
-          "teaser": "Unsuspecting consumers are giving credit-card numbers and other sensitive information to counterfeit Amazon, Walmart and other sites.",
           "firms": [],
           "section": "markets"
         }
@@ -71,85 +53,12 @@
           "teaser": "",
           "firms": [],
           "section": "private-markets"
-        },
-        {
-          "id": "c9e9dc4c6ffa",
-          "title": "Embattled asset managers notch up record dealmaking streak",
-          "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-24T13:00:08.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "b261c1c37e7a",
-          "title": "Carlsberg and Pernod chase growth in India with stock market listings",
-          "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-24T06:07:06.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "5fa4989614f8",
-          "title": "The SpaceX moonshot | FT Film",
-          "url": "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-24T05:00:00.000Z",
-          "teaser": "SpaceX's $1.8tn IPO: can Musk deliver?",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "cf060582571d",
-          "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-          "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-23T19:28:30.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
     {
       "id": "bloomberg",
-      "items": [
-        {
-          "id": "f05441024efb",
-          "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-          "publishedAt": "2026-12-25T11:06:16.000Z",
-          "teaser": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "b0e21ca8ff60",
-          "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-          "publishedAt": "2026-12-25T05:08:12.000Z",
-          "teaser": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "3e3c8aaf1a2a",
-          "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-          "publishedAt": "2026-12-24T23:31:33.000Z",
-          "teaser": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "ad24698e5c5b",
-          "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-          "publishedAt": "2026-12-24T10:31:09.000Z",
-          "teaser": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
-          "firms": [],
-          "section": "markets"
-        }
-      ]
+      "items": []
     },
     {
       "id": "economist",
