@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-26T16:17:19.576Z",
+  "updatedAt": "2026-12-27T16:55:47.750Z",
   "editions": [
+    {
+      "date": "2026-12-27",
+      "edition": 94,
+      "headline": "Secondaries and Continuation Vehicles Are Becoming Private Markets’ Main Exit. Who Sets the Price When Liquidity Comes From a Buyer, Not a Sale?",
+      "items": 15
+    },
     {
       "date": "2026-12-26",
       "edition": 93,
@@ -527,12 +533,6 @@
       "date": "2026-09-28",
       "edition": 6,
       "headline": "Blackstone PE chief to leave firm after 28 years",
-      "items": 24
-    },
-    {
-      "date": "2026-09-27",
-      "edition": 5,
-      "headline": "Blackstone Launched Blackstone Private Markets Fund for Non-U.S. Investors",
       "items": 24
     }
   ]
