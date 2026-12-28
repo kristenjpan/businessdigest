@@ -1,9 +1,54 @@
 {
-  "generatedAt": "2026-12-27T16:55:47.750Z",
+  "generatedAt": "2026-12-28T20:46:32.196Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
+        {
+          "id": "60ea090eebe8",
+          "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+          "publishedAt": "2026-12-28T20:24:00.000Z",
+          "teaser": "Oil futures settled lower as U.S. strikes overnight on a military facility in the Cuban capital are seen having little impact on the market beyond adding a source of geopolitical risk.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "80541499ff1f",
+          "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
+          "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+          "publishedAt": "2026-12-28T14:15:00.000Z",
+          "teaser": "U.S. Treasury yields were higher amid a shortened holiday week and a light calendar for economic indicators.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "d20357455744",
+          "title": "Profiting From Wild Swings in Asian Markets",
+          "url": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
+          "publishedAt": "2026-12-28T11:31:00.000Z",
+          "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "dcfdc6750568",
+          "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
+          "url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
+          "publishedAt": "2026-12-28T10:30:00.000Z",
+          "teaser": "Three big investment calls mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "d357eaf81f8b",
+          "title": "Opinion | How Founder CEOs Avoid Accountability",
+          "url": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
+          "publishedAt": "2026-12-27T21:38:00.000Z",
+          "teaser": "Institutional investors can take three steps to assert the power of shareholders to govern companies.",
+          "firms": [],
+          "section": "private-markets"
+        },
         {
           "id": "a5c50763d583",
           "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
@@ -30,21 +75,48 @@
           "teaser": "Asset-backed lending is private-credit’s recent growth engine and it’s putting these shadow banks in some obscure niche industries.",
           "firms": [],
           "section": "private-markets"
-        },
-        {
-          "id": "c16aee71fab5",
-          "title": "Opinion | The Benefit of High Credit-Card Interest",
-          "url": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
-          "publishedAt": "2026-12-25T20:00:00.000Z",
-          "teaser": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
-          "firms": [],
-          "section": "markets"
         }
       ]
     },
     {
       "id": "ft",
       "items": [
+        {
+          "id": "cce177ba17c7",
+          "title": "Private equity is coming for your pension pot",
+          "url": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-28T05:46:01.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "533c845143e7",
+          "title": "Liquidity is not everything in markets",
+          "url": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+          "publishedAt": "2026-12-28T05:00:21.000Z",
+          "teaser": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "d0eee6c40ce4",
+          "title": "China puts brakes on infrastructure spending splurge",
+          "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-28T05:00:02.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "bc773dc41f84",
+          "title": "AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-27T17:00:00.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "27e87f59af5d",
           "title": "Private equity deal with corporate climate data group causes investor disquiet",
@@ -53,15 +125,6 @@
           "teaser": "",
           "firms": [],
           "section": "private-equity"
-        },
-        {
-          "id": "a19d9b16aa41",
-          "title": "Japan’s infrastructure ‘time bombs’",
-          "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-27T02:00:10.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
         }
       ]
     },
@@ -69,11 +132,29 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "37bef4b1b59e",
-          "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-          "publishedAt": "2026-12-27T04:15:02.000Z",
-          "teaser": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
+          "id": "9cd4671dfd5f",
+          "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+          "publishedAt": "2026-12-28T18:13:39.000Z",
+          "teaser": "It’s a December to forget for the $4.6 trillion US municipal bond market.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "d11fc8014f32",
+          "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
+          "publishedAt": "2026-12-28T17:10:19.000Z",
+          "teaser": "In offices around Washington in October, senior US officials welcomed a select group of Wall Street investors who place big bets on which corporate deals the government might block or bless.",
+          "firms": [],
+          "section": "hedge-funds"
+        },
+        {
+          "id": "5186906c1d72",
+          "title": "Optimum Faces Preferred Shareholder Suit Over Redemption Takeout",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/optimum-faces-preferred-shareholder-suit-over-redemption-takeout",
+          "publishedAt": "2026-12-28T16:11:51.000Z",
+          "teaser": "Preferred equity shareholder Empyrean Investments, LLC filed a lawsuit against Optimum CSC LLC, saying it should be paid more by the bankrupt telecommunication company in relation to its Chapter 11 filing.",
           "firms": [],
           "section": "markets"
         }
@@ -81,17 +162,7 @@
     },
     {
       "id": "economist",
-      "items": [
-        {
-          "id": "0ab97e6a7163",
-          "title": "How private credit toughed out its annus horribilis",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
-          "publishedAt": "2026-12-21T13:45:56.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        }
-      ]
+      "items": []
     }
   ]
 }
