@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-28T20:46:32.196Z",
+  "updatedAt": "2026-12-29T17:55:32.151Z",
   "editions": [
+    {
+      "date": "2026-12-29",
+      "edition": 96,
+      "headline": "Apollo Funds to Buy Shell’s Stake in Solar Developer Silicon Ranch for $1.46 Billion",
+      "items": 27
+    },
     {
       "date": "2026-12-28",
       "edition": 95,
@@ -527,12 +533,6 @@
       "date": "2026-09-30",
       "edition": 8,
       "headline": "Apollo Funds Completed Their Acquisition of Nippon Sheet Glass",
-      "items": 24
-    },
-    {
-      "date": "2026-09-29",
-      "edition": 7,
-      "headline": "Apollo to Announce Third Quarter 2026 Financial Results on November 3, 2026",
       "items": 24
     }
   ]

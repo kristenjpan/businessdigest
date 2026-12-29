@@ -1,86 +1,131 @@
 {
-  "generatedAt": "2026-12-28T20:46:32.196Z",
+  "generatedAt": "2026-12-29T17:55:32.151Z",
   "publishers": [
     {
       "id": "wsj",
       "items": [
         {
-          "id": "60ea090eebe8",
-          "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
-          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
-          "publishedAt": "2026-12-28T20:24:00.000Z",
-          "teaser": "Oil futures settled lower as U.S. strikes overnight on a military facility in the Cuban capital are seen having little impact on the market beyond adding a source of geopolitical risk.",
+          "id": "787ba6d8b468",
+          "title": "U.S. Stocks Slip as Treasury Yields Rise",
+          "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+          "publishedAt": "2026-12-29T17:22:00.000Z",
+          "teaser": "U.S. stocks slipped as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "80541499ff1f",
-          "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
-          "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
-          "publishedAt": "2026-12-28T14:15:00.000Z",
-          "teaser": "U.S. Treasury yields were higher amid a shortened holiday week and a light calendar for economic indicators.",
+          "id": "061777945dbf",
+          "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
+          "url": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main",
+          "publishedAt": "2026-12-29T16:07:00.000Z",
+          "teaser": "Readers debate whether a government-imposed ceiling is the solution to consumer debt.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "d20357455744",
-          "title": "Profiting From Wild Swings in Asian Markets",
-          "url": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
-          "publishedAt": "2026-12-28T11:31:00.000Z",
+          "id": "483fc95ee714",
+          "title": "NHTSA Expands Tesla Door-Handle Probe",
+          "url": "https://www.wsj.com/business/autos/nhtsa-expands-tesla-door-handle-probe-eafab289?mod=pls_whats_news_us_business_f",
+          "publishedAt": "2026-12-29T12:01:00.000Z",
+          "teaser": "NHTSA advanced its investigation into Tesla’s electronic door handles, expanding the probe to include additional models after receiving more complaints about handles becoming inoperative and potentially trapping occupants.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "a442dfabb6e0",
+          "title": "Wall Street Puts Megacap Tech Stocks Back on Top",
+          "url": "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main",
+          "publishedAt": "2026-12-29T11:50:00.000Z",
           "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "dcfdc6750568",
-          "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
-          "url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main",
-          "publishedAt": "2026-12-28T10:30:00.000Z",
-          "teaser": "Three big investment calls mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar.",
+          "id": "9412c50daaba",
+          "title": "How Trump Landed on a Warning Shot for Cuba",
+          "url": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
+          "publishedAt": "2026-12-29T11:02:00.000Z",
+          "teaser": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "d357eaf81f8b",
-          "title": "Opinion | How Founder CEOs Avoid Accountability",
-          "url": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
-          "publishedAt": "2026-12-27T21:38:00.000Z",
-          "teaser": "Institutional investors can take three steps to assert the power of shareholders to govern companies.",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "a5c50763d583",
-          "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
-          "url": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main",
-          "publishedAt": "2026-12-27T12:18:00.000Z",
-          "teaser": "Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.",
-          "firms": [],
-          "section": "private-equity"
-        },
-        {
-          "id": "d3fe5cb27b6d",
-          "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
-          "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
-          "publishedAt": "2026-12-27T10:30:00.000Z",
-          "teaser": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
+          "id": "0bc47b21b3eb",
+          "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+          "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+          "publishedAt": "2026-12-29T10:30:00.000Z",
+          "teaser": "The markets absorbed trillions in stocks, corporate bonds and Treasurys thanks to the AI boom.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "119d5e8d9879",
-          "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
-          "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
-          "publishedAt": "2026-12-27T10:30:00.000Z",
-          "teaser": "Asset-backed lending is private-credit’s recent growth engine and it’s putting these shadow banks in some obscure niche industries.",
+          "id": "00f84d2a9dc0",
+          "title": "The Misguided Government Rule Creating AI Blind Spots",
+          "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main",
+          "publishedAt": "2026-12-29T10:30:00.000Z",
+          "teaser": "Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess.",
           "firms": [],
-          "section": "private-markets"
+          "section": "markets"
+        },
+        {
+          "id": "c6acf8ad1257",
+          "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
+          "publishedAt": "2026-12-29T09:59:19.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
         }
       ]
     },
     {
       "id": "ft",
       "items": [
+        {
+          "id": "ebb4c497507c",
+          "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+          "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-29T14:00:02.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "a8e819b7a829",
+          "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+          "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+          "publishedAt": "2026-12-29T13:28:09.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-equity"
+        },
+        {
+          "id": "69220bf602d1",
+          "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
+          "url": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-29T13:19:09.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "hedge-funds"
+        },
+        {
+          "id": "14bdcb6194ba",
+          "title": "US takes record share of private capital fundraising despite Trump turbulence",
+          "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-29T11:00:02.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "private-markets"
+        },
+        {
+          "id": "9d6120b175cf",
+          "title": "10 ‘grey swans’ for markets in 2027",
+          "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+          "publishedAt": "2026-12-29T05:00:12.000Z",
+          "teaser": "",
+          "firms": [],
+          "section": "markets"
+        },
         {
           "id": "cce177ba17c7",
           "title": "Private equity is coming for your pension pot",
@@ -98,33 +143,6 @@
           "teaser": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
           "firms": [],
           "section": "markets"
-        },
-        {
-          "id": "d0eee6c40ce4",
-          "title": "China puts brakes on infrastructure spending splurge",
-          "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-28T05:00:02.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-markets"
-        },
-        {
-          "id": "bc773dc41f84",
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-27T17:00:00.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "markets"
-        },
-        {
-          "id": "27e87f59af5d",
-          "title": "Private equity deal with corporate climate data group causes investor disquiet",
-          "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
-          "publishedAt": "2026-12-27T05:00:11.000Z",
-          "teaser": "",
-          "firms": [],
-          "section": "private-equity"
         }
       ]
     },
@@ -132,29 +150,38 @@
       "id": "bloomberg",
       "items": [
         {
-          "id": "9cd4671dfd5f",
-          "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
-          "publishedAt": "2026-12-28T18:13:39.000Z",
-          "teaser": "It’s a December to forget for the $4.6 trillion US municipal bond market.",
+          "id": "8df9aa3a84ff",
+          "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
+          "publishedAt": "2026-12-29T17:10:29.000Z",
+          "teaser": "Shares of several small commodities companies with ventures or potential business in Cuba surged on Tuesday as US strikes on the island nation boosted investor hopes for a revival of the firms’ fortunes there.",
           "firms": [],
           "section": "markets"
         },
         {
-          "id": "d11fc8014f32",
-          "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
-          "publishedAt": "2026-12-28T17:10:19.000Z",
-          "teaser": "In offices around Washington in October, senior US officials welcomed a select group of Wall Street investors who place big bets on which corporate deals the government might block or bless.",
+          "id": "8742648cbd4b",
+          "title": "Sweden to Deepen Stegra Analysis Before State Support Decision",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/sweden-to-deepen-stegra-analysis-before-state-support-decision",
+          "publishedAt": "2026-12-29T15:08:58.000Z",
+          "teaser": "Sweden’s government will deepen its financial assessment of struggling startup Stegra AB and commission an additional analysis as it weighs whether to provide funds to the company.",
           "firms": [],
-          "section": "hedge-funds"
+          "section": "markets"
         },
         {
-          "id": "5186906c1d72",
-          "title": "Optimum Faces Preferred Shareholder Suit Over Redemption Takeout",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/optimum-faces-preferred-shareholder-suit-over-redemption-takeout",
-          "publishedAt": "2026-12-28T16:11:51.000Z",
-          "teaser": "Preferred equity shareholder Empyrean Investments, LLC filed a lawsuit against Optimum CSC LLC, saying it should be paid more by the bankrupt telecommunication company in relation to its Chapter 11 filing.",
+          "id": "36c59d882c74",
+          "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+          "publishedAt": "2026-12-29T13:41:04.000Z",
+          "teaser": "US stocks continued to drift lower on Tuesday as investors grappled with the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
+          "firms": [],
+          "section": "markets"
+        },
+        {
+          "id": "77438f9b13b8",
+          "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+          "publishedAt": "2026-12-29T03:58:23.000Z",
+          "teaser": "US Treasuries dropped, leading a decline in global bonds as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending.",
           "firms": [],
           "section": "markets"
         }
