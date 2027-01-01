@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-31T17:51:16.028Z",
+  "updatedAt": "2027-01-01T18:08:31.452Z",
   "editions": [
+    {
+      "date": "2027-01-01",
+      "edition": 99,
+      "headline": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
+      "items": 26
+    },
     {
       "date": "2026-12-31",
       "edition": 98,
@@ -526,12 +532,6 @@
     {
       "date": "2026-10-03",
       "edition": 11,
-      "headline": "Apollo Expands Daily Pricing to All Credit Assets, Advancing Transparency in Private Credit",
-      "items": 24
-    },
-    {
-      "date": "2026-10-02",
-      "edition": 10,
       "headline": "Apollo Expands Daily Pricing to All Credit Assets, Advancing Transparency in Private Credit",
       "items": 24
     }
